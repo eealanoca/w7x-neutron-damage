@@ -103,6 +103,34 @@ python research/trajectory.py .
 
 Use the 30 September 2026 LAMMPS release, update 2, for the closest reproduction. The original runs used one OpenMP thread per rank with a 1 × 2 × 2 MPI grid for the dynamics and a 1 × 1 × 3 grid for energy minimization. The last command verifies arrays on each saved frame, including energy and all recorded defect positions. Use the optional --write argument with an output directory to export newly compacted arrays.
 
+### Local trajectories and occupancy changes
+
+The replay uses the same impulses, MPI decomposition and run boundaries. An additional dump follows fixed groups of atoms selected inside a 20 Å sphere before each impulse. In the first cascade the sampling interval changes from two steps to ten and then to 25. A 13 Å group is sampled every step during the first two runs. For the other three cascades the sampling intervals are five and then 25 steps. The first LAMMPS close-up at the end of the flight chapter covers approximately 12 fs in a nearly stationary view. The primary trajectories are available under [data/dense](../data/dense).
+
+From the repository root, after placing the potential in data, run the following in Bash using a new output directory.
+
+~~~sh
+root="$PWD"
+run=builds/local-md
+python research/lammps/detail.py "$run"
+cp data/W_MNB_JPCM17.eam.fs "$run/data/"
+(
+    cd "$run" || exit 1
+    export OMP_NUM_THREADS=1
+    for i in 1 2 3 4
+    do
+        mpirun --bind-to none -np 4 lmp -in "case$i.in" || exit 1
+        final="data/c$i.dump"
+        if [ "$i" = 1 ]; then final=results/final.dump; fi
+        cmp "$final" <(gzip -dc "$root/data/end$i.dump.gz") || exit 1
+    done
+)
+python research/sampling.py "$run" 1 zoom 2 3 4
+python research/events.py
+~~~
+
+The last command also works on the archived arrays alone. It recomputes assignments with both BCC sublattices and periodic images, checks the identity of each occupant in the two highlighted cells and prints the [recorded transitions](../data/dense/events.json). Each diagram uses a horizontal axis between reference sites and a transverse axis through the moving atom near the crossing. The dashed bisector is a guide to the projected geometry. The full three-dimensional distance determines the site index. A change from (1,1) to (0,2) and a separate change from (2,0) to (1,1) illustrate creation and recombination. Neither example identifies a unique partner for a defect across the entire trajectory.
+
 ### Provenance of the overlap sequence
 
 The [four impulses](../data/impulses.csv) are deliberately selected tungsten recoil examples. The first is event 67,335 replayed in the 5 mm W tile. For impulses 2–4, kinetic energies and directions come from a separate earlier Geant4 library of elastic collisions within 0.5–1.5 mm of the entrance surface of a 2 mm W plate. The source geometry for that library is retained in prepare.cc. The selection targeted 1.5, 2.5 and 2.0 keV in that order. The chosen impact sites in the MD box force spatial overlap. These three independent directions have no statistical weight in the baffle dose or the 16,097-recoil sample. The optional box_dpa column uses the 90 eV linear NRT conversion for these four imposed impulses divided by the number of atoms.
@@ -113,7 +141,9 @@ In [Hu et al., table 1](https://www.osti.gov/servlets/purl/1327659#page=8), the 
 
 ## Rendering
 
-The [render archive](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-render-assets.zip) includes four editable Blender 5.2 scenes, pre-rendered views, plasma frames and English narration. The compositor combines Blender source views, OpenGL rendering and mathematical overlays. It samples motion at 60 Hz. The device and flight views blend adjacent source images, and atomic positions are interpolated between saved configurations. The added display frames do not provide independent physical samples. A full render needs several GB of working space, a working EGL environment, FFmpeg with libx264 and a compatible PyAV build.
+The [render archive](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/W7X-render-assets.zip) includes four editable Blender 5.2 scenes and lossless English narration. The renderer projects the device meshes at each exposure, with four-sample antialiasing. The [baffle exporter](../research/baffle.py) extracts the evaluated mesh from the Blender scene. Successive camera positions, cutaway planes, atomic coordinates and annotations are evaluated at 60 Hz. The Fourier surface is shaded with several translucent layers. Colours and optical intensity are illustrative. The reaction is a schematic depiction of particle content and two-body kinematics, with visual scales chosen for legibility.
+
+The central region uses higher-cadence LAMMPS coordinates wherever the atom IDs match. Linear interpolation between stored states is for display. The camera target is smoothed independently of atomic displacements. Full-box counts, markers and graph values use the nearest full-box record. The two local projections display the nearest local time and occupancy, with coordinates interpolated for display. A full render needs several GB of working space, a working EGL environment, FFmpeg with libx264 and a compatible PyAV build.
 
 ~~~sh
 python -m pip install -r requirements.txt
@@ -142,16 +172,11 @@ done
 python research/overlap.py builds/geant4
 ~~~
 
-Use the following commands to check the published film or extract the selected six chapters as a continuous 1080p60 segment. The [release excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/Cascade-60fps.mp4) scales the segment to 720p60 to reduce download size.
+Use the following commands to check the published film or extract the selected nine chapters as a continuous 1080p60 segment. The [release excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/Cascade-60fps.mp4) uses the original 1080p60 video stream.
 
 ~~~sh
 python film/inspect_movie.py W7X-60fps.mp4
 python film/excerpt.py W7X-60fps.mp4
-ffmpeg -i release/W7X-cascade.mp4 -map 0:v -map 0:a -map 0:s -map_chapters 0 \
-  -c copy -vf scale=1280:720:flags=lanczos -c:v libx264 -crf 20 -preset fast \
-  -threads 5 -movflags +faststart Cascade-60fps.mp4
 ~~~
 
-In the [video inspection record](video-check.json) each frame timestamp equals its zero-based frame number divided by 60. A separate test compares luma samples on a grid with a stride of three pixels. The longest unchanged sequence is 32 frame transitions in the baffle cross-section diagram. The dose map advances through discrete mesh columns. The collision (06:58), ballistic transfer (09:39), recovery (10:52), local transfer (11:30) and overlapping impacts (15:35) each show changes in every sampled transition. This check measures displayed motion, without assigning physical significance to interpolated frames.
-
-The 278 English narration cues agree with the transcript. The 355 English caption blocks match the embedded subtitle stream. The English voice is synthetic. Text consistency and timing checks do not establish phonetic accuracy.
+The [timing record](video-check.json) compares each frame timestamp with its zero-based index divided by 60, and checks the subtitle text and chapter boundaries. The [pixel audit](pixel-check.json) uses every decoded luma and chroma sample of the full movie. Each chapter lists exact repeats, runs with fewer than ten pixels changing by at least six luma levels, bright-pixel dropouts outside fades and transitions affecting over 500,000 pixels. Frame indices in that report start at zero within each chapter. The reported motion is a display property. Interpolation cannot add physical time resolution.

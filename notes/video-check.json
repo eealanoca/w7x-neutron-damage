@@ -3,10 +3,10 @@
   "frames": 105660,
   "frame_rate": 60,
   "chapters": 44,
-  "captions": 355,
+  "captions": 356,
   "segments_with_changes": 132,
-  "same_sampled_luma_as_previous": 4887,
-  "longest_run_of_unchanged_transitions": 32,
+  "same_sampled_luma_as_previous": 11,
+  "longest_run_of_unchanged_transitions": 1,
   "chapter_statistics": [
     {
       "start_s": 0,
@@ -17,8 +17,8 @@
     {
       "start_s": 36,
       "duration_s": 34,
-      "sampled_changes": 2040,
-      "longest_steady_run": 0
+      "sampled_changes": 2039,
+      "longest_steady_run": 1
     },
     {
       "start_s": 70,
@@ -35,8 +35,8 @@
     {
       "start_s": 136,
       "duration_s": 40,
-      "sampled_changes": 2399,
-      "longest_steady_run": 1
+      "sampled_changes": 2400,
+      "longest_steady_run": 0
     },
     {
       "start_s": 176,
@@ -47,14 +47,14 @@
     {
       "start_s": 216,
       "duration_s": 40,
-      "sampled_changes": 2395,
+      "sampled_changes": 2399,
       "longest_steady_run": 1
     },
     {
       "start_s": 256,
       "duration_s": 38,
-      "sampled_changes": 2279,
-      "longest_steady_run": 1
+      "sampled_changes": 2280,
+      "longest_steady_run": 0
     },
     {
       "start_s": 294,
@@ -65,13 +65,13 @@
     {
       "start_s": 333,
       "duration_s": 39,
-      "sampled_changes": 2339,
-      "longest_steady_run": 1
+      "sampled_changes": 2340,
+      "longest_steady_run": 0
     },
     {
       "start_s": 372,
       "duration_s": 46,
-      "sampled_changes": 2758,
+      "sampled_changes": 2759,
       "longest_steady_run": 1
     },
     {
@@ -83,8 +83,8 @@
     {
       "start_s": 462,
       "duration_s": 42,
-      "sampled_changes": 2518,
-      "longest_steady_run": 1
+      "sampled_changes": 2520,
+      "longest_steady_run": 0
     },
     {
       "start_s": 504,
@@ -107,8 +107,8 @@
     {
       "start_s": 613,
       "duration_s": 39,
-      "sampled_changes": 2333,
-      "longest_steady_run": 4
+      "sampled_changes": 2340,
+      "longest_steady_run": 0
     },
     {
       "start_s": 652,
@@ -131,26 +131,26 @@
     {
       "start_s": 766,
       "duration_s": 46,
-      "sampled_changes": 2756,
-      "longest_steady_run": 1
+      "sampled_changes": 2760,
+      "longest_steady_run": 0
     },
     {
       "start_s": 812,
       "duration_s": 40,
-      "sampled_changes": 2399,
-      "longest_steady_run": 2
+      "sampled_changes": 2400,
+      "longest_steady_run": 0
     },
     {
       "start_s": 852,
       "duration_s": 43,
-      "sampled_changes": 2578,
-      "longest_steady_run": 1
+      "sampled_changes": 2580,
+      "longest_steady_run": 0
     },
     {
       "start_s": 895,
       "duration_s": 40,
-      "sampled_changes": 2390,
-      "longest_steady_run": 2
+      "sampled_changes": 2400,
+      "longest_steady_run": 0
     },
     {
       "start_s": 935,
@@ -161,50 +161,50 @@
     {
       "start_s": 973,
       "duration_s": 40,
-      "sampled_changes": 2394,
+      "sampled_changes": 2399,
       "longest_steady_run": 1
     },
     {
       "start_s": 1013,
       "duration_s": 44,
-      "sampled_changes": 2638,
-      "longest_steady_run": 2
+      "sampled_changes": 2640,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1057,
       "duration_s": 42,
-      "sampled_changes": 2518,
-      "longest_steady_run": 2
+      "sampled_changes": 2519,
+      "longest_steady_run": 1
     },
     {
       "start_s": 1099,
       "duration_s": 45,
-      "sampled_changes": 2698,
-      "longest_steady_run": 2
+      "sampled_changes": 2700,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1144,
       "duration_s": 39,
-      "sampled_changes": 2338,
-      "longest_steady_run": 2
+      "sampled_changes": 2339,
+      "longest_steady_run": 1
     },
     {
       "start_s": 1183,
       "duration_s": 39,
-      "sampled_changes": 1943,
-      "longest_steady_run": 28
+      "sampled_changes": 2339,
+      "longest_steady_run": 1
     },
     {
       "start_s": 1222,
       "duration_s": 38,
-      "sampled_changes": 2095,
-      "longest_steady_run": 2
+      "sampled_changes": 2280,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1260,
       "duration_s": 41,
-      "sampled_changes": 1668,
-      "longest_steady_run": 32
+      "sampled_changes": 2459,
+      "longest_steady_run": 1
     },
     {
       "start_s": 1301,
@@ -215,50 +215,50 @@
     {
       "start_s": 1339,
       "duration_s": 41,
-      "sampled_changes": 2458,
+      "sampled_changes": 2459,
       "longest_steady_run": 1
     },
     {
       "start_s": 1380,
       "duration_s": 41,
-      "sampled_changes": 2459,
-      "longest_steady_run": 2
+      "sampled_changes": 2460,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1421,
       "duration_s": 42,
-      "sampled_changes": 2519,
-      "longest_steady_run": 1
+      "sampled_changes": 2520,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1463,
       "duration_s": 43,
-      "sampled_changes": 1217,
-      "longest_steady_run": 9
+      "sampled_changes": 2580,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1506,
       "duration_s": 43,
-      "sampled_changes": 1117,
-      "longest_steady_run": 10
+      "sampled_changes": 2580,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1549,
       "duration_s": 43,
-      "sampled_changes": 1973,
-      "longest_steady_run": 5
+      "sampled_changes": 2580,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1592,
       "duration_s": 39,
-      "sampled_changes": 2338,
-      "longest_steady_run": 2
+      "sampled_changes": 2340,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1631,
       "duration_s": 42,
-      "sampled_changes": 2498,
-      "longest_steady_run": 4
+      "sampled_changes": 2520,
+      "longest_steady_run": 0
     },
     {
       "start_s": 1673,
@@ -273,5 +273,5 @@
       "longest_steady_run": 0
     }
   ],
-  "sha256": "ed212c6ff2adf15b3104697be5624314369af0cb79cbcc62854d609a372f7634"
+  "sha256": "27618d36793cbd7f1a182ee7dd8069b18c46c9ec7fce60ce666ac9cea91ac52c"
 }

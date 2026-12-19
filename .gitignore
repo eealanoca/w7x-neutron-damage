@@ -10,7 +10,7 @@ builds/
 cache
 release/
 .local/
-assets/
+assets
 work/
 build/
 results/

@@ -146,11 +146,11 @@ def crystal(k,j,u):
 def transfer(t,exact=None):
 
     G.begin(0,530)
-    m=M[0];h=ss((t-.14)/.86)*74 if exact is None else exact;ix=round(h)
+    m=M[0];h=20*t if exact is None else exact;ix=round(h)
     xyz,en=positions(0,h)
     j=np.where(m['id']==m['pka'])[0][0]
-    scale=73-52*ss(t)
-    pr=cam(-20+17*t,17-7*t,blend(follow(0),h),scale,183)
+    scale=54-6*ss(t)
+    pr=cam(-20+2*t,17-t,[1.,2.25,.2],scale,183)
     r=pr(xyz)
     e=np.clip(np.log10(1+en)*.84,0,1)
     active=np.ones(len(r),bool)

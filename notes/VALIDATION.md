@@ -13,22 +13,34 @@ The [chapter guide](SOURCES.md) provides source context. The checks below test n
 | Primary Geant4 ensemble | All three regenerated event, track and ion tables agree byte for byte with the uncompressed 200,000-history records. |
 | Geant4 replay | Restoring the incident random state reproduced the collision coordinates, recoil energy and directions. The selected state also agrees byte for byte with the regenerated state. |
 | Auxiliary Geant4 histories | Four batches of 50,000 histories recovered the 3,279 candidate records and all three chosen impulses. |
-| LAMMPS | The four reruns reproduced the full position and kinetic energy dumps, after translating the energy column label. The compact arrays contain 156, 62, 62 and 62 states respectively. |
+| LAMMPS | The four reruns reproduced the full position and kinetic energy dumps, after translating the energy column label. The full-cell series contain 156, 62, 62 and 62 states. The new local series contain 741, 561, 561 and 561 states. All four final dumps from the denser runs matched the archived dumps byte for byte. |
 | Defect count | An independent Wigner–Seitz calculation on each final dump and the control gives 3, 5, 10, 10 and 0 vacancy–excess pairs, respectively. The first maximum is 31 at 0.184934 ps. |
-| Recombination | Atom 33,014 changes site between 0.292971 and 0.296314 ps. Local occupancy changes from (2, 0) to (1, 1). |
-| Encoded video | 105,660 frames, exactly 60 per second, 1,761 seconds, 44 chapters, 132 timed sections and 355 selectable English caption blocks. The six-chapter excerpt contains 13,800 frames. |
+| First displacement | Atom 32,957 changes reference site between 3.942083 and 4.062741 fs. The occupancies change from (1, 1) to (0, 2). This measures instantaneous disorder. |
+| Recombination | The earlier four-step replay placed the crossing between 0.292971 and 0.296314 ps. Recording every step resolves it to the interval from 294.635440 to 295.471728 fs. Atom 33,014 changes sites and (2, 0) becomes (1, 1). These intervals bound the crossing time. |
+| Encoded video | 105,660 frames, exactly 60 per second, 1,761 seconds, 44 chapters, 132 timed sections and 356 selectable English caption blocks. The nine-chapter excerpt contains 20,580 frames. |
+
+## Inspection of the edited sequence
+
+The [pixel audit](pixel-check.json) covers all 105,660 decoded images (3,110,400 luma and chroma samples per image). The presentation timestamps advance by exactly 1/60 s. Across the 44 individual chapters, three final fades have one identical consecutive image each. There are no longer identical runs. The separate luma-only check identifies eleven unchanged transitions at the end of fades. In eight of those transitions the chroma planes still change. No blank frames were found outside the reserved fade regions. Two transitions exceed the threshold of 500,000 luma changes above five code values. Both are cuts, one from the momentum diagram to the fusion products and one from the Geant4 scattering plane to the LAMMPS trajectory.
+
+A visual review covered representative frames from all 132 sections and the interval around each highlighted cell crossing. The aperture, time and distance scales change across chapters. The count at a given saved state is a discrete observation, even where the particle animation is continuous.
 
 ## Repeating the checks
 
 The scripts use the repository root as the working directory. See [methods](METHODS.md) for dependencies. To validate archived files and the downloaded movie, use the following commands.
 
 ~~~sh
+python research/events.py
 python research/geometry.py
 python research/analyze.py
 python research/benchmarks.py
 python research/verify.py
 python research/overlap.py
 python film/inspect_movie.py W7X-60fps.mp4
+mkdir -p builds
+g++ -O3 -march=native -fopenmp-simd -shared -fPIC film/checkpixels.cpp -o builds/checkpixels.so
+python film/scan.py W7X-60fps.mp4 builds/frames.npz
+python film/editions.py .
 sha256sum -c notes/CHECKSUMS.sha256
 ~~~
 
@@ -39,4 +51,4 @@ python research/overlap.py builds/geant4
 python research/trajectory.py .
 ~~~
 
-Raw coordinates are authoritative for site assignment. The display subset stores coordinates to 0.002 Å and kinetic energies at reduced precision. The occupancy count is computed before that reduction. Athermal recombination estimates are ensemble quantities. A specific replay can illustrate individual transfers but cannot measure the uncertainty of a population mean.
+Raw coordinates are authoritative for site assignment. The display arrays store coordinates at intervals of 0.002 Å for the background and 0.001 Å near the impact, with reduced precision for energy. The two close-ups retain floating-point coordinates. The occupancy count is computed before that reduction. Athermal recombination estimates are ensemble quantities. A specific replay can illustrate individual transfers but cannot measure the uncertainty of a population mean.

@@ -2,9 +2,11 @@
 
 **Wendelstein 7-X vertical baffle BM1v · 14.1 MeV neutron exposure · 29 min 21 s · 1080p60**
 
-[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-60fps.mp4) · [Watch the 3 min 50 s collision sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Validation](notes/VALIDATION.md) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-render-assets.zip)
+[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/W7X-60fps.mp4) · [Watch the 5 min 43 s fusion and cascade sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Validation](notes/VALIDATION.md) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/W7X-render-assets.zip)
 
-![Coil system, neutron scattering, tungsten displacement cascade and baffle section](notes/preview.jpg)
+![Deuterium and tritium fusion, elastic scattering, tungsten displacement cascade and local recombination](notes/preview.jpg)
+
+The opening shows a schematic D–T reaction, an elastic collision in tungsten and a three-dimensional LAMMPS cascade. At **10:13** and **11:30**, the same atoms appear in synchronised 3D and 2D views. The two examples involve different atoms and lattice sites. The [local event records](data/dense/events.json) give the identities of all occupants before and after both transfers.
 
 How many defects survive a collision? A 14.1 MeV neutron transfers 1,997.5 eV to a tungsten-183 nucleus in one Geant4 event. After an estimate of electronic losses, a LAMMPS run follows the resulting 1,682.2 eV impulse in a periodic tungsten crystal at 300 K. The count of unoccupied reference sites rises to 31 and falls to three by 10.392 ps.
 
@@ -34,6 +36,7 @@ Use Python 3.12 at the repository root. The geometry check also needs g++ with C
 
 ~~~sh
 python -m pip install numpy pandas h5py
+python research/events.py
 python research/analyze.py
 python research/benchmarks.py
 python research/verify.py
@@ -41,4 +44,4 @@ python research/overlap.py
 python research/geometry.py
 ~~~
 
-The [video check](notes/video-check.json) records cadence and image changes in the full film. See the [calculation and build notes](notes/METHODS.md) for the dose conversion, model assumptions, solver inputs, dependencies and video build. The [chapter guide](notes/SOURCES.md) links published work separately from simulation outputs. Geometry license notices are included in [notes/licenses](notes/licenses).
+The [video check](notes/video-check.json) records the timing, and the [pixel audit](notes/pixel-check.json) covers all 105,660 frames. See the [calculation and build notes](notes/METHODS.md) for the dose conversion, model assumptions, solver inputs, dependencies and video build. The [chapter guide](notes/SOURCES.md) links published work separately from simulation outputs. Geometry license notices are included in [notes/licenses](notes/licenses).
