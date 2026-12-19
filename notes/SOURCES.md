@@ -1,5 +1,7 @@
 # Chapter guide and literature
 
+> For the current edition, see the [English transcript](../voice/v1.4.0/transcript-en.md), [Spanish transcript](../voice/v1.4.0/transcript-es.md) and [kinetics and mechanics references](v1.4.0/README.md). This source guide preserves the v1.3.0 narration. From 27:11 onward, its chapter order differs from the current film.
+
 The publications support the geometry, physical models and experimental comparison. Counts and estimates for this particular exposure come from the archived calculations. Each time refers to the start of a chapter.
 
 ## 00:00 · Neutron displacement damage in tungsten

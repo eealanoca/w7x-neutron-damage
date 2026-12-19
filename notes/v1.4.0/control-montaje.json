@@ -1,0 +1,365 @@
+{
+  "completo": {
+    "markers_verified": 57,
+    "es_max_caption_timing_delta_ms": 1,
+    "es_rounded_cues": 1,
+    "es_captions_within_chapters": 580,
+    "en_max_caption_timing_delta_ms": 0,
+    "en_rounded_cues": 0,
+    "en_captions_within_chapters": 499
+  },
+  "tungsteno": {
+    "markers_verified": 15,
+    "es_captions_within_chapters": 129,
+    "en_captions_within_chapters": 117
+  },
+  "chapter_comparison": [
+    {
+      "title": "Neutron displacement damage in tungsten",
+      "start_frame": 0,
+      "frames": 2160,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Cryostat, plasma vessel and diagnostic ports",
+      "start_frame": 2160,
+      "frames": 2040,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Fivefold periodicity of the superconducting coil system",
+      "start_frame": 4200,
+      "frames": 1740,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Vacuum field from discrete current filaments",
+      "start_frame": 5940,
+      "frames": 2220,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Fourier representation of the plasma boundary",
+      "start_frame": 8160,
+      "frames": 2400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Divertor targets and vertical baffle materials",
+      "start_frame": 10560,
+      "frames": 2400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Radial flight scale and local transport geometry",
+      "start_frame": 12960,
+      "frames": 2400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Energy partition in deuterium\u2013tritium fusion",
+      "start_frame": 15360,
+      "frames": 2280,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Time of flight of a 14.1 MeV neutron",
+      "start_frame": 17640,
+      "frames": 2340,
+      "updated_frame_samples": 2339
+    },
+    {
+      "title": "First-collision probability in 5 mm of tungsten",
+      "start_frame": 19980,
+      "frames": 2340,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Elastic recoil spectrum in natural tungsten",
+      "start_frame": 22320,
+      "frames": 2760,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Energy and direction of the \u00b9\u2078\u00b3W recoil",
+      "start_frame": 25080,
+      "frames": 2640,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Lindhard\u2013Robinson partition for tungsten self-recoils",
+      "start_frame": 27720,
+      "frames": 2520,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Body-centred cubic tungsten at 300 K",
+      "start_frame": 30240,
+      "frames": 2220,
+      "updated_frame_samples": 2219
+    },
+    {
+      "title": "Embedded-atom potential and time integration",
+      "start_frame": 32460,
+      "frames": 2280,
+      "updated_frame_samples": 2279
+    },
+    {
+      "title": "Ballistic energy transfer in the cascade",
+      "start_frame": 34740,
+      "frames": 2040,
+      "updated_frame_samples": 2039
+    },
+    {
+      "title": "Wigner\u2013Seitz analysis of lattice occupancy",
+      "start_frame": 36780,
+      "frames": 2340,
+      "updated_frame_samples": 2339
+    },
+    {
+      "title": "Frenkel pair population during cascade recovery",
+      "start_frame": 39120,
+      "frames": 2280,
+      "updated_frame_samples": 2279
+    },
+    {
+      "title": "Vacancy and self-interstitial recombination",
+      "start_frame": 41400,
+      "frames": 2220,
+      "updated_frame_samples": 2219
+    },
+    {
+      "title": "Residual point defects after 10.392 ps",
+      "start_frame": 43620,
+      "frames": 2340,
+      "updated_frame_samples": 2339
+    },
+    {
+      "title": "Norgett\u2013Robinson\u2013Torrens displacement function",
+      "start_frame": 45960,
+      "frames": 2760,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Athermal recombination correction in tungsten",
+      "start_frame": 48720,
+      "frames": 2400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Event-wise averaging of the arc-dpa response",
+      "start_frame": 51120,
+      "frames": 2580,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Contribution of recoils above 100 keV",
+      "start_frame": 53700,
+      "frames": 2400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Spatial overlap of four displacement cascades",
+      "start_frame": 56100,
+      "frames": 2280,
+      "updated_frame_samples": 2279
+    },
+    {
+      "title": "Volume relaxation at zero external pressure",
+      "start_frame": 58380,
+      "frames": 2400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Incident neutron current density at 1 MW/m\u00b2",
+      "start_frame": 60780,
+      "frames": 2640,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Damage energy from the MT 444 response",
+      "start_frame": 63420,
+      "frames": 2520,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "NRT displacement dose in the tungsten tile",
+      "start_frame": 65940,
+      "frames": 2700,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Angular dependence of the displacement dose",
+      "start_frame": 68640,
+      "frames": 2340,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Depth profile and transverse variation of NRT dose",
+      "start_frame": 70980,
+      "frames": 2340,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Sensitivity to tungsten thickness",
+      "start_frame": 73320,
+      "frames": 2280,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Cross-section of the BM1v baffle model",
+      "start_frame": 75600,
+      "frames": 2460,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Nuclear heating in the baffle cross-section",
+      "start_frame": 78060,
+      "frames": 2280,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Proton and alpha production in the tungsten tile",
+      "start_frame": 80340,
+      "frames": 2460,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Damage energy in the CuCrZr heat sink",
+      "start_frame": 82800,
+      "frames": 2460,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Elastic scattering in the cooling channel",
+      "start_frame": 85260,
+      "frames": 2520,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Graphite and tungsten baffle configurations",
+      "start_frame": 87780,
+      "frames": 2580,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Dependence on neutron source energy",
+      "start_frame": 90360,
+      "frames": 2580,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Scalar flux and damage energy above 13.07 MeV",
+      "start_frame": 92940,
+      "frames": 2580,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "Sampling error and interface sensitivity",
+      "start_frame": 95520,
+      "frames": 2340,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "NRT and arc-dpa under the same neutron exposure",
+      "start_frame": 97860,
+      "frames": 11400,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "43.1  Nuclear heating and the coolant boundary",
+      "start_frame": 109260,
+      "frames": 1590,
+      "updated_frame_samples": 496
+    },
+    {
+      "title": "43.2  Temperature gradient across the tungsten tile",
+      "start_frame": 110850,
+      "frames": 1830,
+      "updated_frame_samples": 600
+    },
+    {
+      "title": "43.3  Interstitial migration after four overlapping cascades",
+      "start_frame": 112680,
+      "frames": 1890,
+      "updated_frame_samples": 1888
+    },
+    {
+      "title": "43.4  Frenkel pair survival at ten nanoseconds",
+      "start_frame": 114570,
+      "frames": 2010,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "43.5  Depth dependence of the Frenkel pair source",
+      "start_frame": 116580,
+      "frames": 1680,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "43.6  Vacancy production and removal during continuous irradiation",
+      "start_frame": 118260,
+      "frames": 1860,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "43.7  Cluster size truncation in the kinetic equations",
+      "start_frame": 120120,
+      "frames": 2100,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "44.1  Dislocation bowing between irradiation defects",
+      "start_frame": 122220,
+      "frames": 1890,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "44.2  Vickers indentation of neutron-irradiated tungsten",
+      "start_frame": 124110,
+      "frames": 1800,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "44.3  Dislocation loop contribution to the measured hardness",
+      "start_frame": 125910,
+      "frames": 2130,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "44.4  Sensitivity of hardening to the minimum obstacle diameter",
+      "start_frame": 128040,
+      "frames": 2010,
+      "updated_frame_samples": 0
+    },
+    {
+      "title": "44.5  Relaxation volumes and net volumetric strain",
+      "start_frame": 130050,
+      "frames": 2130,
+      "updated_frame_samples": 2128
+    },
+    {
+      "title": "44.6  Expansion of the tile under two support conditions",
+      "start_frame": 132180,
+      "frames": 1980,
+      "updated_frame_samples": 1978
+    },
+    {
+      "title": "44.7  Effect of an additional surface heat flux",
+      "start_frame": 134160,
+      "frames": 1950,
+      "updated_frame_samples": 679
+    },
+    {
+      "title": "44.8  Primary cluster size and uncertainty in the annual response",
+      "start_frame": 136110,
+      "frames": 2220,
+      "updated_frame_samples": 0
+    }
+  ],
+  "excerpt_samples_match": {
+    "cascadas": 18000,
+    "tungsteno": 29070
+  },
+  "identical_final_section_caption_text": true
+}

@@ -1,21 +1,25 @@
-**Neutron displacement damage in tungsten** · 1080p60 · 32 min 44 s · 44 chapters
+## Tungsten displacement cascades, hardening and swelling
 
-The closing chapter starts at **28:33**. It follows a LAMMPS cascade into a calculation of displacement dose in a 5 mm tungsten tile. The film shows the track-length estimator, the depth profile, the neutron spectrum and an independent Monte Carlo repeat.
+**1080p · 60 fps · Spanish and English narration and subtitles**
 
-| OpenMC run | Histories | NRT-dpa | arc-dpa |
-|---|---:|---:|---:|
-| Reference | 1,200,000 | 2.627918 ± 0.001697 | 0.415722 ± 0.000271 |
-| Control | 1,200,000 | 2.629941 ± 0.001447 | 0.416105 ± 0.000233 |
-| New repeat | 2,400,000 | 2.627724 ± 0.001122 | 0.415731 ± 0.000180 |
+| Download | Duration | Contents |
+|---|---:|---|
+| [Full film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-completo-ES-EN.mp4) | 38:25.5 | Fusion, neutron transport, primary damage, defect kinetics and mechanical response |
+| [Cascades](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-cascadas-ES-EN.mp4) | 05:00 | LAMMPS trajectories, OVITO site counts, recombination and overlapping cascades |
+| [Kinetics and mechanics](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-tungsteno-ES-EN.mp4) | 08:04.5 | Thermal and mechanical meshes, defect migration, hardening and swelling |
 
-The [matched JEFF-3.3 calculation](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.3.0/notes/ARC_DPA.md) gives a ratio of **0.158194 ± 0.000010**. The earlier estimate of 1.040 dpa uses a linear conversion of MT 444 at 90 eV. The ratio uses only MT 900 and MT 901. Uncertainties cover Monte Carlo sampling alone.
+Each MP4 starts in Spanish. Select **Audio → English** for the English narration. Both voices are synthetic. The six SRT files are also embedded in the corresponding videos.
 
-Wendelstein 7-X supplies the geometric reference. The 14.1 MeV neutron exposure of 1 MW/m² for 365 days is hypothetical.
+The revised close-ups follow a 1.682 keV tungsten recoil. The full-cell count reaches 31 Frenkel pairs and falls to 3 at 10.392 ps. A separate 365-day calculation explores the sensitivity of hardening and swelling to defect populations and temperature.
 
-- **W7X-60fps-ES-EN.mp4** and **W7X-60fps.mp4** contain the full film.
-- **W7X-dose-ES-EN.mp4** and **W7X-dose.mp4** contain the new 4 min 11 s chapter.
-- Files ending in **ES-EN** include Spanish and English narration and selectable subtitles. Spanish plays first. The other films have English narration and subtitles. Both voices are synthetic.
-- **OpenMC-W-arc-dpa.zip** includes the calculation scripts, response table, statepoints and verification results.
-- **W7X-render-assets.zip** contains four Blender scenes and both lossless narration tracks. **SHA256SUMS** covers the media and calculation archives.
+The W7-X baffle supplies the geometric reference. The D–T source is hypothetical. These results are model estimates of the local tungsten response.
 
-[Film guide and animations](https://github.com/eealanoca/w7x-neutron-damage#readme) · [Literature by chapter](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.3.0/notes/SOURCES.md) · [Fusion and cascade excerpts](https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.2.0)
+[English guide and GIFs](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/README.md) · [Numerical checks](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/notes/v1.4.0/README.md) · [Blender project](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W-Cascade.blend) · [Data and methods](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-methods.zip)
+
+## Daño por irradiación en tungsteno
+
+Los tres MP4 contienen narración y subtítulos en español e inglés. En la película completa, la dinámica molecular comienza en **08:24**, la comparación NRT y arc-dpa en **27:11** y el capítulo de cinética y mecánica en **30:21**. La malla de CalculiX aparece en **36:43**. El desplazamiento indicado por el color conserva sus unidades físicas aunque se amplíe la geometría.
+
+La fuente D–T es hipotética. La geometría toma como referencia una loseta del deflector de W7-X. El archivo de datos incluye la guía interactiva y las simulaciones de referencia.
+
+[Guía en español y GIF](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/README.es.md) · [Guion en español](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/voice/v1.4.0/transcript-es.md) · [English transcript](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/voice/v1.4.0/transcript-en.md)

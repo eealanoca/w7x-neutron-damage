@@ -1,0 +1,121 @@
+{
+  "LAMMPS": "30 Sep 2026 Update 2",
+  "OVITO": "3.18.0",
+  "atoms": 43904,
+  "lattice_parameter_angstrom": 3.1652,
+  "potential_sha256": "1c2fc709d0f0b7e11e98a2baeffd619bd6ad070afae3a641001621fbff0d288e",
+  "runs": [
+    {
+      "impulse": 1,
+      "states": 156,
+      "t_ps": 10.39208554170542,
+      "peak_pairs": 31,
+      "final_pairs": 3,
+      "archive_arrays_verified": [
+        "t",
+        "step",
+        "xyz",
+        "factor",
+        "id",
+        "pka",
+        "ws",
+        "vac",
+        "inter",
+        "energy"
+      ],
+      "ovito_site_arrays_verified": [
+        "vac",
+        "inter",
+        "ws"
+      ],
+      "final_dump_sha256": "82308e53a79eaeee0a16f21060514a1eb16d1f38784f583df4efadff2db16339"
+    },
+    {
+      "impulse": 2,
+      "states": 62,
+      "t_ps": 11.03239475902906,
+      "peak_pairs": 23,
+      "final_pairs": 5,
+      "archive_arrays_verified": [
+        "t",
+        "step",
+        "xyz",
+        "factor",
+        "id",
+        "pka",
+        "ws",
+        "vac",
+        "inter",
+        "energy"
+      ],
+      "ovito_site_arrays_verified": [
+        "vac",
+        "inter",
+        "ws"
+      ],
+      "final_dump_sha256": "e3f70311d8ac6cab040777ffbbec41fa0e21e4b633f71dc34a44601e474c3881"
+    },
+    {
+      "impulse": 3,
+      "states": 62,
+      "t_ps": 10.26627759835959,
+      "peak_pairs": 34,
+      "final_pairs": 10,
+      "archive_arrays_verified": [
+        "t",
+        "step",
+        "xyz",
+        "factor",
+        "id",
+        "pka",
+        "ws",
+        "vac",
+        "inter",
+        "energy"
+      ],
+      "ovito_site_arrays_verified": [
+        "vac",
+        "inter",
+        "ws"
+      ],
+      "final_dump_sha256": "0421402a90bba964599b4aab465f5023d2f8aee1b5e84054f80b4df6a153c43c"
+    },
+    {
+      "impulse": 4,
+      "states": 62,
+      "t_ps": 11.07316813291025,
+      "peak_pairs": 37,
+      "final_pairs": 10,
+      "archive_arrays_verified": [
+        "t",
+        "step",
+        "xyz",
+        "factor",
+        "id",
+        "pka",
+        "ws",
+        "vac",
+        "inter",
+        "energy"
+      ],
+      "ovito_site_arrays_verified": [
+        "vac",
+        "inter",
+        "ws"
+      ],
+      "final_dump_sha256": "429d778b70ef0d708c59afc91e40b7eb6f8e6b0c685c2a82c7b75f1581761320"
+    }
+  ],
+  "relaxation_checked": [
+    {
+      "sites": 16000,
+      "atoms": 15999,
+      "visible_atoms": 58
+    },
+    {
+      "sites": 16000,
+      "atoms": 16001,
+      "visible_atoms": 60
+    }
+  ]
+}

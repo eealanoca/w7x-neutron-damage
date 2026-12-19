@@ -1,106 +1,100 @@
-# Neutron displacement damage in tungsten
+# Neutron damage in tungsten
 
-![A rotating Wendelstein 7-X assembly opens to show the cryostat, ports, 50 non-planar coils, 20 planar coils and plasma vessel.](notes/animations/assembly.gif)
+**[Español](README.es.md)** · [Full film][full] · [Displacement cascades][md] · [Hardening and swelling][mech] · [Release files][release]
 
-**What remains in tungsten ten picoseconds after a neutron collision?** In one simulated cascade the count peaks at **31 Frenkel pairs**. At 10.392 ps, three vacancies and three self-interstitial atoms remain.
+![The Wendelstein 7-X assembly opens to reveal the plasma vessel, ports and magnetic coils.](notes/animations/assembly.gif)
 
-The model uses the [BM1v vertical baffle geometry](https://doi.org/10.1088/1741-4326/acaf0e) from Wendelstein 7-X. The 14.1 MeV deuterium–tritium source is hypothetical. [W7-X operates without tritium fuel](https://www.ipp.mpg.de/16931/einfuehrung).
+In one tungsten cascade, the number of Frenkel pairs peaks at **31**. Just **3** remain at 10.392 ps. What can those three pairs tell us about the mechanical response of an entire tile after a year of irradiation?
 
-## Watch the film
+The film follows a primary knock-on atom, counts surviving defects and then changes scale. A separate neutron transport calculation supplies the depth-dependent source for a year of defect kinetics. The last chapter shows how the size distribution of those defects affects hardening and swelling.
 
-| 1080p · 60 fps | Spanish and English | English |
-|---|---|---|
-| **Full film** · 32 min 44 s | [Download bilingual MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-60fps-ES-EN.mp4) | [Download English MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-60fps.mp4) |
-| **NRT and arc-dpa** · 4 min 11 s | [Download bilingual chapter](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-dose-ES-EN.mp4) | [Download English chapter](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-dose.mp4) |
-| **Fusion and cascade** · 5 min 43 s | [Download bilingual excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-cascade-ES-EN.mp4) | [Download English excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/Cascade-60fps.mp4) |
+The [BM1v vertical baffle on Wendelstein 7-X][baffle] provides the geometric reference. The **14.1 MeV D–T exposure is hypothetical**. [W7-X operates without tritium fuel][ipp]. All annual results below refer to the modelled tungsten tile.
 
-The bilingual files start in Spanish. Use the player's **Audio** and **Subtitles** menus to select either language independently. The figures and labels are in English. Both narrations use synthetic male voices.
+## Watch in Spanish or English
 
-[Spanish subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/es.srt) · [English subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/en.srt) · [Spanish transcript](voice/narration-es.txt) · [English transcript](voice/narration.txt) · [Still frames](notes/preview.jpg) · [All release files](https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.3.0)
-
-## From fusion to a displacement cascade
-
-Times refer to the full film. The loops use different time scales to show the collision and subsequent changes in the crystal.
-
-| 01 · Deuterium–tritium fusion | 02 · Elastic scattering in tungsten |
-|:---|:---|
-| ![Deuterium and tritium nuclei fuse into helium-4 and a neutron.](notes/animations/fusion.gif) | ![The neutron deflects by 9.16 degrees and transfers momentum to a tungsten-183 nucleus.](notes/animations/scattering.gif) |
-| **04:16 · Reaction schematic**<br>The neutron carries about 14.1 MeV. The helium-4 nucleus carries about 3.5 MeV. | **06:58 · Geant4**<br>In [event 67,335](data/geant4/replay_w.csv), the neutron transfers 1,997.5 eV to a ¹⁸³W nucleus. |
-
-| 03 · Ballistic energy transfer | 04 · Defect production and recovery |
-|:---|:---|
-| ![The primary knock-on atom transfers kinetic energy to neighbouring tungsten atoms, shown in amber.](notes/animations/cascade.gif) | ![Vacant sites and cells with self-interstitials appear and then disappear as the cascade cools.](notes/animations/recovery.gif) |
-| **09:39 · LAMMPS**<br>After accounting for electronic energy loss, a [1,682.2 eV impulse](notes/METHODS.md) initiates a cascade in tungsten at 300 K. | **10:52 · Wigner–Seitz analysis**<br>Circles mark vacancies. Diamonds mark cells containing self-interstitial atoms (SIAs). A ×2 label counts two SIAs in one cell. |
-
-At **10:13** and **11:30** the film shows individual transfers in synchronised 3D and planar views. Atom 32,957 leaves a vacancy in the first example. In another part of the cascade, atom 33,014 fills a vacancy. The [event records](data/dense/events.json) identify both sites and their occupants. The [illustrated terminology guide](notes/TERMINOLOGY.md) explains how the counts are obtained.
-
-## From a single recoil to a tile-averaged dose
-
-| Quantity | Result | Basis |
+| Film · 1080p at 60 fps | Duration | Subtitles |
 |---|---:|---|
-| Residual Frenkel pairs | 3 | [One LAMMPS trajectory](data/md1.npz) at 10.392 ps |
-| Expected Frenkel pair count | 3.54 | [Athermal recombination correction](notes/METHODS.md) for the selected recoil |
-| Linear NRT estimate | 1.0396 dpa | [OpenMC damage energy](data/openmc/WDT/responses.csv), MT 444 at 90 eV |
-| NRT-dpa | **2.627918 ± 0.001697** | [JEFF-3.3 DPA](notes/ARC_DPA.md), MT 901 |
-| arc-dpa | **0.415722 ± 0.000271** | [Same histories and evaluation](data/arc/comparison.csv), MT 900 |
+| **[From fusion to the mechanical response of tungsten][full]** | 38:25.5 | [ES](voice/v1.4.0/W7X-completo-ES-EN.es.srt) · [EN](voice/v1.4.0/W7X-completo-ES-EN.en.srt) |
+| [Displacement cascades and recombination][md] | 05:00 | [ES](voice/v1.4.0/W7X-cascadas-ES-EN.es.srt) · [EN](voice/v1.4.0/W7X-cascadas-ES-EN.en.srt) |
+| [Defect kinetics, hardening and swelling][mech] | 08:04.5 | [ES](voice/v1.4.0/W7X-tungsteno-ES-EN.es.srt) · [EN](voice/v1.4.0/W7X-tungsteno-ES-EN.en.srt) |
 
-**Chapter 44 starts at 28:33** and compares the last two rows for 5 mm of natural tungsten at 1 MW/m² for 365 days. The athermal recombination correction reduces the predicted displacement dose by **84.18%**. At a common threshold of 70 eV the linear MT 444 estimate rises to 1.3366 dpa. The remaining difference between NRT estimates comes from the choice of damage response.
+Each MP4 contains both narrations and both subtitle tracks. Spanish plays by default. Select **Audio → English** in a player with track selection, then choose subtitles independently. Both voices are synthetic. Figure labels are in English.
 
-The annual comparison appears at **30:32**, the depth profile at **30:56** and the independent runs at **31:40**. A [third run with 2.4 million histories](data/arc/validation.json) gives 2.627724 ± 0.001122 NRT-dpa and 0.415731 ± 0.000180 arc-dpa. All error bars represent one Monte Carlo standard error. [Download the OpenMC records and verification scripts](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/OpenMC-W-arc-dpa.zip).
+[English transcript](voice/v1.4.0/transcript-en.md) · [Spanish transcript](voice/v1.4.0/transcript-es.md) · [Frame gallery](notes/v1.4.0/overview.jpg) · [Editable Blender cascade][blend]
 
-OpenMC supplies the vacuum flight and the exposure calculation. The scattering event comes from an independent Geant4 history. Its recoil direction and estimated damage energy set the initial condition for the molecular dynamics. Displacements per atom measure accumulated exposure. The number of defects remaining after one cascade depends on recombination and the observation time.
+## From fusion to a first collision
+
+All timestamps refer to the full film. The GIFs compress time for viewing. Where a simulation clock is present, it gives the physical time.
+
+| 04:16 · D–T fusion | 06:58 · Elastic scattering on tungsten |
+|:---|:---|
+| ![Deuterium and tritium nuclei fuse into helium-4 and a neutron.](notes/animations/fusion.gif) | ![Neutron deflection and the recoil of a tungsten-183 nucleus.](notes/animations/scattering.gif) |
+| The neutron carries about 14.1 MeV. The helium-4 nucleus carries about 3.5 MeV. | In [Geant4 history 67,335](data/geant4/replay_w.csv), the neutron transfers 1,997.5 eV to a ¹⁸³W nucleus. |
+
+The OpenMC vacuum flight and the Geant4 collision come from independent histories. The recoil direction and [estimated damage energy](notes/METHODS.md) set the initial conditions for molecular dynamics.
+
+## Which defects survive the cascade?
+
+| 09:39 · Ballistic transfer | 10:52 · Recovery of the lattice |
+|:---|:---|
+| ![A ring follows tungsten atom 32,957 as it transfers kinetic energy to neighbouring atoms.](notes/animations/cascade.gif) | ![Vacancy and interstitial markers appear and disappear during the cascade.](notes/animations/recovery.gif) |
+| **LAMMPS** starts atom 32,957 with 1,682.2 eV in tungsten at 300 K. The ring tracks that atom. Amber highlights energetic neighbours. | **OVITO** assigns atoms to reference sites. Circles mark vacancies. Diamonds mark sites with self-interstitial atoms (SIAs). A ×2 mark counts two SIAs at the same site. |
+
+At **10:13** and **11:30**, synchronised 3D and planar views show [two local transfers](data/dense/events.json). One creates a vacancy. In the other, atom 33,014 fills a vacant site. The [four overlapping cascades](data/ovito) at **15:35** use the same periodic cell. We checked site occupancies in **342 complete states of 43,904 atoms**. The Blender close-up follows 261 atoms through 741 more finely spaced samples.
+
+## From displacement dose to hardening
+
+At **27:11**, the film compares two responses scored on the same OpenMC neutron tracks in 5 mm of natural tungsten. The incident neutron energy current is 1 MW/m² for 365 days.
+
+| Quantity | Result | Interpretation |
+|---|---:|---|
+| Linear damage-energy conversion | 1.0396 dpa | [MT 444](data/openmc/WDT/responses.csv), 90 eV threshold |
+| NRT-dpa | **2.627918 ± 0.001697** | [JEFF-3.3 DPA, MT 901](notes/ARC_DPA.md) |
+| arc-dpa | **0.415722 ± 0.000271** | [Same histories, MT 900](data/arc/comparison.csv) with athermal recombination |
+
+The quoted errors describe Monte Carlo sampling. The arc-dpa response is 84.18% lower than the matched NRT response. It estimates primary damage after prompt recombination. The year-end inventory also depends on migration, clustering and losses during irradiation.
+
+## How the defect population changes the tile
+
+| 33:57 · Dislocation pinning | 34:28.5 · Vickers indentation |
+|:---|:---|
+| ![A dislocation bows between obstacles as the spacing decreases.](notes/animations/pinning.gif) | ![A Vickers indenter leaves different residual impressions in the two specimens.](notes/animations/vickers.gif) |
+| The diagram illustrates the obstacle spacing used in the dispersed barrier hardening model. | The animation illustrates the [1W25 measurements][hu] in fission-irradiated tungsten. Hardness rose from **3.69 to 4.30 GPa**. At equal force, the harder specimen retains a smaller impression. |
+
+| 36:43 · Mechanical mesh and nodal displacement | 37:16 · Heat transfer across the interfaces |
+|:---|:---|
+| ![The hexahedral mesh becomes transparent and gives way to the nodal displacement field in micrometres.](notes/animations/mesh.gif) | ![Triangular elements at the tungsten, graphite and CuCrZr interface give way to the temperature field.](notes/animations/thermal.gif) |
+| **CalculiX** resolves 2,560 hexahedra in a quarter tile. Colour shows unscaled displacement in µm. The animation reveals a static solution with displacements magnified up to 400×. | **FEniCSx** resolves the solid half-section with 683,758 triangles. The mesh gives way to the steady temperature field under an added surface load of 100 kW/m². |
+
+In the [reference calculation](data/annual/day-365.csv) at 349.5 K, the predicted hardness increase is **4.35 GPa** for a 1 nm minimum obstacle diameter. Raising that cutoff to 2 nm reduces the estimate to **1.71 GPa**. The swelling calculation retains all cluster sizes.
+
+The model gives **0.1037% free volumetric swelling**. A free 100 mm tile lengthens by **34.56 µm**. With both in-plane directions restrained at fixed temperature, the [mean in-plane stress](data/annual/calculix.csv) is **−195.73 MPa**. These ideal support conditions and the assumed primary cluster distribution limit the interpretation. The calculation does not determine component lifetime.
+
+## Data and verification
+
+[Methods and sensitivities](notes/v1.4.0/README.md) · [Numerical archive and offline viewer][methods] · [Literature](notes/SOURCES.md) · [Geometry licences](notes/licenses) · [SHA-256 hashes](notes/v1.4.0/SHA256SUMS)
 
 <details>
-<summary><strong>Chapter index and simulation records</strong></summary>
+<summary>Check the downloaded files and reproduce the six new GIFs</summary>
 
-| Time | Subject | Evidence |
-|---|---|---|
-| 00:36 | Vessel, superconducting coils, plasma boundary and baffle | [Geometry](data/geometry) |
-| 04:16 | D–T energy partition and neutron flight | [OpenMC vacuum segment](data/free-flight.h5) |
-| 05:33 | First collision in 5 mm of natural tungsten | [Geant4 histories](data/geant4) |
-| 06:58 | Scattering on ¹⁸³W and primary knock-on atom | [Event 67,335](data/geant4/replay_w.csv) |
-| 09:39 | Ballistic energy transfer | [LAMMPS trajectory subset](data/md1.npz) |
-| 10:13 | Creation of a vacancy and a self-interstitial | [First transfer](data/dense/events.json) |
-| 10:52 | Peak disorder and defect survival | [Full final cell](data/end1.dump.gz) |
-| 11:30 | Transfer of atom 33,014 between Wigner–Seitz cells | [Local replay](data/zoom.npz) |
-| 12:46 | NRT and athermal recombination correction | [Recoil spectrum](data/recoils.csv) |
-| 15:35 | Four overlapping displacement cascades | [Relaxed volumes](data/relaxation.csv) |
-| 18:19 | Linear MT 444 dose in the tungsten tile | [OpenMC statepoints](data/openmc) |
-| 21:00 | Heat sink, interface, steel tube and coolant | [Scores by material](data/openmc/WDT/responses.csv) |
-| 28:33 | Matched NRT and arc-dpa, depth and uncertainty | [Dose calculation](notes/ARC_DPA.md) · [20 layers](data/arc/WDT-depth.csv) |
+Place the release assets in one directory. From the repository root, run the following commands with Python 3, FFmpeg and Gifsicle installed. The first command checks all downloads. The second verifies the two languages, the caption text and the numerical tables. The third rebuilds the six GIFs from the published chapters.
 
-Particle sizes, flight times and camera distances use different display scales. Plasma light is illustrative. The cryostat, ports and baffle cross-section are approximations.
+~~~sh
+(cd /path/to/downloads && sha256sum -c SHA256SUMS)
+python research/check_v14.py /path/to/downloads
+python film/release_previews.py /path/to/downloads --out builds/previews
+~~~
+
+The [original numerical checks](notes/VALIDATION.md) and [transport methods](notes/METHODS.md) cover the source campaign. The [v1.4.0 verification record](notes/v1.4.0/README.md) documents the revised timeline, kinetic calculations and mechanical fields.
 
 </details>
 
-## Research materials
-
-[Calculation methods](notes/METHODS.md) · [Literature by chapter](notes/SOURCES.md) · [Validation](notes/VALIDATION.md) · [Blender scenes and bilingual audio](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-render-assets.zip) · [Geometry licences](notes/licenses)
-
-<details>
-<summary><strong>Reproduce the numerical checks and animations</strong></summary>
-
-Use Python 3.12 at the repository root. The geometry check also needs g++ with C++17 support. The archived data can be checked independently of the simulators. The first script regenerates the derived transport and recoil tables from the supplied records.
-
-~~~sh
-python -m pip install numpy pandas h5py
-python research/events.py
-python research/analyze.py
-python research/benchmarks.py
-python research/verify.py
-python research/arc_reduce.py
-python research/arc_check.py
-python research/overlap.py
-python research/geometry.py
-~~~
-
-To regenerate the five animations from the recorded trajectories and meshes, install FFmpeg, Gifsicle and the Python dependencies. The renderer requires an OpenGL 3.3 context through EGL.
-
-~~~sh
-python -m pip install -r requirements.txt
-python film/previews.py --optimize
-~~~
-
-The [edition checks](notes/editions.json) compare the encoded video streams. The [pixel audit](notes/pixel-check.json) covers all 117,840 frames. To check the downloaded files, use the [bilingual checksums](notes/Bilingual.sha256) or the [complete release checksums](notes/CHECKSUMS.sha256).
-
-</details>
+[full]: https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-completo-ES-EN.mp4
+[md]: https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-cascadas-ES-EN.mp4
+[mech]: https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-tungsteno-ES-EN.mp4
+[blend]: https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W-Cascade.blend
+[methods]: https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-methods.zip
+[release]: https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.4.0
+[hu]: https://www.osti.gov/servlets/purl/1327659#page=8
+[baffle]: https://doi.org/10.1088/1741-4326/acaf0e
+[ipp]: https://www.ipp.mpg.de/16931/einfuehrung

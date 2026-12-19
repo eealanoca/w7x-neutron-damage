@@ -1,0 +1,66 @@
+{
+  "file": "W7X-cascadas-ES-EN.mp4",
+  "sha256": "69d5f8ef0602fe1c8a095aed445cf0ba26ab3776099dfc4c9102d84ddce8fa55",
+  "timing_verified": true,
+  "video_frames": 18000,
+  "fps": 60,
+  "resolution": "1920x1080",
+  "duration_s": 300,
+  "chapters": 8,
+  "tracks": {
+    "es": {
+      "ms": 300000,
+      "sample_rate": 48000,
+      "subtitles": 73,
+      "peak": 0.691990077495575,
+      "rms": 0.08953988518745391
+    },
+    "en": {
+      "ms": 300000,
+      "sample_rate": 48000,
+      "subtitles": 65,
+      "peak": 0.79583740234375,
+      "rms": 0.08807110930199677
+    }
+  },
+  "new_section_luma_sample_sha256": "58502d4f6a5bf101410d0aeed406e9d2eae1b40fe135044463c8444533c6ea66",
+  "longest_identical_sample_frames": 3,
+  "low_contrast_frames_inclusive": [
+    [
+      0,
+      1
+    ],
+    [
+      2217,
+      2220
+    ],
+    [
+      4497,
+      4500
+    ],
+    [
+      6537,
+      6541
+    ],
+    [
+      8877,
+      8881
+    ],
+    [
+      11157,
+      11161
+    ],
+    [
+      13377,
+      13381
+    ],
+    [
+      15717,
+      15721
+    ],
+    [
+      17997,
+      17999
+    ]
+  ]
+}

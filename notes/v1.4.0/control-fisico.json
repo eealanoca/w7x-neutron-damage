@@ -1,0 +1,41 @@
+{
+  "cases": [
+    "layer",
+    "pka",
+    "split",
+    "heat"
+  ],
+  "days_checked": 1464,
+  "Hu_loops_GPa": 0.6354044187522951,
+  "mm_states": 1201,
+  "first_observed_changes_ps": [
+    [
+      0.0,
+      10
+    ],
+    [
+      11.351999999999999,
+      9
+    ],
+    [
+      37.7917,
+      8
+    ],
+    [
+      64.2471,
+      7
+    ],
+    [
+      132.802,
+      6
+    ]
+  ],
+  "steps_ends_at_ps": 192.432,
+  "max_balance_pct": [
+    0.004348190612868397,
+    0.004048702411163507
+  ],
+  "annual_mean_recombination_pct": 50.76593780687024,
+  "annual_mean_renewal_pct": 48.93677590306759,
+  "annual_mean_retained_pct": 0.2933787460024497
+}

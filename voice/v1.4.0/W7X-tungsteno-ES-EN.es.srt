@@ -1,0 +1,632 @@
+1
+00:00:00,533 --> 00:00:05,138
+En un año, la dosis corregida alcanza
+0,416 desplazamientos por átomo.
+
+2
+00:00:05,463 --> 00:00:08,542
+¿Cuántos de esos defectos siguen
+presentes al terminar la irradiación?
+
+3
+00:00:08,868 --> 00:00:12,360
+La velocidad de migración depende
+de la temperatura del metal.
+
+4
+00:00:12,685 --> 00:00:15,570
+En la loseta del deflector, el tungsteno
+
+5
+00:00:15,570 --> 00:00:19,050
+absorbe cerca de 188
+vatios de origen nuclear.
+
+6
+00:00:19,375 --> 00:00:22,442
+El calor atraviesa la lámina
+de grafito y el disipador
+
+7
+00:00:22,442 --> 00:00:25,883
+de cobre aleado hasta llegar
+al tubo refrigerado por agua.
+
+8
+00:00:27,033 --> 00:00:30,433
+El corte muestra la solución estacionaria
+de la ecuación de conducción.
+
+9
+00:00:30,758 --> 00:00:34,319
+Para aislar el calentamiento
+nuclear, se fija la temperatura
+
+10
+00:00:34,319 --> 00:00:38,327
+del agua en 300 kelvin y se excluye
+el flujo de calor del plasma.
+
+11
+00:00:38,652 --> 00:00:43,534
+El tungsteno alcanza una temperatura
+media de 349,5 kelvin.
+
+12
+00:00:43,860 --> 00:00:46,094
+Entre las dos caras de la loseta,
+
+13
+00:00:46,094 --> 00:00:49,298
+la diferencia media es
+de apenas 0,54 kelvin.
+
+14
+00:00:49,624 --> 00:00:52,676
+Con la temperatura de la cara
+posterior como condición
+
+15
+00:00:52,676 --> 00:00:56,383
+de contorno, un cálculo unidimensional
+reproduce ese gradiente.
+
+16
+00:00:57,533 --> 00:00:59,916
+Tras los cuatro impulsos
+de retroceso, la celda
+
+17
+00:00:59,916 --> 00:01:02,844
+de dinámica molecular conservaba
+diez pares de Frenkel.
+
+18
+00:01:03,448 --> 00:01:06,557
+A partir de esas posiciones,
+el método de Monte Carlo
+
+19
+00:01:06,557 --> 00:01:10,049
+cinético resuelve la migración
+mediante saltos discretos.
+
+20
+00:01:10,653 --> 00:01:14,328
+Los círculos vacíos señalan
+las vacancias. Al recombinarse
+
+21
+00:01:14,328 --> 00:01:17,777
+con un autointersticial,
+desaparecen ambos defectos.
+
+22
+00:01:18,380 --> 00:01:23,545
+En esta trayectoria se pierden cuatro
+pares en unos 192 picosegundos.
+
+23
+00:01:24,149 --> 00:01:27,883
+De los seis intersticiales restantes,
+tres forman parte de agregados.
+
+24
+00:01:29,033 --> 00:01:34,354
+Incluso con idénticas posiciones iniciales,
+la secuencia de saltos varía entre réplicas.
+
+25
+00:01:34,819 --> 00:01:39,140
+Cada fila reúne 64 simulaciones
+de una misma configuración.
+
+26
+00:01:39,605 --> 00:01:42,862
+A los diez nanosegundos,
+de los tres pares que
+
+27
+00:01:42,862 --> 00:01:46,563
+dejó la primera cascada
+quedan, en promedio, 1,83.
+
+28
+00:01:47,028 --> 00:01:49,608
+En la celda sometida a cuatro impulsos,
+
+29
+00:01:49,608 --> 00:01:52,939
+la media es de 5,72 pares
+de los diez iniciales.
+
+30
+00:01:53,404 --> 00:01:57,743
+Ambos ensayos describen la evolución
+temprana de celdas concretas.
+
+31
+00:01:57,743 --> 00:02:01,383
+La exposición anual exige
+incorporar nuevas cascadas.
+
+32
+00:02:02,533 --> 00:02:05,586
+Cada lámina representa un cuarto
+de milímetro de tungsteno.
+
+33
+00:02:05,994 --> 00:02:07,802
+La dosis corregida de cada capa,
+
+34
+00:02:07,802 --> 00:02:10,515
+multiplicada por la densidad
+atómica y dividida
+
+35
+00:02:10,515 --> 00:02:14,956
+por el tiempo de exposición, da la tasa
+de producción de pares equivalentes.
+
+36
+00:02:15,364 --> 00:02:19,867
+En la cara expuesta, esa tasa supera
+en un 51 por ciento a la de la última capa.
+
+37
+00:02:20,274 --> 00:02:24,297
+La dosis ya incorpora la recombinación
+atérmica de la cascada primaria.
+
+38
+00:02:24,705 --> 00:02:26,739
+Aplicar además la fracción de supervivencia
+
+39
+00:02:26,739 --> 00:02:29,383
+de las dos celdas introduciría
+un sesgo en la fuente.
+
+40
+00:02:30,533 --> 00:02:33,906
+La producción acumulada crece
+a ritmo constante. La concentración
+
+41
+00:02:33,906 --> 00:02:37,525
+de vacancias, en cambio, apenas
+varía después de la segunda semana.
+
+42
+00:02:37,913 --> 00:02:42,419
+En el modelo, la recombinación elimina
+cerca de la mitad de los pares producidos.
+
+43
+00:02:42,806 --> 00:02:45,430
+Una cascada posterior
+puede atravesar una región
+
+44
+00:02:45,430 --> 00:02:47,651
+ya dañada y reorganizar su estructura.
+
+45
+00:02:48,039 --> 00:02:51,148
+Ese solapamiento se aproxima
+mediante una tasa de renovación
+
+46
+00:02:51,148 --> 00:02:53,933
+del volumen, común a todos
+los tamaños de agregado.
+
+47
+00:02:54,321 --> 00:02:56,994
+Con esta hipótesis,
+al cabo de un año permanece
+
+48
+00:02:56,994 --> 00:03:00,383
+alrededor del 0,29 por ciento
+de la producción acumulada.
+
+49
+00:03:01,533 --> 00:03:05,318
+Una concentración estable también puede
+ser consecuencia de un límite numérico.
+
+50
+00:03:05,644 --> 00:03:08,780
+En el cálculo inicial, casi
+todos los intersticiales se
+
+51
+00:03:08,780 --> 00:03:12,005
+acumulaban en los agregados
+de mayor tamaño permitido.
+
+52
+00:03:12,331 --> 00:03:15,433
+La formulación revisada
+incluye agregados en la fuente
+
+53
+00:03:15,433 --> 00:03:18,222
+y tiene en cuenta
+el solapamiento de cascadas.
+
+54
+00:03:18,549 --> 00:03:23,139
+Al ampliar el límite de 256 a 768
+intersticiales, la fracción que
+
+55
+00:03:23,139 --> 00:03:27,820
+alcanza el borde de la red cae
+más de siete órdenes de magnitud.
+
+56
+00:03:28,146 --> 00:03:31,572
+El incremento de tensión
+de flujo apenas cambia. Queda por
+
+57
+00:03:31,572 --> 00:03:35,383
+determinar qué agregados
+obstaculizan la deformación plástica.
+
+58
+00:03:36,533 --> 00:03:40,400
+La línea clara representa una dislocación
+en su plano de deslizamiento.
+
+59
+00:03:40,728 --> 00:03:43,542
+Bajo una tensión cortante,
+los segmentos libres avanzan
+
+60
+00:03:43,542 --> 00:03:46,344
+mientras los obstáculos
+retienen puntos de la línea.
+
+61
+00:03:46,672 --> 00:03:49,465
+Cuanto menor es la separación
+entre obstáculos, mayor es
+
+62
+00:03:49,465 --> 00:03:52,399
+la tensión necesaria para que
+la dislocación los supere.
+
+63
+00:03:52,726 --> 00:03:56,588
+Para una sola familia de obstáculos,
+el modelo de barreras dispersas
+
+64
+00:03:56,588 --> 00:04:00,822
+relaciona ese incremento de tensión
+con la densidad y el diámetro medio.
+
+65
+00:04:01,150 --> 00:04:03,972
+A diámetro y resistencia
+constantes, cuadruplicar
+
+66
+00:04:03,972 --> 00:04:06,883
+la densidad duplica
+el endurecimiento calculado.
+
+67
+00:04:08,033 --> 00:04:10,449
+En el ensayo Vickers se
+presiona una pirámide
+
+68
+00:04:10,449 --> 00:04:12,900
+de diamante contra la superficie del metal.
+
+69
+00:04:13,229 --> 00:04:17,379
+Al retirar la carga se miden las dos
+diagonales de la huella residual.
+
+70
+00:04:17,708 --> 00:04:20,143
+A igual fuerza, la dureza es inversamente
+
+71
+00:04:20,143 --> 00:04:23,026
+proporcional al cuadrado
+de la diagonal media.
+
+72
+00:04:23,354 --> 00:04:27,790
+En una muestra de tungsteno
+irradiada en un reactor de fisión
+
+73
+00:04:27,790 --> 00:04:32,607
+a 90 grados Celsius, la dureza
+pasó de 3,69 a 4,30 gigapascales.
+
+74
+00:04:32,935 --> 00:04:36,883
+Eso equivale a una reducción de algo
+más del siete por ciento en la diagonal.
+
+75
+00:04:38,033 --> 00:04:41,646
+En esa misma muestra,
+la microscopía electrónica reveló
+
+76
+00:04:41,646 --> 00:04:45,612
+lazos de dislocación de 3,08
+nanómetros de diámetro medio.
+
+77
+00:04:45,940 --> 00:04:48,570
+Con el diámetro y la densidad
+medidos se calcula
+
+78
+00:04:48,570 --> 00:04:51,510
+la contribución de los lazos
+a la tensión de flujo.
+
+79
+00:04:51,837 --> 00:04:55,816
+Al multiplicarla por
+el factor empírico de 3,2 se
+
+80
+00:04:55,816 --> 00:05:00,046
+obtiene un aumento de dureza
+de 0,64 gigapascales.
+
+81
+00:05:00,374 --> 00:05:04,751
+El incremento total medido
+fue de 0,61 gigapascales.
+
+82
+00:05:05,078 --> 00:05:08,470
+La proximidad de ambas cifras
+es orientativa. El ensayo
+
+83
+00:05:08,470 --> 00:05:12,383
+incluye otros defectos y corresponde
+a un espectro de fisión.
+
+84
+00:05:13,533 --> 00:05:16,368
+Para la loseta, los diámetros
+proceden de la distribución
+
+85
+00:05:16,368 --> 00:05:18,596
+de agregados calculada al término del año.
+
+86
+00:05:18,920 --> 00:05:22,532
+Los intersticiales agrupados
+se representan como lazos
+
+87
+00:05:22,532 --> 00:05:26,167
+y las vacancias agrupadas,
+como cavidades esféricas.
+
+88
+00:05:26,491 --> 00:05:29,701
+Si actúan como barreras
+a partir de un nanómetro,
+
+89
+00:05:29,701 --> 00:05:32,805
+el aumento de dureza es
+de 4,35 gigapascales.
+
+90
+00:05:33,129 --> 00:05:39,425
+Al elevar el umbral a dos nanómetros,
+la estimación baja a 1,71 gigapascales.
+
+91
+00:05:39,749 --> 00:05:42,521
+La diferencia se debe
+al peso de los agregados más
+
+92
+00:05:42,521 --> 00:05:45,883
+pequeños en el cálculo
+de la resistencia al deslizamiento.
+
+93
+00:05:47,033 --> 00:05:50,334
+El cambio de volumen se calcula
+con la población completa
+
+94
+00:05:50,334 --> 00:05:54,130
+de defectos, incluidos los que
+apenas frenan las dislocaciones.
+
+95
+00:05:54,605 --> 00:05:57,603
+En el tungsteno,
+la contracción de la red alrededor
+
+96
+00:05:57,603 --> 00:06:01,338
+de una vacancia equivale a 0,36
+veces el volumen de un átomo.
+
+97
+00:06:01,813 --> 00:06:06,810
+Un autointersticial produce
+una expansión de 1,38 volúmenes atómicos.
+
+98
+00:06:07,285 --> 00:06:11,534
+Al ponderar los volúmenes de relajación
+por la concentración de cada especie,
+
+99
+00:06:11,534 --> 00:06:14,129
+la contribución positiva
+de los intersticiales
+
+100
+00:06:14,129 --> 00:06:16,757
+supera la contracción
+debida a las vacancias.
+
+101
+00:06:17,232 --> 00:06:21,383
+El resultado neto es un hinchamiento
+libre del 0,104 por ciento.
+
+102
+00:06:22,533 --> 00:06:25,707
+En una loseta libre de cien
+milímetros de longitud,
+
+103
+00:06:25,707 --> 00:06:30,216
+el hinchamiento calculado produce
+un alargamiento de 34,6 micrómetros.
+
+104
+00:06:30,589 --> 00:06:32,320
+La malla muestra el desplazamiento
+
+105
+00:06:32,320 --> 00:06:34,753
+de los nodos amplificado
+cuatrocientas veces.
+
+106
+00:06:35,125 --> 00:06:38,858
+Al impedir la expansión
+en las dos direcciones del plano,
+
+107
+00:06:38,858 --> 00:06:42,681
+la tensión media de compresión
+alcanza 196 megapascales.
+
+108
+00:06:43,054 --> 00:06:45,217
+Esta tensión corresponde exclusivamente
+
+109
+00:06:45,217 --> 00:06:48,193
+al hinchamiento por
+irradiación a temperatura fija.
+
+110
+00:06:48,565 --> 00:06:51,303
+Para determinar la carga
+sobre los apoyos reales hacen
+
+111
+00:06:51,303 --> 00:06:54,383
+falta la rigidez de las uniones
+y la precarga del montaje.
+
+112
+00:06:55,533 --> 00:06:59,775
+La temperatura del tungsteno depende
+también del calor que recibe del plasma.
+
+113
+00:07:00,098 --> 00:07:03,491
+Como prueba de sensibilidad,
+se añaden cien kilovatios por metro
+
+114
+00:07:03,491 --> 00:07:07,345
+cuadrado a la cara expuesta,
+manteniendo la misma fuente de neutrones.
+
+115
+00:07:07,669 --> 00:07:12,977
+La temperatura media pasa
+de 349,5 a 420,8 kelvin.
+
+116
+00:07:13,300 --> 00:07:17,590
+Al integrar de nuevo las ecuaciones
+cinéticas durante un año,
+
+117
+00:07:17,590 --> 00:07:21,688
+el hinchamiento disminuye
+del 0,104 al 0,095 por ciento.
+
+118
+00:07:22,011 --> 00:07:23,994
+La magnitud de este cambio depende
+
+119
+00:07:23,994 --> 00:07:26,883
+de las movilidades
+adoptadas para los defectos.
+
+120
+00:07:28,033 --> 00:07:30,573
+A la temperatura de referencia,
+la distribución
+
+121
+00:07:30,573 --> 00:07:33,148
+inicial de tamaños tiene
+un efecto aún mayor.
+
+122
+00:07:33,598 --> 00:07:37,194
+Las tres curvas corresponden
+a la misma dosis. Difieren en la forma
+
+123
+00:07:37,194 --> 00:07:41,469
+de repartir los defectos de cada cascada
+entre defectos aislados y agregados.
+
+124
+00:07:41,919 --> 00:07:46,575
+El hinchamiento anual varía
+del 0,057 al 0,104 por ciento.
+
+125
+00:07:47,025 --> 00:07:49,655
+Para distinguir entre esas
+hipótesis se necesitan
+
+126
+00:07:49,655 --> 00:07:51,910
+medidas de dureza y de cambio de volumen,
+
+127
+00:07:51,910 --> 00:07:56,241
+junto con recuentos de lazos y cavidades
+en tungsteno de la misma fabricación.
+
+128
+00:07:56,691 --> 00:08:00,242
+La exposición de deuterio y tritio
+es hipotética. Con los datos
+
+129
+00:08:00,242 --> 00:08:03,883
+disponibles, la vida útil
+de la loseta sigue sin determinarse.
+

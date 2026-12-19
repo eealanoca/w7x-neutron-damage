@@ -1,0 +1,572 @@
+1
+00:00:00,533 --> 00:00:06,668
+Over one year, the corrected dose
+reaches 0.416 displacements per atom.
+
+2
+00:00:06,994 --> 00:00:10,552
+How many of the defects produced during
+that year are still present at the end?
+
+3
+00:00:10,879 --> 00:00:14,354
+Their migration rates depend on
+the temperature of the metal.
+
+4
+00:00:14,681 --> 00:00:20,453
+In the baffle tile, nuclear heating
+deposits nearly 188 watts in the tungsten.
+
+5
+00:00:20,780 --> 00:00:23,553
+Heat passes through
+the graphite foil and the copper
+
+6
+00:00:23,553 --> 00:00:25,883
+alloy heat sink to the water-cooled tube.
+
+7
+00:00:27,033 --> 00:00:31,023
+The cross section shows the steady
+solution of the heat conduction equation.
+
+8
+00:00:31,348 --> 00:00:34,962
+The water temperature is set
+to 300 kelvin. Heat from
+
+9
+00:00:34,962 --> 00:00:38,529
+the plasma is excluded
+to isolate nuclear heating.
+
+10
+00:00:38,854 --> 00:00:43,819
+The mean temperature of the tungsten
+reaches 349.5 kelvin.
+
+11
+00:00:44,144 --> 00:00:49,542
+The mean temperature difference between
+the two faces is only 0.54 kelvin.
+
+12
+00:00:49,866 --> 00:00:52,938
+A one-dimensional calculation
+reproduces this gradient
+
+13
+00:00:52,938 --> 00:00:56,383
+using the rear face temperature
+as its boundary condition.
+
+14
+00:00:57,533 --> 00:01:00,414
+After four successive
+recoil events, ten Frenkel
+
+15
+00:01:00,414 --> 00:01:03,324
+pairs remained
+in the molecular dynamics cell.
+
+16
+00:01:03,772 --> 00:01:06,857
+Starting from those positions,
+kinetic Monte Carlo
+
+17
+00:01:06,857 --> 00:01:09,908
+tracks defect migration
+through discrete jumps.
+
+18
+00:01:10,356 --> 00:01:14,098
+Open circles mark vacancies.
+When a vacancy recombines
+
+19
+00:01:14,098 --> 00:01:17,998
+with a self-interstitial atom,
+both defects disappear.
+
+20
+00:01:18,447 --> 00:01:23,483
+In this trajectory, four pairs
+are lost in about 192 picoseconds.
+
+21
+00:01:23,931 --> 00:01:27,883
+Of the six remaining interstitials,
+three belong to clusters.
+
+22
+00:01:29,033 --> 00:01:31,351
+Even with identical starting positions,
+
+23
+00:01:31,351 --> 00:01:34,711
+the sequence of jumps varies
+from one run to the next.
+
+24
+00:01:35,110 --> 00:01:39,476
+Each row represents 64 simulations
+of a single configuration.
+
+25
+00:01:39,875 --> 00:01:42,738
+At ten nanoseconds, an average of 1.83 pairs
+
+26
+00:01:42,738 --> 00:01:46,147
+remain out of the three
+left by the first cascade.
+
+27
+00:01:46,546 --> 00:01:49,363
+In the cell subjected to four recoils,
+
+28
+00:01:49,363 --> 00:01:52,936
+the mean is 5.72 pairs
+out of the initial ten.
+
+29
+00:01:53,336 --> 00:01:57,575
+These two tests describe the early
+evolution of individual cells.
+
+30
+00:01:57,575 --> 00:02:01,383
+Over a year, new cascades
+continue to introduce defects.
+
+31
+00:02:02,533 --> 00:02:06,214
+Each slice represents a quarter
+of a millimetre of tungsten.
+
+32
+00:02:06,540 --> 00:02:10,702
+In each layer, the corrected dose
+times the atomic density, divided
+
+33
+00:02:10,702 --> 00:02:14,830
+by the exposure time, gives
+the equivalent pair production rate.
+
+34
+00:02:15,156 --> 00:02:19,192
+The rate in the first layer exceeds
+that in the last by 51 percent.
+
+35
+00:02:19,518 --> 00:02:24,626
+The correction already accounts for athermal
+recombination in the primary cascade.
+
+36
+00:02:24,952 --> 00:02:29,383
+Applying the survival fraction of either
+small cell would bias this source.
+
+37
+00:02:30,533 --> 00:02:34,359
+Cumulative production grows at
+a constant rate. The vacancy
+
+38
+00:02:34,359 --> 00:02:38,144
+concentration changes very
+little after the second week.
+
+39
+00:02:38,474 --> 00:02:42,747
+In the model, recombination removes
+about half of the pairs produced.
+
+40
+00:02:43,077 --> 00:02:45,517
+A later cascade can pass through previously
+
+41
+00:02:45,517 --> 00:02:48,218
+damaged material
+and rearrange its structure.
+
+42
+00:02:48,548 --> 00:02:53,595
+Cascade overlap is represented by a volume
+renewal rate shared by all cluster sizes.
+
+43
+00:02:53,925 --> 00:02:56,826
+Under this assumption, about 0.29 percent
+
+44
+00:02:56,826 --> 00:03:00,383
+of cumulative production
+remains after one year.
+
+45
+00:03:01,533 --> 00:03:05,373
+A steady concentration can also
+result from a numerical constraint.
+
+46
+00:03:05,791 --> 00:03:08,887
+In the initial calculation,
+almost all interstitials
+
+47
+00:03:08,887 --> 00:03:12,133
+accumulated in clusters at
+the largest allowed size.
+
+48
+00:03:12,551 --> 00:03:15,105
+The revised formulation introduces clusters
+
+49
+00:03:15,105 --> 00:03:18,047
+in the source and accounts
+for cascade overlap.
+
+50
+00:03:18,465 --> 00:03:22,726
+Raising the limit from 256
+to 768 interstitials reduces
+
+51
+00:03:22,726 --> 00:03:27,773
+the fraction at the boundary by
+over seven orders of magnitude.
+
+52
+00:03:28,192 --> 00:03:31,806
+The increase in flow stress
+barely changes. The remaining
+
+53
+00:03:31,806 --> 00:03:35,383
+question is which clusters
+impede plastic deformation.
+
+54
+00:03:36,533 --> 00:03:40,073
+The bright line represents
+a dislocation on its slip plane.
+
+55
+00:03:40,401 --> 00:03:46,162
+Under shear stress, free segments advance
+while obstacles pin points along the line.
+
+56
+00:03:46,490 --> 00:03:49,379
+The closer the obstacles,
+the greater the stress
+
+57
+00:03:49,379 --> 00:03:52,058
+required for the dislocation to pass them.
+
+58
+00:03:52,385 --> 00:03:56,339
+For one obstacle population,
+the dispersed barrier model relates
+
+59
+00:03:56,339 --> 00:04:00,012
+the stress increment to number
+density and mean diameter.
+
+60
+00:04:00,340 --> 00:04:03,273
+At fixed diameter and barrier
+strength, a fourfold
+
+61
+00:04:03,273 --> 00:04:06,883
+increase in number density
+doubles the predicted hardening.
+
+62
+00:04:08,033 --> 00:04:12,405
+In a Vickers test, a diamond pyramid
+is pressed into the metal surface.
+
+63
+00:04:12,790 --> 00:04:17,037
+After unloading, both diagonals
+of the residual impression are measured.
+
+64
+00:04:17,422 --> 00:04:19,701
+At constant force, hardness is inversely
+
+65
+00:04:19,701 --> 00:04:22,582
+proportional to the square
+of the mean diagonal.
+
+66
+00:04:22,967 --> 00:04:27,620
+In a tungsten specimen irradiated
+in a fission reactor at 90
+
+67
+00:04:27,620 --> 00:04:32,519
+degrees Celsius, hardness rose
+from 3.69 to 4.30 gigapascals.
+
+68
+00:04:32,903 --> 00:04:36,883
+This corresponds to a reduction of just
+over seven percent in the diagonal.
+
+69
+00:04:38,033 --> 00:04:41,563
+In the same specimen,
+electron microscopy revealed
+
+70
+00:04:41,563 --> 00:04:45,819
+dislocation loops with a mean
+diameter of 3.08 nanometres.
+
+71
+00:04:46,190 --> 00:04:48,967
+The measured size and number
+density give the loop
+
+72
+00:04:48,967 --> 00:04:51,556
+contribution to the increase in flow stress.
+
+73
+00:04:51,927 --> 00:04:55,704
+Multiplying that contribution
+by the empirical factor
+
+74
+00:04:55,704 --> 00:04:59,643
+of 3.2 gives a hardness
+increase of 0.64 gigapascals.
+
+75
+00:05:00,014 --> 00:05:04,242
+The measured total increase
+was 0.61 gigapascals.
+
+76
+00:05:04,613 --> 00:05:08,658
+The closeness of these values gives
+a sense of scale. The measurement
+
+77
+00:05:08,658 --> 00:05:12,383
+includes other defects and was
+made under a fission spectrum.
+
+78
+00:05:13,533 --> 00:05:16,679
+For the tile, diameters are
+derived from the calculated
+
+79
+00:05:16,679 --> 00:05:19,343
+cluster distribution at the end of the year.
+
+80
+00:05:19,671 --> 00:05:22,673
+Interstitial clusters
+are represented as loops
+
+81
+00:05:22,673 --> 00:05:25,634
+and vacancy clusters as spherical cavities.
+
+82
+00:05:25,961 --> 00:05:29,733
+If clusters act as
+barriers from one nanometre
+
+83
+00:05:29,733 --> 00:05:33,841
+upwards, hardness increases
+by 4.35 gigapascals.
+
+84
+00:05:34,169 --> 00:05:40,484
+Raising the threshold to two nanometres
+reduces the estimate to 1.71 gigapascals.
+
+85
+00:05:40,811 --> 00:05:45,883
+The difference comes from the contribution
+of the smallest clusters to slip resistance.
+
+86
+00:05:47,033 --> 00:05:50,390
+The volume change is calculated
+from the entire defect
+
+87
+00:05:50,390 --> 00:05:54,459
+population, including clusters
+that barely impede dislocations.
+
+88
+00:05:54,790 --> 00:05:58,925
+In a periodic tungsten cell,
+relaxation around a vacancy
+
+89
+00:05:58,925 --> 00:06:02,559
+reduces the cell volume
+by 0.36 atomic volumes.
+
+90
+00:06:02,889 --> 00:06:07,702
+A self-interstitial increases
+it by 1.38 atomic volumes.
+
+91
+00:06:08,032 --> 00:06:11,793
+Weighting relaxation volumes by
+the concentration of each species
+
+92
+00:06:11,793 --> 00:06:15,643
+shows that interstitial expansion
+outweighs vacancy contraction.
+
+93
+00:06:15,974 --> 00:06:21,383
+The net result is a free swelling
+strain of 0.104 percent by volume.
+
+94
+00:06:22,533 --> 00:06:26,443
+For a freely expanding tile
+one hundred millimetres long,
+
+95
+00:06:26,443 --> 00:06:30,717
+the calculated swelling adds
+34.6 micrometres to the length.
+
+96
+00:06:31,046 --> 00:06:35,268
+The mesh shows nodal displacements
+magnified four hundred times.
+
+97
+00:06:35,597 --> 00:06:39,184
+Preventing expansion
+in both in-plane directions
+
+98
+00:06:39,184 --> 00:06:43,385
+produces a mean compressive
+stress of 196 megapascals.
+
+99
+00:06:43,714 --> 00:06:48,164
+This stress arises solely from
+irradiation swelling at fixed temperature.
+
+100
+00:06:48,493 --> 00:06:51,485
+Determining the load on
+the actual supports would
+
+101
+00:06:51,485 --> 00:06:54,383
+require joint stiffness
+and assembly preload.
+
+102
+00:06:55,533 --> 00:06:59,377
+Heat from the plasma also affects
+the temperature of the tungsten.
+
+103
+00:06:59,805 --> 00:07:03,629
+In a sensitivity test, an additional
+one hundred kilowatts per square
+
+104
+00:07:03,629 --> 00:07:07,377
+metre is applied to the exposed
+face at the same neutron loading.
+
+105
+00:07:07,805 --> 00:07:13,970
+The mean temperature rises
+from 349.5 to 420.8 kelvin.
+
+106
+00:07:14,398 --> 00:07:18,292
+Integrating the kinetic
+equations again over one
+
+107
+00:07:18,292 --> 00:07:22,519
+year reduces swelling from
+0.104 to 0.095 percent.
+
+108
+00:07:22,947 --> 00:07:26,883
+The magnitude of this change depends
+on the assumed defect mobilities.
+
+109
+00:07:28,033 --> 00:07:33,252
+At the reference temperature, the initial
+size distribution has an even larger effect.
+
+110
+00:07:33,613 --> 00:07:37,438
+The three curves share the same dose.
+They differ in how the defects
+
+111
+00:07:37,438 --> 00:07:41,578
+produced in each cascade are partitioned
+between monomers and clusters.
+
+112
+00:07:41,940 --> 00:07:47,881
+Annual swelling ranges from
+0.057 to 0.104 percent.
+
+113
+00:07:48,243 --> 00:07:52,142
+Distinguishing these hypotheses requires
+hardness and volume measurements,
+
+114
+00:07:52,142 --> 00:07:54,091
+together with loop and cavity counts
+
+115
+00:07:54,091 --> 00:07:56,657
+in tungsten of the same
+manufacturing history.
+
+116
+00:07:57,019 --> 00:07:59,922
+The deuterium and tritium
+exposure is hypothetical.
+
+117
+00:07:59,922 --> 00:08:03,883
+The available data leave the service
+life of the tile undetermined.
+

@@ -1,5 +1,7 @@
 # From an incident neutron to a displacement dose
 
+> The [v1.4.0 supplement](v1.4.0/README.md) documents the revised cascade views, thermal fields and annual kinetics. The original transport campaign and earlier film production instructions are retained below.
+
 ## Scope of the calculation
 
 Wendelstein 7-X supplies a geometric reference. The stellarator uses hydrogen and deuterium. A 14.1 MeV D–T source is imposed for a fusion materials study. The baffle belongs to the divertor region. The selected tungsten tile represents a specific plasma-facing component in module 2 during OP2.1. Extrapolating its composition to the entire first wall would be incorrect. [Gao et al.](https://doi.org/10.1088/1741-4326/acaf0e) distinguish pure tungsten in that module from an alloy in other modules. See the [IPP tile layout, figure 7](https://pure.mpg.de/rest/items/item_3480715_2/component/file_3480716/content#page=70).

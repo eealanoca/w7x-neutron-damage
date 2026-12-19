@@ -1,0 +1,339 @@
+1
+00:00:00,300 --> 00:00:04,397
+En el tungsteno, la celda cúbica
+convencional tiene un átomo en el centro y
+
+2
+00:00:04,397 --> 00:00:05,708
+ocho en los vértices.
+
+3
+00:00:06,173 --> 00:00:08,280
+Cada vértice pertenece a ocho celdas.
+
+4
+00:00:08,746 --> 00:00:11,151
+La contribución neta es de dos átomos por
+celda.
+
+5
+00:00:12,514 --> 00:00:17,779
+La caja periódica tiene 28 celdas por lado
+y 43904 átomos.
+
+6
+00:00:18,659 --> 00:00:21,810
+Cada arista mide 8,863 nanómetros.
+
+7
+00:00:23,545 --> 00:00:28,617
+Tras equilibrar el cristal a 300 K, se
+asigna al átomo central la velocidad
+
+8
+00:00:28,617 --> 00:00:30,240
+inicial del retroceso.
+
+9
+00:00:30,719 --> 00:00:35,136
+Se conserva la dirección obtenida con
+Geant4 y se emplea la masa atómica media
+
+10
+00:00:35,136 --> 00:00:36,495
+del tungsteno natural.
+
+11
+00:00:37,330 --> 00:00:42,058
+En el potencial de átomo embebido, la
+energía de inserción depende de la densidad
+
+12
+00:00:42,058 --> 00:00:44,568
+electrónica local aportada por los vecinos.
+
+13
+00:00:45,080 --> 00:00:49,224
+El segundo término de la energía representa
+la interacción entre pares de átomos.
+
+14
+00:00:50,019 --> 00:00:54,712
+La fuerza sobre cada átomo es el gradiente
+de la energía potencial con signo negativo.
+
+15
+00:00:55,108 --> 00:00:59,608
+Durante la cascada, LAMMPS ajusta el paso
+de integración para limitar el avance
+
+16
+00:00:59,608 --> 00:01:01,601
+estimado a 2,5 picómetros por paso.
+
+17
+00:01:03,182 --> 00:01:07,708
+Un termostato de Langevin actúa sobre el
+grupo inicial de átomos de la periferia.
+
+18
+00:01:08,588 --> 00:01:11,938
+El núcleo intercambia energía con esos
+átomos a través de las fuerzas
+
+19
+00:01:11,938 --> 00:01:13,103
+interatómicas.
+
+20
+00:01:15,545 --> 00:01:18,524
+El círculo sigue al átomo primario de
+retroceso.
+
+21
+00:01:19,368 --> 00:01:24,481
+Al cambiar de dirección, este átomo
+transfiere energía cinética a sus vecinos.
+
+22
+00:01:26,026 --> 00:01:30,082
+Algunos átomos de retroceso secundarios
+adquieren suficiente energía para desplazar
+
+23
+00:01:30,082 --> 00:01:31,255
+a otros.
+
+24
+00:01:32,135 --> 00:01:35,696
+La cascada se extiende mientras se frena el
+átomo primario.
+
+25
+00:01:37,252 --> 00:01:40,926
+En una secuencia de reemplazos, cada átomo
+ocupa el sitio que acaba de abandonar el
+
+26
+00:01:40,926 --> 00:01:41,989
+siguiente.
+
+27
+00:01:42,744 --> 00:01:46,932
+Los sitios intermedios conservan su
+ocupación, aunque los átomos que los ocupan
+
+28
+00:01:46,932 --> 00:01:48,204
+hayan cambiado.
+
+29
+00:01:50,014 --> 00:01:54,401
+La celda de Wigner y Seitz contiene los
+puntos más próximos a un sitio de la red.
+
+30
+00:01:55,281 --> 00:01:59,422
+La línea discontinua representa la frontera
+entre dos celdas en esta proyección.
+
+31
+00:02:02,038 --> 00:02:06,125
+Unos cuatro femtosegundos después del
+impulso, el átomo de color ámbar entra en
+
+32
+00:02:06,125 --> 00:02:07,367
+una celda ya ocupada.
+
+33
+00:02:08,247 --> 00:02:10,932
+La celda que deja vacía identifica una
+vacancia.
+
+34
+00:02:13,681 --> 00:02:16,364
+Dos átomos de tungsteno comparten ahora una
+celda.
+
+35
+00:02:17,244 --> 00:02:21,164
+Contamos un átomo autointersticial, cuya
+sigla en inglés es SIA.
+
+36
+00:02:22,044 --> 00:02:25,328
+Una vacancia y un autointersticial forman
+un par de Frenkel.
+
+37
+00:02:28,316 --> 00:02:32,331
+Los círculos señalan vacancias y los
+rombos, celdas con autointersticiales.
+
+38
+00:02:32,820 --> 00:02:36,024
+Tres átomos en una celda cuentan como dos
+autointersticiales.
+
+39
+00:02:36,513 --> 00:02:40,138
+La curva abarca los 43904 sitios.
+
+40
+00:02:41,033 --> 00:02:46,706
+El máximo registrado es de 31 pares de
+Frenkel a los 185 femtosegundos.
+
+41
+00:02:47,294 --> 00:02:52,043
+En la fase balística, un átomo puede cruzar
+varias veces la frontera entre celdas.
+
+42
+00:02:53,843 --> 00:02:56,216
+Durante el enfriamiento quedan tres pares.
+
+43
+00:02:57,096 --> 00:02:59,776
+La disminución de 28 pares es un balance
+neto.
+
+44
+00:03:00,656 --> 00:03:04,025
+Mientras unos defectos se recombinan,
+pueden formarse otros.
+
+45
+00:03:07,180 --> 00:03:11,434
+En otra zona de la misma cascada, la celda
+A contiene dos átomos de tungsteno y la
+
+46
+00:03:11,434 --> 00:03:12,679
+celda B está vacía.
+
+47
+00:03:13,559 --> 00:03:15,962
+Hay un autointersticial y una vacancia.
+
+48
+00:03:18,624 --> 00:03:21,897
+El átomo 33014 ocupa la vacancia.
+
+49
+00:03:22,355 --> 00:03:23,955
+Queda un átomo en cada celda.
+
+50
+00:03:24,413 --> 00:03:26,890
+Se ha producido una recombinación local.
+
+51
+00:03:28,553 --> 00:03:33,832
+Al guardar cada cuatro pasos, el cruce
+quedaba acotado a 3,343 femtosegundos.
+
+52
+00:03:34,712 --> 00:03:39,530
+Al registrar cada paso de integración de
+LAMMPS, el intervalo se reduce a 0,836
+
+53
+00:03:39,530 --> 00:03:40,994
+femtosegundos.
+
+54
+00:03:43,306 --> 00:03:48,345
+A los 10,392 picosegundos hay tres
+vacancias y tres autointersticiales.
+
+55
+00:03:48,819 --> 00:03:53,554
+El número residual de pares de Frenkel
+equivale al 9,7 por ciento del máximo
+
+56
+00:03:53,554 --> 00:03:55,050
+registrado.
+
+57
+00:03:55,805 --> 00:04:00,141
+En una simulación de control a la misma
+temperatura, sin retroceso inicial, el
+
+58
+00:04:00,141 --> 00:04:01,476
+recuento final es cero.
+
+59
+00:04:01,872 --> 00:04:06,330
+Para estimar la dispersión entre cascadas
+se requieren otras orientaciones y
+
+60
+00:04:06,330 --> 00:04:08,149
+condiciones térmicas iniciales.
+
+61
+00:04:08,879 --> 00:04:14,003
+A tiempos mayores, los defectos pueden
+migrar, agruparse o alcanzar sumideros como
+
+62
+00:04:14,003 --> 00:04:16,065
+dislocaciones y límites de grano.
+
+63
+00:04:16,548 --> 00:04:21,491
+La población residual calculada aquí es una
+condición inicial para esos procesos.
+
+64
+00:04:22,453 --> 00:04:24,856
+Cada cascada parte de la configuración
+anterior.
+
+65
+00:04:25,557 --> 00:04:28,682
+Se aplican cuatro impulsos en la misma
+región de la caja.
+
+66
+00:04:29,382 --> 00:04:32,774
+Esta secuencia fuerza el solapamiento de
+las zonas dañadas.
+
+67
+00:04:33,794 --> 00:04:36,394
+Después del primer impulso quedan tres
+pares de Frenkel.
+
+68
+00:04:36,830 --> 00:04:40,014
+Después del segundo quedan cinco y tras el
+tercero se cuentan diez.
+
+69
+00:04:40,450 --> 00:04:44,811
+La cuarta cascada alcanza un máximo de 37
+pares y termina de nuevo con diez.
+
+70
+00:04:45,611 --> 00:04:50,244
+La igualdad de los dos últimos recuentos es
+compatible con la creación y la
+
+71
+00:04:50,244 --> 00:04:52,530
+aniquilación simultáneas de defectos.
+
+72
+00:04:53,058 --> 00:04:56,021
+El solapamiento se impuso para estudiar esa
+interacción.
+
+73
+00:04:56,549 --> 00:04:59,443
+Los intervalos entre impulsos son
+artificiales.

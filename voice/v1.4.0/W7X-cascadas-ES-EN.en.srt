@@ -1,0 +1,302 @@
+1
+00:00:00,640 --> 00:00:05,601
+A conventional tungsten cell has one atom
+at its centre and eight corner atoms.
+
+2
+00:00:06,481 --> 00:00:10,596
+Each corner contributes one eighth, giving
+two atoms per cell.
+
+3
+00:00:11,961 --> 00:00:18,847
+Repeating 28 cells along each axis gives
+43,904 atoms in a periodic cube.
+
+4
+00:00:19,341 --> 00:00:22,714
+Each edge measures about 8.86 nanometres.
+
+5
+00:00:23,797 --> 00:00:29,868
+After equilibration at 300 kelvin, the
+central atom receives the recoil velocity.
+
+6
+00:00:30,738 --> 00:00:36,082
+We retain the Geant4 direction and use the
+mean atomic mass of natural tungsten.
+
+7
+00:00:37,443 --> 00:00:42,277
+In the embedded-atom model, the energy of
+placing an atom depends on the local
+
+8
+00:00:42,277 --> 00:00:45,190
+electron density contributed by its
+neighbours.
+
+9
+00:00:45,875 --> 00:00:49,041
+A second term describes pair interactions.
+
+10
+00:00:50,287 --> 00:00:53,855
+The force is the negative gradient of
+potential energy.
+
+11
+00:00:54,667 --> 00:00:59,692
+LAMMPS adjusts the time step to limit the
+estimated displacement to 2.5 picometres
+
+12
+00:00:59,692 --> 00:01:01,163
+per step.
+
+13
+00:01:02,392 --> 00:01:06,088
+A Langevin thermostat acts on an outer
+group of atoms.
+
+14
+00:01:06,666 --> 00:01:11,707
+Atoms in the core exchange energy with
+their surroundings through interatomic
+
+15
+00:01:11,707 --> 00:01:14,391
+forces, without direct thermostat forces.
+
+16
+00:01:15,583 --> 00:01:18,035
+The ring follows the primary knock-on atom.
+
+17
+00:01:18,915 --> 00:01:23,137
+The first changes in its trajectory
+accompany the transfer of kinetic energy to
+
+18
+00:01:23,137 --> 00:01:24,420
+its neighbours.
+
+19
+00:01:25,815 --> 00:01:31,491
+Some secondary recoils acquire enough
+energy to displace other tungsten atoms.
+
+20
+00:01:32,179 --> 00:01:36,039
+The cascade spreads as the primary recoil
+slows down.
+
+21
+00:01:37,620 --> 00:01:42,523
+In a replacement sequence, an atom moves
+into a site vacated by its neighbour.
+
+22
+00:01:43,403 --> 00:01:47,603
+The identity of the occupant can change
+while the site remains occupied.
+
+23
+00:01:50,043 --> 00:01:54,466
+A Wigner–Seitz cell contains the points
+nearest to a particular lattice site.
+
+24
+00:01:55,346 --> 00:01:59,374
+The dashed line shows the boundary between
+two such cells in projection.
+
+25
+00:02:01,609 --> 00:02:06,359
+About four femtoseconds after the impulse,
+the amber atom crosses into an occupied
+
+26
+00:02:06,359 --> 00:02:07,749
+cell.
+
+27
+00:02:08,574 --> 00:02:11,631
+The empty cell it leaves behind is a
+vacancy.
+
+28
+00:02:13,474 --> 00:02:15,717
+Two tungsten atoms now share a cell.
+
+29
+00:02:16,597 --> 00:02:20,967
+We count one self-interstitial atom,
+abbreviated SIA.
+
+30
+00:02:21,847 --> 00:02:26,413
+A vacancy and a self-interstitial together
+constitute a Frenkel pair.
+
+31
+00:02:28,286 --> 00:02:30,119
+Circles mark vacancies.
+
+32
+00:02:30,562 --> 00:02:33,416
+Diamonds mark cells with
+self-interstitials.
+
+33
+00:02:33,860 --> 00:02:37,388
+Three atoms in one cell contribute two
+self-interstitials.
+
+34
+00:02:37,832 --> 00:02:40,186
+The graph covers the entire crystal.
+
+35
+00:02:40,962 --> 00:02:46,103
+The recorded peak is 31 Frenkel pairs at
+about 185 femtoseconds.
+
+36
+00:02:46,582 --> 00:02:50,820
+During the ballistic phase, repeated
+crossings can change the count from one
+
+37
+00:02:50,820 --> 00:02:52,158
+instant to the next.
+
+38
+00:02:53,455 --> 00:02:57,052
+As the cascade cools, the count falls to
+three pairs.
+
+39
+00:02:57,932 --> 00:03:01,026
+The decrease of 28 is a net change.
+
+40
+00:03:01,906 --> 00:03:04,708
+New defects can form while others
+recombine.
+
+41
+00:03:06,700 --> 00:03:12,200
+Elsewhere in this cascade, cell A contains
+two tungsten atoms and cell B is empty.
+
+42
+00:03:13,080 --> 00:03:17,187
+The two cells account for one
+self-interstitial and one vacancy.
+
+43
+00:03:18,646 --> 00:03:21,998
+Atom 33,014 fills the vacancy.
+
+44
+00:03:22,491 --> 00:03:24,480
+Both cells now have one occupant.
+
+45
+00:03:24,972 --> 00:03:26,854
+This is local recombination.
+
+46
+00:03:28,259 --> 00:03:34,375
+Saving every fourth step bracketed the
+crossing within 3.343 femtoseconds.
+
+47
+00:03:35,255 --> 00:03:41,554
+With every LAMMPS step recorded, the
+interval narrows to 0.836 femtoseconds.
+
+48
+00:03:43,286 --> 00:03:48,541
+At 10.392 picoseconds the crystal contains
+three vacancies and three self-interstitial
+
+49
+00:03:48,541 --> 00:03:50,008
+atoms.
+
+50
+00:03:50,451 --> 00:03:55,082
+The residual Frenkel pair count is 9.7
+percent of the recorded peak.
+
+51
+00:03:56,004 --> 00:04:00,266
+A thermal control at the same temperature
+ends with zero pairs.
+
+52
+00:04:00,970 --> 00:04:05,562
+Estimating cascade variability would
+require more recoil directions and
+
+53
+00:04:05,562 --> 00:04:07,825
+independent thermal configurations.
+
+54
+00:04:08,998 --> 00:04:14,322
+At longer times, defects may migrate,
+cluster or reach sinks such as dislocations
+
+55
+00:04:14,322 --> 00:04:15,900
+and grain boundaries.
+
+56
+00:04:16,567 --> 00:04:21,296
+The residual population provides initial
+conditions for those processes.
+
+57
+00:04:22,307 --> 00:04:26,346
+We next restart from the previous cascade
+and apply another impulse in the same
+
+58
+00:04:26,346 --> 00:04:27,573
+neighbourhood.
+
+59
+00:04:28,049 --> 00:04:33,011
+These four impulses deliberately force
+overlap within a single periodic cell.
+
+60
+00:04:33,980 --> 00:04:36,620
+The first cascade leaves three pairs.
+
+61
+00:04:37,345 --> 00:04:40,340
+The second leaves five and the third leaves
+ten.
+
+62
+00:04:41,065 --> 00:04:44,506
+The fourth peaks at 37 and returns to ten.
+
+63
+00:04:46,292 --> 00:04:51,017
+Equal final counts can conceal both
+creation and annihilation of defects.
+
+64
+00:04:51,897 --> 00:04:56,862
+The picosecond intervals were chosen for
+this overlap study and do not describe a
+
+65
+00:04:56,862 --> 00:04:58,333
+reactor dose rate.

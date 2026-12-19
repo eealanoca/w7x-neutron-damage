@@ -143,7 +143,8 @@ if __name__ == '__main__':
         if name not in SCENES:
             parser.error(f'Unknown animation {name}')
     args.out.mkdir(exist_ok=True, parents=True)
-    for scene in args.scenes or SCENES:
+    # v1.4.0 uses actual video crops for the molecular and mechanical loops.
+    for scene in args.scenes or ('assembly', 'fusion', 'scattering'):
         write_gif(scene, args.out)
         if args.optimize:
             target = args.out / (scene + '.gif')

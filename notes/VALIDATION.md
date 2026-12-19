@@ -1,5 +1,7 @@
 # Verification record
 
+> The [v1.4.0 checks](v1.4.0/README.md) cover the three current films. This page records the source campaign and the earlier v1.3.0 edit. Its durations and hashes belong to that release.
+
 The [chapter guide](SOURCES.md) provides source context. The checks below test numerical consistency, reproducibility with the recorded setup, and encoded output. They do not establish an experimental D–T exposure at W7-X or a component lifetime prediction.
 
 ## Results
