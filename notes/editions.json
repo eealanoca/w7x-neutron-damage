@@ -1,0 +1,52 @@
+[
+  {
+    "file": "Cascade-60fps.mp4",
+    "seconds": 343,
+    "chapters": 9,
+    "frames": 20580,
+    "video": "SHA256=041f8b669ce47420deba01482575c4538b973b72a6299a08ec5793f415167e58",
+    "tracks": [
+      "eng"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "file": "W7X-cascade-ES-EN.mp4",
+    "seconds": 343,
+    "chapters": 9,
+    "frames": 20580,
+    "video": "SHA256=041f8b669ce47420deba01482575c4538b973b72a6299a08ec5793f415167e58",
+    "tracks": [
+      "spa",
+      "eng"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "file": "W7X-60fps.mp4",
+    "seconds": 1761,
+    "chapters": 44,
+    "frames": 105660,
+    "video": "SHA256=211a784014c56bb71afd82246f0a38f6c14c7fbcb1400ffd1e8e36656468e1fe",
+    "tracks": [
+      "eng"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "file": "W7X-60fps-ES-EN.mp4",
+    "seconds": 1761,
+    "chapters": 44,
+    "frames": 105660,
+    "video": "SHA256=211a784014c56bb71afd82246f0a38f6c14c7fbcb1400ffd1e8e36656468e1fe",
+    "tracks": [
+      "spa",
+      "eng"
+    ],
+    "width": 1920,
+    "height": 1080
+  }
+]

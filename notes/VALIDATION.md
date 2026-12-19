@@ -20,6 +20,12 @@ The [chapter guide](SOURCES.md) provides source context. The checks below test n
 | Recombination | The earlier four-step replay placed the crossing between 0.292971 and 0.296314 ps. Recording every step resolves it to the interval from 294.635440 to 295.471728 fs. Atom 33,014 changes sites and (2, 0) becomes (1, 1). These intervals bound the crossing time. |
 | Encoded video | 105,660 frames, exactly 60 per second, 1,761 seconds, 44 chapters, 132 timed sections and 361 selectable English caption blocks. The nine-chapter excerpt contains 20,580 frames. |
 
+## Audio, captions and bilingual editions
+
+The [edition comparison](editions.json) records the hashes of the encoded video streams. The full films have the same video stream in both editions, as do the two excerpts. The bilingual MP4s have Spanish audio selected by default and English as the second track. Both language tracks have selectable subtitles. The full film contains 434 Spanish and 361 English caption blocks. Each track extracted from the MP4 agrees with the corresponding subtitle file after whitespace normalization.
+
+To verify both bilingual films and the two full-length subtitle files, download them with **Bilingual.sha256** from the [release](https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.2.0) and run `sha256sum -c Bilingual.sha256` in that directory. The [English download list](CHECKSUMS.sha256) covers the original English releases and the render archive.
+
 ## Inspection of the edited sequence
 
 The [pixel audit](pixel-check.json) covers all 105,660 decoded images (3,110,400 luma and chroma samples per image). The presentation timestamps advance by exactly 1/60 s. Across the 44 individual chapters, three final fades have one identical consecutive image each. There are no longer identical runs. The separate luma-only check identifies eleven unchanged transitions at the end of fades. In eight of those transitions the chroma planes still change. No blank frames were found outside the reserved fade regions. Two transitions exceed the threshold of 500,000 luma changes above five code values. Both are cuts, one from the momentum diagram to the fusion products and one from the Geant4 scattering plane to the LAMMPS trajectory.

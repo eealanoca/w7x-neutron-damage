@@ -1,28 +1,59 @@
 # Neutron displacement damage in tungsten
 
-**Wendelstein 7-X vertical baffle BM1v · 14.1 MeV neutron exposure · 29 min 21 s · 1080p60**
+![A rotating Wendelstein 7-X assembly opens to show the cryostat, ports, 50 non-planar coils, 20 planar coils and plasma vessel.](notes/animations/assembly.gif)
 
-[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-60fps.mp4) · [Watch the 5 min 43 s fusion and cascade sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Scientific terminology](notes/TERMINOLOGY.md) · [Validation](notes/VALIDATION.md) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-render-assets.zip)
+**What remains in tungsten ten picoseconds after a neutron collision?** In one simulated cascade the count peaks at **31 Frenkel pairs**. At 10.392 ps, three vacancies and three self-interstitial atoms remain.
 
-![Deuterium and tritium fusion, elastic scattering, tungsten displacement cascade and local recombination](notes/preview.jpg)
+The model uses the [BM1v vertical baffle geometry](https://doi.org/10.1088/1741-4326/acaf0e) from Wendelstein 7-X. The 14.1 MeV deuterium–tritium source is hypothetical. [W7-X operates without tritium fuel](https://www.ipp.mpg.de/16931/einfuehrung).
 
-The opening shows a schematic D–T reaction, an elastic collision in tungsten and a three-dimensional LAMMPS cascade. At **10:13** and **11:30**, the same atoms appear in synchronised 3D and 2D views. The two examples involve different atoms and lattice sites. The [local event records](data/dense/events.json) give the identities of all occupants before and after both transfers.
+## Watch the film
 
-**Reading the cascade.** Circles identify vacant sites (V). Diamonds identify reference cells with self-interstitial atoms (SIAs). A diamond labelled ×2 represents two SIAs in a cell containing three tungsten atoms. Each Frenkel pair accounts for one vacancy and one SIA.
+| 1080p · 60 fps | Spanish and English | English |
+|---|---|---|
+| **Full film** · 29 min 21 s | [Download bilingual MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-60fps-ES-EN.mp4) | [Download English MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-60fps.mp4) |
+| **Fusion and cascade** · 5 min 43 s | [Download bilingual excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-cascade-ES-EN.mp4) | [Download English excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/Cascade-60fps.mp4) |
 
-How many defects survive a collision? A 14.1 MeV neutron transfers 1,997.5 eV to a tungsten-183 nucleus in one Geant4 event. After an estimate of electronic losses, a LAMMPS run follows the resulting 1,682.2 eV impulse in a periodic tungsten crystal at 300 K. The count of unoccupied reference sites rises to 31 and falls to three by 10.392 ps.
+The bilingual files start in Spanish. Use the player's **Audio** and **Subtitles** menus to select either language independently. The figures and labels are in English. Both narrations use synthetic male voices.
 
-**Wendelstein 7-X does not use tritium as fuel.** The [IPP experiment](https://www.ipp.mpg.de/16931/einfuehrung) supplies the geometric context. The D–T source and year of continuous exposure are hypothetical. The local model represents part of the [OP2.1 vertical baffle in module 2](https://doi.org/10.1088/1741-4326/acaf0e). Its results apply to this calculation only.
+[Spanish subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/es.srt) · [English subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/en.srt) · [English transcript](voice/narration.txt) · [Still frames](notes/preview.jpg) · [All release files](https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.2.0)
 
-## Viewing guide
+## From fusion to a displacement cascade
+
+Times refer to the full film. The loops use different time scales to show the collision and subsequent changes in the crystal.
+
+| 01 · Deuterium–tritium fusion | 02 · Elastic scattering in tungsten |
+|:---|:---|
+| ![Deuterium and tritium nuclei fuse into helium-4 and a neutron.](notes/animations/fusion.gif) | ![The neutron deflects by 9.16 degrees and transfers momentum to a tungsten-183 nucleus.](notes/animations/scattering.gif) |
+| **04:16 · Reaction schematic**<br>The neutron carries about 14.1 MeV. The helium-4 nucleus carries about 3.5 MeV. | **06:58 · Geant4**<br>In [event 67,335](data/geant4/replay_w.csv), the neutron transfers 1,997.5 eV to a ¹⁸³W nucleus. |
+
+| 03 · Ballistic energy transfer | 04 · Defect production and recovery |
+|:---|:---|
+| ![The primary knock-on atom transfers kinetic energy to neighbouring tungsten atoms, shown in amber.](notes/animations/cascade.gif) | ![Vacant sites and cells with self-interstitials appear and then disappear as the cascade cools.](notes/animations/recovery.gif) |
+| **09:39 · LAMMPS**<br>After accounting for electronic energy loss, a [1,682.2 eV impulse](notes/METHODS.md) initiates a cascade in tungsten at 300 K. | **10:52 · Wigner–Seitz analysis**<br>Circles mark vacancies. Diamonds mark cells containing self-interstitial atoms (SIAs). A ×2 label counts two SIAs in one cell. |
+
+At **10:13** and **11:30** the film shows individual transfers in synchronised 3D and planar views. Atom 32,957 leaves a vacancy in the first example. In another part of the cascade, atom 33,014 fills a vacancy. The [event records](data/dense/events.json) identify both sites and their occupants. The [illustrated terminology guide](notes/TERMINOLOGY.md) explains how the counts are obtained.
+
+## From a single recoil to a tile-averaged dose
+
+| Quantity | Result | Basis |
+|---|---:|---|
+| Residual Frenkel pairs | 3 | [One LAMMPS trajectory](data/md1.npz) at 10.392 ps |
+| Expected Frenkel pair count | 3.54 | [Athermal recombination correction](notes/METHODS.md) for the selected recoil |
+| NRT displacement dose | 1.0396 dpa | [OpenMC damage energy](data/openmc/WDT/responses.csv) in 5 mm of tungsten for a hypothetical 365 days at 1 MW/m² |
+
+OpenMC supplies the vacuum flight and the exposure calculation. The scattering event comes from an independent Geant4 history. Its recoil direction and estimated damage energy set the initial condition for the molecular dynamics. Displacements per atom measure accumulated exposure. The number of defects remaining after one cascade depends on recombination and the observation time.
+
+<details>
+<summary><strong>Chapter index and simulation records</strong></summary>
 
 | Time | Subject | Evidence |
 |---|---|---|
-| 00:00 | Vessel, superconducting coils, plasma boundary and baffle | [Geometry](data/geometry) |
+| 00:36 | Vessel, superconducting coils, plasma boundary and baffle | [Geometry](data/geometry) |
 | 04:16 | D–T energy partition and neutron flight | [OpenMC vacuum segment](data/free-flight.h5) |
 | 05:33 | First collision in 5 mm of natural tungsten | [Geant4 histories](data/geant4) |
 | 06:58 | Scattering on ¹⁸³W and primary knock-on atom | [Event 67,335](data/geant4/replay_w.csv) |
 | 09:39 | Ballistic energy transfer | [LAMMPS trajectory subset](data/md1.npz) |
+| 10:13 | Creation of a vacancy and a self-interstitial | [First transfer](data/dense/events.json) |
 | 10:52 | Peak disorder and defect survival | [Full final cell](data/end1.dump.gz) |
 | 11:30 | Transfer of atom 33,014 between Wigner–Seitz cells | [Local replay](data/zoom.npz) |
 | 12:46 | NRT and athermal recombination correction | [Recoil spectrum](data/recoils.csv) |
@@ -30,9 +61,16 @@ How many defects survive a collision? A 14.1 MeV neutron transfers 1,997.5 eV to
 | 18:19 | NRT dose in the tungsten tile | [OpenMC statepoints](data/openmc) |
 | 21:00 | Heat sink, interface, steel tube and coolant | [Scores by material](data/openmc/WDT/responses.csv) |
 
-The cut from the vacuum flight to the scattering plane connects **independent transport histories**. The primary recoil energy and direction connect the selected Geant4 event to molecular dynamics. The OpenMC dose comes from a separate ensemble. Particle sizes, flight times and camera distances use different display scales. The plasma light is illustrative. The cryostat, ports and baffle cross-section are approximations.
+Particle sizes, flight times and camera distances use different display scales. Plasma light is illustrative. The cryostat, ports and baffle cross-section are approximations.
 
-## Reproduce the checks
+</details>
+
+## Research materials
+
+[Calculation methods](notes/METHODS.md) · [Literature by chapter](notes/SOURCES.md) · [Validation](notes/VALIDATION.md) · [Blender scenes and English audio](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-render-assets.zip) · [Geometry licences](notes/licenses)
+
+<details>
+<summary><strong>Reproduce the numerical checks and animations</strong></summary>
 
 Use Python 3.12 at the repository root. The geometry check also needs g++ with C++17 support. The archived data can be checked independently of the simulators. The first script regenerates the derived transport and recoil tables from the supplied records.
 
@@ -46,4 +84,13 @@ python research/overlap.py
 python research/geometry.py
 ~~~
 
-The [video check](notes/video-check.json) records the timing, and the [pixel audit](notes/pixel-check.json) covers all 105,660 frames. See the [calculation and build notes](notes/METHODS.md) for the dose conversion, model assumptions, solver inputs, dependencies and video build. The [chapter guide](notes/SOURCES.md) links published work separately from simulation outputs. Geometry license notices are included in [notes/licenses](notes/licenses).
+To regenerate the five animations from the recorded trajectories and meshes, install FFmpeg, Gifsicle and the Python dependencies. The renderer requires an OpenGL 3.3 context through EGL.
+
+~~~sh
+python -m pip install -r requirements.txt
+python film/previews.py --optimize
+~~~
+
+The [edition checks](notes/editions.json) compare the encoded video streams. The [pixel audit](notes/pixel-check.json) covers all 105,660 frames. To check the downloaded files, use the [bilingual checksums](notes/Bilingual.sha256) or the [English checksums](notes/CHECKSUMS.sha256).
+
+</details>
