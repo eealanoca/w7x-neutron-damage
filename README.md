@@ -2,7 +2,7 @@
 
 **Wendelstein 7-X vertical baffle BM1v · 14.1 MeV neutron exposure · 29 min 21 s · 1080p60**
 
-[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-render-assets.zip)
+[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-60fps.mp4) · [Watch the 3 min 50 s collision sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-render-assets.zip)
 
 ![Coil system, neutron scattering, tungsten displacement cascade and baffle section](notes/preview.jpg)
 
@@ -30,12 +30,14 @@ The cut from the vacuum flight to the scattering plane connects **independent tr
 
 ## Reproduce the checks
 
-Use Python 3.12 at the repository root. The archived data can be checked independently of the simulators. The first script regenerates the derived transport and recoil tables from the supplied records.
+Use Python 3.12 at the repository root. The geometry check also needs g++ with C++17 support. The archived data can be checked independently of the simulators. The first script regenerates the derived transport and recoil tables from the supplied records.
 
 ~~~sh
 python -m pip install numpy pandas h5py
 python research/analyze.py
 python research/verify.py
+python research/overlap.py
+python research/geometry.py
 ~~~
 
-See the [calculation and build notes](notes/METHODS.md) for the dose conversion, model assumptions, solver inputs, dependencies and video build. The [chapter guide](notes/SOURCES.md) links published work separately from simulation outputs. Geometry license notices are included in [notes/licenses](notes/licenses).
+The [video check](notes/video-check.json) records cadence and image changes in the full film. See the [calculation and build notes](notes/METHODS.md) for the dose conversion, model assumptions, solver inputs, dependencies and video build. The [chapter guide](notes/SOURCES.md) links published work separately from simulation outputs. Geometry license notices are included in [notes/licenses](notes/licenses).

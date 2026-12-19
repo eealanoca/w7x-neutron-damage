@@ -45,13 +45,14 @@ struct Geometry: G4VUserDetectorConstruction {
 };
 struct Source: G4VUserPrimaryGeneratorAction {
  G4ParticleGun gun{1};
- Source(){
+ std::string filename;
+ explicit Source(std::string path):filename(path+"incident.state"){
   gun.SetParticleDefinition(G4Neutron::Definition());
   gun.SetParticleEnergy(14.1*MeV);
   gun.SetParticleMomentumDirection({0,0,1});
  }
  void GeneratePrimaries(G4Event* evt) override {
-  if(evt->GetEventID()==17335){std::ofstream state("data/geant4/incident.state");G4Random::saveFullState(state);}
+  if(evt->GetEventID()==17335){std::ofstream state(filename);G4Random::saveFullState(state);}
   const auto x=(G4UniformRand()-.5)*100*mm;
   const auto y=(G4UniformRand()-.5)*100*mm;
   gun.SetParticlePosition({x,y,-1*mm});
@@ -136,7 +137,7 @@ int main(int argc,char** argv){
  auto physics=new FTFP_BERT_HP(0);
  physics->SetDefaultCutValue(0.01*mm);
  rm->SetUserInitialization(physics);
- rm->SetUserAction(new Source);
+ rm->SetUserAction(new Source(argv[1]));
  auto evt=new Event(argv[1],std::stoi(argv[4]));
  rm->SetUserAction(evt);rm->SetUserAction(new Steps(*evt));
  rm->Initialize();rm->SetPrintProgress(5000);

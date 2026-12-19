@@ -290,7 +290,7 @@ For the engineering conversion of integrated damage energy to NRT dose, the tung
 
 Over the reference year the mean dose in five millimetres of tungsten is 1.040 displacements per atom. Repeated displacements can involve the same atom more than once.
 
-[IAEA · Tungsten displacement threshold convention, page 5](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=5) · [OpenMC · Flux, damage energy and heating scores](https://docs.openmc.org/en/stable/usersguide/tallies.html)
+[IAEA meeting · Critique of the threshold convention, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) · [IPP · Example of the 90 eV convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143) · [OpenMC · Flux, damage energy and heating scores](https://docs.openmc.org/en/stable/usersguide/tallies.html)
 
 ## 19:04 · Angular dependence of the displacement dose
 
@@ -440,4 +440,4 @@ At the same damage energy the athermal correction predicts 3.54 pairs on average
 
 A component lifetime estimate needs a link between dose, evolving microstructure and a critical material property. That link must be tested under irradiation conditions representative of service.
 
-[Nordlund et al. · Athermal recombination parameters for W, table 1](https://doi.org/10.1038/s41467-018-03415-5) · [IAEA · Tungsten displacement threshold convention, page 5](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=5) · [Hu et al. · Neutron irradiation hardening in tungsten](https://www.sciencedirect.com/science/article/pii/S0022311516303543)
+[Nordlund et al. · Athermal recombination parameters for W, table 1](https://doi.org/10.1038/s41467-018-03415-5) · [IAEA meeting · Critique of the threshold convention, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) · [IPP · Example of the 90 eV convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143) · [Hu et al. · Neutron irradiation hardening in tungsten](https://www.sciencedirect.com/science/article/pii/S0022311516303543)

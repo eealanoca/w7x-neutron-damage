@@ -11,3 +11,9 @@ cache
 release/
 .local/
 assets/
+work/
+build/
+results/
+data/W_MNB_JPCM17.eam.fs
+data/c[234].dump
+log.lammps

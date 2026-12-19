@@ -50,7 +50,7 @@ These impulses overlap by design. A small periodic cell over picoseconds cannot 
 
 ## Tile-averaged NRT dose
 
-For a normal energy current $q=10^6$ W/m² and $\tau=365$ days the reference crossing fluence is $F=q\tau/E_n=1.39597\times10^{21}$ neutrons/cm², after converting joules and square metres. The 2.45 MeV case holds this **fluence** fixed. Using the [90 eV engineering convention](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=5), the integrated damage-energy approximation gives
+For a normal energy current $q=10^6$ W/m² and $\tau=365$ days the reference crossing fluence is $F=q\tau/E_n=1.39597\times10^{21}$ neutrons/cm², after converting joules and square metres. The 2.45 MeV case holds this **fluence** fixed. Using the [90 eV engineering convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143), the integrated damage-energy approximation gives
 
 $$D_{\rm NRT}=\frac{0.8 F \langle T_{\rm dam}\rangle}{2 E_d\, n_{\rm W} h}.$$
 
@@ -66,6 +66,8 @@ Here $n_{\rm W}$ is number density, $h$ is tile thickness and the OpenMC MT 444 
 | 10 µm contact layer | 1.043456 | 0.000775 |
 | D–D at equal fluence | 0.540801 | 0.000319 |
 
+The effective displacement threshold is a model parameter. The [IAEA meeting presentation, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) questions the use of 90 eV as a physical average. It is retained here to make the engineering convention explicit. At fixed integrated damage energy the linear formula scales as $1/E_d$. A change of threshold would constitute a separate calculation. It would also require consistent parameters for any arc-dpa comparison.
+
 The eighth case is a graphite comparison. No 90 eV tungsten conversion is reported for graphite. Each run uses 60 batches of 20,000 particles. The quoted errors describe sampling only. Material composition, threshold energy, incident spectrum and geometric simplifications introduce separate uncertainties. Local heating assumes that secondary photon energy is deposited locally. The predicted H and He production yields do not specify retained gas inventories.
 
 ## Rebuilding the calculations
@@ -80,18 +82,34 @@ builds/geant4/plate builds/geant4/ 200000 89743 0
 REPLAY_BM=1 builds/geant4/plate builds/geant4/replay_ 1 707 67335
 ~~~
 
-The Geant4 setup uses FTFP_BERT_HP with G4NDL. The optional prepare executable preserves the legacy random-state selection procedure in an earlier geometry. Its only contribution is the state immediately before the selected history. The plate executable defines all Geant4 results reported here.
+The Geant4 11.5 setup uses FTFP_BERT_HP with G4NDL 4.7.1. The optional prepare executable preserves the legacy random-state selection procedure in an earlier geometry. Its only contribution is the state immediately before the selected history. The plate executable defines the 5 mm Geant4 sample and the selected replay. Additional examples of recoil directions for the overlap experiment are documented separately below.
 
 Supply the [Mason–Nguyen-Manh–Becquart W potential](https://doi.org/10.1088/1361-648X/aa9776) as data/W_MNB_JPCM17.eam.fs with SHA-256 1c2fc709d0f0b7e11e98a2baeffd619bd6ad070afae3a641001621fbff0d288e. Run the inputs in order in a fresh working copy with sufficient storage for full trajectories. Parallel decomposition, thermal velocities, random sequences and floating point differences can change individual cascades.
 
 ~~~sh
 mkdir -p build results work
 cp research/lammps/kick.in build/
-for name in cascade control replay hit2 hit3 hit4 relax0 relax1 relax2 relax3 relax4
+export OMP_NUM_THREADS=1
+for name in cascade control replay hit2 hit3 hit4
 do
-    lmp -in "research/lammps/$name.in"
+    mpirun --bind-to none -np 4 lmp -in "research/lammps/$name.in"
 done
+for name in relax0 relax1 relax2 relax3 relax4
+do
+    mpirun --bind-to none -np 3 lmp -in "research/lammps/$name.in"
+done
+python research/trajectory.py .
 ~~~
+
+Use the 30 September 2026 LAMMPS release, update 2, for the closest reproduction. The original runs used one OpenMP thread per rank with a 1 × 2 × 2 MPI grid for the dynamics and a 1 × 1 × 3 grid for energy minimization. The last command verifies arrays on each saved frame, including energy and all recorded defect positions. Use the optional --write argument with an output directory to export newly compacted arrays.
+
+### Provenance of the overlap sequence
+
+The [four impulses](../data/impulses.csv) are deliberately selected tungsten recoil examples. The first is event 67,335 replayed in the 5 mm W tile. For impulses 2–4, kinetic energies and directions come from a separate earlier Geant4 library of elastic collisions within 0.5–1.5 mm of the entrance surface of a 2 mm W plate. The source geometry for that library is retained in prepare.cc. The selection targeted 1.5, 2.5 and 2.0 keV in that order. The chosen impact sites in the MD box force spatial overlap. These three independent directions have no statistical weight in the baffle dose or the 16,097-recoil sample. The optional box_dpa column uses the 90 eV linear NRT conversion for these four imposed impulses divided by the number of atoms.
+
+### Independent hardness comparison
+
+In [Hu et al., table 1](https://www.osti.gov/servlets/purl/1327659#page=8), the reference hardness is 3.69 GPa and the measured increment in specimen 1W25 is 0.61 GPa. Their sum gives 4.30 GPa. The relative increase is 0.61 / 3.69 = 16.53%. Neither the spectrum nor the dose of the HFIR sample is equated to the modelled baffle exposure.
 
 ## Rendering
 
@@ -111,3 +129,29 @@ python film/master.py
 The optional native pixel conversion has a Python fallback. The layout uses locally installed SF Pro, SF Mono and New York with DejaVu fallbacks. Typeface substitution can change line breaks. The English voice was synthesized with [Piper Joe medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/joe/medium). To regenerate the narration, install piper-tts 1.9.2 and onnxruntime, supply cache/joe.onnx and cache/joe.onnx.json, and run the voice/narrate.py script in place of the FLAC and cue import. The model SHA-256 is abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2. The voice model and font files are external dependencies.
 
 The coil coordinates and plasma boundary come from the [VMEC++ coil file](https://github.com/proximafusion/vmecpp_large_cpp_tests/blob/394a09a6b264057ad08e28c22fa84517e4a96d8d/test_data/coils.w7x) and [W7-X input](https://github.com/proximafusion/vmecpp/blob/f5dbf764fb3627cfaea72747a06a77fcc32e7938/examples/data/w7x.json). Vessel, target and baffle meshes use [ORNL geometric data](https://github.com/ORNL-Fusion/util-library/tree/9d82a89b3e947bab0d1578a64babd11bcfec8abc/matlab/bfield_library_jdl) via [w7x-twin](https://github.com/CharlesCNorton/w7x-twin/blob/2d09c0d33811f5d5f4c0825a635bdbeeb835d51e/artifact/w7x_twin3d.html). See [license notices](licenses).
+
+## Additional checks and short film
+
+The auxiliary sampling can be repeated in four independent Geant4 jobs. Each writes a separate state file just before its local event 17,335. Batch 1 starts with global ID 50,000 and therefore supplies the state for event 67,335. The first elastic recoils in the chosen depth interval are in [overlap.csv.gz](../data/geant4/overlap.csv.gz). The verification script compares the recorded and regenerated library, checks the original state, identifies the closest target atoms and recomputes every imposed velocity.
+
+~~~sh
+for i in 0 1 2 3
+do
+    builds/geant4/prepare "builds/geant4/batch$((i))_" 50000 $((82477+1373*i)) $((50000*i))
+done
+python research/overlap.py builds/geant4
+~~~
+
+Use the following commands to check the published film or extract the selected six chapters as a continuous 1080p60 segment. The [release excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/Cascade-60fps.mp4) scales the segment to 720p60 to reduce download size.
+
+~~~sh
+python film/inspect_movie.py W7X-60fps.mp4
+python film/excerpt.py W7X-60fps.mp4
+ffmpeg -i release/W7X-cascade.mp4 -map 0:v -map 0:a -map 0:s -map_chapters 0 \
+  -c copy -vf scale=1280:720:flags=lanczos -c:v libx264 -crf 20 -preset fast \
+  -threads 5 -movflags +faststart Cascade-60fps.mp4
+~~~
+
+In the [video inspection record](video-check.json) each frame timestamp equals its zero-based frame number divided by 60. A separate test compares luma samples on a grid with a stride of three pixels. The longest unchanged sequence is 32 frame transitions in the baffle cross-section diagram. The dose map advances through discrete mesh columns. The collision (06:58), ballistic transfer (09:39), recovery (10:52), local transfer (11:30) and overlapping impacts (15:35) each show changes in every sampled transition. This check measures displayed motion, without assigning physical significance to interpolated frames.
+
+The 278 English narration cues agree with the transcript. The 355 English caption blocks match the embedded subtitle stream. The English voice is synthetic. Text consistency and timing checks do not establish phonetic accuracy.
