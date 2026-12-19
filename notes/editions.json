@@ -26,10 +26,10 @@
   },
   {
     "file": "W7X-60fps.mp4",
-    "seconds": 1761,
+    "seconds": 1964,
     "chapters": 44,
-    "frames": 105660,
-    "video": "SHA256=211a784014c56bb71afd82246f0a38f6c14c7fbcb1400ffd1e8e36656468e1fe",
+    "frames": 117840,
+    "video": "SHA256=dfd8af3defb29b5db8a9a49fc6fb8b5cdb830843ff9f040fa66d090413edd6e7",
     "tracks": [
       "eng"
     ],
@@ -38,10 +38,35 @@
   },
   {
     "file": "W7X-60fps-ES-EN.mp4",
-    "seconds": 1761,
+    "seconds": 1964,
     "chapters": 44,
-    "frames": 105660,
-    "video": "SHA256=211a784014c56bb71afd82246f0a38f6c14c7fbcb1400ffd1e8e36656468e1fe",
+    "frames": 117840,
+    "video": "SHA256=dfd8af3defb29b5db8a9a49fc6fb8b5cdb830843ff9f040fa66d090413edd6e7",
+    "tracks": [
+      "spa",
+      "eng"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "file": "W7X-dose.mp4",
+    "seconds": 251,
+    "chapters": 1,
+    "frames": 15060,
+    "video": "SHA256=b0cf410c1d6b794df40cafca535c7c04b6f79f1643e4e543ea40fb40180aae37",
+    "tracks": [
+      "eng"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "file": "W7X-dose-ES-EN.mp4",
+    "seconds": 251,
+    "chapters": 1,
+    "frames": 15060,
+    "video": "SHA256=b0cf410c1d6b794df40cafca535c7c04b6f79f1643e4e543ea40fb40180aae37",
     "tracks": [
       "spa",
       "eng"

@@ -1,0 +1,2333 @@
+[
+ [
+  0.9936,
+  3.7984,
+  "La fusión de deuterio y tritio libera un neutrón.",
+  0,
+  0
+ ],
+ [
+  4.6784,
+  9.6329,
+  "Al dispersarse en el tungsteno, el neutrón pone en movimiento a un átomo de la pieza.",
+  0,
+  0
+ ],
+ [
+  11.9384,
+  14.6237,
+  "El máximo es de 31 pares de Frenkel.",
+  0,
+  1
+ ],
+ [
+  15.5037,
+  19.6954,
+  "Al final quedan tres vacancias y tres átomos autointersticiales.",
+  0,
+  1
+ ],
+ [
+  21.8809,
+  25.9628,
+  "La geometría se basa en el deflector vertical de Wendelstein 7-X.",
+  0,
+  2
+ ],
+ [
+  26.8428,
+  30.0426,
+  "El dispositivo funciona sin tritio como combustible.",
+  0,
+  2
+ ],
+ [
+  30.9226,
+  34.256,
+  "La fuente de neutrones de deuterio y tritio es hipotética.",
+  0,
+  2
+ ],
+ [
+  36.3304,
+  42.5163,
+  "El Wendelstein 7-X es un estelarátor del Instituto Max Planck de Física del Plasma, en el nordeste de Alemania.",
+  1,
+  0
+ ],
+ [
+  43.0277,
+  45.577,
+  "Su radio mayor es de unos cinco metros y medio.",
+  1,
+  0
+ ],
+ [
+  46.4139,
+  51.983,
+  "Entre la envolvente exterior del criostato y la vasija de plasma se alojan las bobinas superconductoras.",
+  1,
+  1
+ ],
+ [
+  52.4442,
+  55.8369,
+  "El vacío de aislamiento limita el aporte de calor por conducción gaseosa.",
+  1,
+  1
+ ],
+ [
+  57.503,
+  61.2298,
+  "Los 254 puertos permiten el acceso a la vasija.",
+  1,
+  2
+ ],
+ [
+  62.1097,
+  67.5487,
+  "La reconstrucción sigue las líneas centrales de las bobinas y aproxima la posición de los puertos.",
+  1,
+  2
+ ],
+ [
+  70.3304,
+  73.6218,
+  "La corriente en cada bobina interactúa con el campo de las demás.",
+  2,
+  0
+ ],
+ [
+  74.1333,
+  77.6309,
+  "Las fuerzas resultantes se transmiten al anillo central de soporte.",
+  2,
+  0
+ ],
+ [
+  78.4659,
+  81.1463,
+  "El sistema magnético presenta cinco períodos de campo.",
+  2,
+  1
+ ],
+ [
+  81.6042,
+  86.1743,
+  "Cada sector de 72 grados contiene diez bobinas no planas y cuatro planas.",
+  2,
+  1
+ ],
+ [
+  86.9662,
+  89.9619,
+  "Las 70 bobinas se distribuyen en siete familias.",
+  2,
+  2
+ ],
+ [
+  90.4406,
+  95.0167,
+  "En la configuración estudiada circula corriente por las cinco familias no planas.",
+  2,
+  2
+ ],
+ [
+  95.4953,
+  98.4955,
+  "Las dos familias planas permanecen sin corriente.",
+  2,
+  2
+ ],
+ [
+  99.3303,
+  104.1556,
+  "La ley de Biot y Savart permite calcular el campo de vacío a partir del trazado de los conductores.",
+  3,
+  0
+ ],
+ [
+  104.667,
+  109.838,
+  "El producto vectorial determina la dirección de la contribución de cada elemento de corriente.",
+  3,
+  0
+ ],
+ [
+  110.6332,
+  116.7352,
+  "Al representar cada bobina mediante 96 segmentos rectos, se obtienen 6720 segmentos en total.",
+  3,
+  1
+ ],
+ [
+  117.1318,
+  121.704,
+  "En el punto de referencia, el módulo del campo es de 2,492 teslas.",
+  3,
+  1
+ ],
+ [
+  122.5149,
+  129.1849,
+  "Una segunda integración con ocho subdivisiones por segmento modifica el resultado en 0,218 militeslas.",
+  3,
+  2
+ ],
+ [
+  129.7931,
+  135.359,
+  "Esta diferencia estima la sensibilidad a la cuadratura sobre la misma geometría de filamentos.",
+  3,
+  2
+ ],
+ [
+  136.3303,
+  140.9207,
+  "En un corte meridiano, el contorno del plasma cambia de forma con el ángulo toroidal.",
+  4,
+  0
+ ],
+ [
+  141.4321,
+  146.622,
+  "El factor cinco en la fase de cada armónico de Fourier impone la periodicidad del sistema magnético.",
+  4,
+  0
+ ],
+ [
+  147.4074,
+  154.4511,
+  "Los coeficientes de Fourier de la superficie de referencia delimitan un volumen de 27,78 metros cúbicos.",
+  4,
+  1
+ ],
+ [
+  154.8325,
+  159.8197,
+  "El brillo se concentra en la periferia para representar la emisión visible del plasma de borde.",
+  4,
+  1
+ ],
+ [
+  160.2011,
+  161.9631,
+  "Los colores son ilustrativos.",
+  4,
+  1
+ ],
+ [
+  162.7384,
+  167.5445,
+  "El trazado de líneas de campo integra el vector unitario tangente al campo de vacío.",
+  4,
+  2
+ ],
+ [
+  168.1226,
+  171.5546,
+  "Los filamentos luminosos ilustran la estructura del borde.",
+  4,
+  2
+ ],
+ [
+  172.1327,
+  175.3907,
+  "Su movimiento no procede de una simulación de turbulencia.",
+  4,
+  2
+ ],
+ [
+  176.3303,
+  181.8369,
+  "En la campaña de referencia, los blancos del divertor de islas son de carbono reforzado con fibras.",
+  5,
+  0
+ ],
+ [
+  182.3483,
+  186.98,
+  "Las protecciones térmicas emplean grafito y los paneles de pared son de acero inoxidable.",
+  5,
+  0
+ ],
+ [
+  187.7753,
+  192.4372,
+  "El deflector vertical contiguo al divertor limita el paso de partículas neutras.",
+  5,
+  1
+ ],
+ [
+  192.834,
+  201.4828,
+  "En la primera campaña con refrigeración activa se instalaron cuarenta piezas de tungsteno puro o de aleación pesada en zonas concretas de los deflectores.",
+  5,
+  1
+ ],
+ [
+  202.5254,
+  208.8289,
+  "En el módulo dos se instaló tungsteno puro por las cargas térmicas previstas durante la inyección de haces neutros.",
+  5,
+  2
+ ],
+ [
+  209.7089,
+  212.4732,
+  "El espesor de cinco milímetros es aproximado.",
+  5,
+  2
+ ],
+ [
+  213.3532,
+  214.9813,
+  "Los extremos son de grafito.",
+  5,
+  2
+ ],
+ [
+  216.3304,
+  223.3944,
+  "En el plano de simetría de la geometría de referencia, el origen se sitúa a 5,986 metros del eje vertical.",
+  6,
+  0
+ ],
+ [
+  223.9059,
+  227.4149,
+  "El contorno del plasma y el de la vasija se obtienen por separado.",
+  6,
+  0
+ ],
+ [
+  228.2004,
+  233.5458,
+  "La distancia radial hasta la vasija desnuda es de 479,2 milímetros.",
+  6,
+  1
+ ],
+ [
+  233.9273,
+  236.8756,
+  "Esta longitud fija la escala del vuelo ilustrado.",
+  6,
+  1
+ ],
+ [
+  237.257,
+  242.0,
+  "La posición exacta del deflector dentro de la máquina queda fuera de este cálculo local.",
+  6,
+  1
+ ],
+ [
+  242.8677,
+  246.5718,
+  "En la cara de entrada comienza el modelo local del deflector.",
+  6,
+  2
+ ],
+ [
+  247.2927,
+  255.2401,
+  "Incluye tungsteno, grafito flexible, un disipador de aleación de cobre y un tubo de acero inoxidable refrigerado por agua.",
+  6,
+  2
+ ],
+ [
+  256.2915,
+  259.4722,
+  "Un núcleo de deuterio y un núcleo de tritio se fusionan.",
+  7,
+  0
+ ],
+ [
+  259.9235,
+  262.7782,
+  "Se forman un núcleo de helio cuatro y un neutrón.",
+  7,
+  0
+ ],
+ [
+  263.2294,
+  266.4784,
+  "Se liberan unos 17,6 MeV.",
+  7,
+  0
+ ],
+ [
+  267.2595,
+  272.9112,
+  "En el centro de masas, los dos productos tienen momentos lineales de igual magnitud y sentidos opuestos.",
+  7,
+  1
+ ],
+ [
+  273.3842,
+  278.1995,
+  "En la aproximación clásica, el producto más ligero recibe más energía cinética.",
+  7,
+  1
+ ],
+ [
+  279.0454,
+  287.6402,
+  "Si se desprecia la energía cinética inicial frente a la liberada, la partícula alfa recibe unos 3,5 MeV.",
+  7,
+  2
+ ],
+ [
+  288.178,
+  293.4332,
+  "Para el transporte se adopta una energía neutrónica de 14,1 MeV.",
+  7,
+  2
+ ],
+ [
+  294.3006,
+  296.3728,
+  "La carga eléctrica del neutrón es nula.",
+  8,
+  0
+ ],
+ [
+  296.8381,
+  300.7982,
+  "En ausencia de colisiones, su trayectoria en este modelo es rectilínea.",
+  8,
+  0
+ ],
+ [
+  301.2635,
+  304.6116,
+  "Las marcas de la escala radial están separadas por un centímetro.",
+  8,
+  0
+ ],
+ [
+  305.3581,
+  310.1723,
+  "OpenMC calcula un recorrido en vacío de 479,2 milímetros.",
+  8,
+  1
+ ],
+ [
+  310.5688,
+  318.5891,
+  "A la velocidad relativista correspondiente a 14,1 MeV, el tiempo de vuelo es de 9,33 nanosegundos.",
+  8,
+  1
+ ],
+ [
+  319.6643,
+  324.9056,
+  "A la entrada del tungsteno comienza una historia independiente de Geant4 a incidencia normal.",
+  8,
+  2
+ ],
+ [
+  325.7856,
+  331.9275,
+  "Tras 19,25 picosegundos, el neutrón se dispersa y un núcleo de tungsteno retrocede.",
+  8,
+  2
+ ],
+ [
+  333.4941,
+  339.5193,
+  "En Geant4 se lanzaron doscientos mil neutrones sobre cinco milímetros de tungsteno a incidencia normal.",
+  9,
+  0
+ ],
+ [
+  340.2842,
+  347.4228,
+  "Se registraron 30374 primeras interacciones, el 15,19 por ciento de los casos.",
+  9,
+  0
+ ],
+ [
+  348.4854,
+  354.0265,
+  "En una placa homogénea, la probabilidad de atravesar el espesor sin colisión disminuye exponencialmente.",
+  9,
+  1
+ ],
+ [
+  354.4233,
+  359.0227,
+  "El parámetro que determina la atenuación del haz directo es la sección eficaz macroscópica total.",
+  9,
+  1
+ ],
+ [
+  359.7495,
+  365.4875,
+  "La fracción simulada sin colisión da una sección eficaz macroscópica de 0,329 por centímetro.",
+  9,
+  2
+ ],
+ [
+  365.9651,
+  371.4967,
+  "En 16097 primeras colisiones elásticas se identificó el ion de retroceso.",
+  9,
+  2
+ ],
+ [
+  372.4243,
+  376.7046,
+  "En una colisión elástica frontal, la transferencia de energía es máxima.",
+  10,
+  0
+ ],
+ [
+  377.3615,
+  386.4826,
+  "Para una razón de masas de 184 entre el núcleo y el neutrón, la estimación clásica es de unos 303 keV.",
+  10,
+  0
+ ],
+ [
+  387.4669,
+  392.3192,
+  "La mediana de la energía de retroceso es de 4,23 keV.",
+  10,
+  1
+ ],
+ [
+  392.771,
+  395.3415,
+  "Geant4 distingue los isótopos del tungsteno.",
+  10,
+  1
+ ],
+ [
+  395.7933,
+  402.2148,
+  "La distribución llega a unos 311 keV, por encima de la estimación para una sola razón de masas.",
+  10,
+  1
+ ],
+ [
+  403.871,
+  408.6301,
+  "Se eligió por separado un caso de retroceso cercano a dos keV.",
+  10,
+  2
+ ],
+ [
+  409.5101,
+  415.3715,
+  "Para repetirlo en la placa de cinco milímetros se recuperó el estado del generador de números aleatorios.",
+  10,
+  2
+ ],
+ [
+  418.389,
+  425.9696,
+  "En el suceso 67335, el neutrón choca con un núcleo de tungsteno 183.",
+  11,
+  0
+ ],
+ [
+  426.5717,
+  432.9864,
+  "La colisión ocurre a 989 micrómetros de profundidad, en el primer milímetro del metal.",
+  11,
+  0
+ ],
+ [
+  433.8502,
+  436.535,
+  "El neutrón se desvía 9,16 grados.",
+  11,
+  1
+ ],
+ [
+  436.8898,
+  446.1352,
+  "El átomo primario de retroceso recibe 1997,5 eV y sale a 85,4 grados de la normal.",
+  11,
+  1
+ ],
+ [
+  446.49,
+  449.408,
+  "Las componentes transversales de los momentos se compensan.",
+  11,
+  1
+ ],
+ [
+  450.0888,
+  455.498,
+  "El átomo de tungsteno que recibe el impacto es el átomo primario de retroceso, o PKA.",
+  11,
+  2
+ ],
+ [
+  455.973,
+  461.4994,
+  "Tras descontar las pérdidas electrónicas, LAMMPS calcula la transferencia de energía a sus vecinos.",
+  11,
+  2
+ ],
+ [
+  462.3305,
+  467.1732,
+  "El ion de retroceso pierde energía por excitación electrónica y por colisiones con otros núcleos.",
+  12,
+  0
+ ],
+ [
+  467.6848,
+  474.0148,
+  "La partición de Lindhard, en la aproximación de Robinson, permite estimar la energía disponible para desplazamientos.",
+  12,
+  0
+ ],
+ [
+  474.8506,
+  479.6031,
+  "La energía reducida incorpora la escala de apantallamiento de la interacción entre los núcleos.",
+  12,
+  1
+ ],
+ [
+  480.0622,
+  483.873,
+  "En este caso, tanto el proyectil como los átomos del blanco son de tungsteno.",
+  12,
+  1
+ ],
+ [
+  484.5991,
+  490.1964,
+  "De la energía de retroceso, unos 315 eV se destinan a excitación electrónica.",
+  12,
+  2
+ ],
+ [
+  490.5711,
+  495.6635,
+  "Los 1682 eV restantes constituyen la energía de daño.",
+  12,
+  2
+ ],
+ [
+  496.0383,
+  500.1272,
+  "Con ella se fija la velocidad inicial en 42 kilómetros por segundo.",
+  12,
+  2
+ ],
+ [
+  500.502,
+  503.605,
+  "Durante la cascada se omite el frenado electrónico adicional.",
+  12,
+  2
+ ],
+ [
+  504.3005,
+  509.7076,
+  "En el tungsteno, la celda cúbica convencional tiene un átomo en el centro y ocho en los vértices.",
+  13,
+  0
+ ],
+ [
+  510.1728,
+  512.2804,
+  "Cada vértice pertenece a ocho celdas.",
+  13,
+  0
+ ],
+ [
+  512.7456,
+  515.1507,
+  "La contribución neta es de dos átomos por celda.",
+  13,
+  0
+ ],
+ [
+  516.5143,
+  521.7786,
+  "La caja periódica tiene 28 celdas por lado y 43904 átomos.",
+  13,
+  1
+ ],
+ [
+  522.6586,
+  525.8102,
+  "Cada arista mide 8,863 nanómetros.",
+  13,
+  1
+ ],
+ [
+  527.5446,
+  534.2399,
+  "Tras equilibrar el cristal a 300 K, se asigna al átomo central la velocidad inicial del retroceso.",
+  13,
+  2
+ ],
+ [
+  534.7192,
+  540.4948,
+  "Se conserva la dirección obtenida con Geant4 y se emplea la masa atómica media del tungsteno natural.",
+  13,
+  2
+ ],
+ [
+  541.3305,
+  548.568,
+  "En el potencial de átomo embebido, la energía de inserción depende de la densidad electrónica local aportada por los vecinos.",
+  14,
+  0
+ ],
+ [
+  549.0795,
+  553.2238,
+  "El segundo término de la energía representa la interacción entre pares de átomos.",
+  14,
+  0
+ ],
+ [
+  554.0191,
+  558.7115,
+  "La fuerza sobre cada átomo es el gradiente de la energía potencial con signo negativo.",
+  14,
+  1
+ ],
+ [
+  559.1079,
+  565.6012,
+  "Durante la cascada, LAMMPS ajusta el paso de integración para limitar el avance estimado a 2,5 picómetros por paso.",
+  14,
+  1
+ ],
+ [
+  567.1816,
+  571.7083,
+  "Un termostato de Langevin actúa sobre el grupo inicial de átomos de la periferia.",
+  14,
+  2
+ ],
+ [
+  572.5883,
+  577.1031,
+  "El núcleo intercambia energía con esos átomos a través de las fuerzas interatómicas.",
+  14,
+  2
+ ],
+ [
+  579.5453,
+  582.5242,
+  "El círculo sigue al átomo primario de retroceso.",
+  15,
+  0
+ ],
+ [
+  583.3683,
+  588.4813,
+  "Al cambiar de dirección, este átomo transfiere energía cinética a sus vecinos.",
+  15,
+  0
+ ],
+ [
+  590.0257,
+  595.2548,
+  "Algunos átomos de retroceso secundarios adquieren suficiente energía para desplazar a otros.",
+  15,
+  1
+ ],
+ [
+  596.1348,
+  599.6958,
+  "La cascada se extiende mientras se frena el átomo primario.",
+  15,
+  1
+ ],
+ [
+  601.2519,
+  605.989,
+  "En una secuencia de reemplazos, cada átomo ocupa el sitio que acaba de abandonar el siguiente.",
+  15,
+  2
+ ],
+ [
+  606.7443,
+  612.2039,
+  "Los sitios intermedios conservan su ocupación, aunque los átomos que los ocupan hayan cambiado.",
+  15,
+  2
+ ],
+ [
+  614.0137,
+  618.4014,
+  "La celda de Wigner y Seitz contiene los puntos más próximos a un sitio de la red.",
+  16,
+  0
+ ],
+ [
+  619.2814,
+  623.4221,
+  "La línea discontinua representa la frontera entre dos celdas en esta proyección.",
+  16,
+  0
+ ],
+ [
+  626.0378,
+  631.3669,
+  "Unos cuatro femtosegundos después del impulso, el átomo de color ámbar entra en una celda ya ocupada.",
+  16,
+  1
+ ],
+ [
+  632.2469,
+  634.9318,
+  "La celda que deja vacía identifica una vacancia.",
+  16,
+  1
+ ],
+ [
+  637.681,
+  640.3636,
+  "Dos átomos de tungsteno comparten ahora una celda.",
+  16,
+  2
+ ],
+ [
+  641.2436,
+  645.1639,
+  "Contamos un átomo autointersticial, cuya sigla en inglés es SIA.",
+  16,
+  2
+ ],
+ [
+  646.0439,
+  649.3275,
+  "Una vacancia y un autointersticial forman un par de Frenkel.",
+  16,
+  2
+ ],
+ [
+  652.3159,
+  656.331,
+  "Los círculos señalan vacancias y los rombos, celdas con autointersticiales.",
+  17,
+  0
+ ],
+ [
+  656.82,
+  660.0243,
+  "Tres átomos en una celda cuentan como dos autointersticiales.",
+  17,
+  0
+ ],
+ [
+  660.5134,
+  664.1376,
+  "La curva abarca los 43904 sitios.",
+  17,
+  0
+ ],
+ [
+  665.0329,
+  670.7062,
+  "El máximo registrado es de 31 pares de Frenkel a los 185 femtosegundos.",
+  17,
+  1
+ ],
+ [
+  671.2943,
+  676.0432,
+  "En la fase balística, un átomo puede cruzar varias veces la frontera entre celdas.",
+  17,
+  1
+ ],
+ [
+  677.843,
+  680.216,
+  "Durante el enfriamiento quedan tres pares.",
+  17,
+  2
+ ],
+ [
+  681.096,
+  683.7765,
+  "La disminución de 28 pares es un balance neto.",
+  17,
+  2
+ ],
+ [
+  684.6565,
+  688.0247,
+  "Mientras unos defectos se recombinan, pueden formarse otros.",
+  17,
+  2
+ ],
+ [
+  691.18,
+  696.6786,
+  "En otra zona de la misma cascada, la celda A contiene dos átomos de tungsteno y la celda B está vacía.",
+  18,
+  0
+ ],
+ [
+  697.5586,
+  699.9621,
+  "Hay un autointersticial y una vacancia.",
+  18,
+  0
+ ],
+ [
+  702.624,
+  705.8973,
+  "El átomo 33014 ocupa la vacancia.",
+  18,
+  1
+ ],
+ [
+  706.3554,
+  707.9551,
+  "Queda un átomo en cada celda.",
+  18,
+  1
+ ],
+ [
+  708.4133,
+  710.8901,
+  "Se ha producido una recombinación local.",
+  18,
+  1
+ ],
+ [
+  712.553,
+  717.8315,
+  "Al guardar cada cuatro pasos, el cruce quedaba acotado a 3,343 femtosegundos.",
+  18,
+  2
+ ],
+ [
+  718.7115,
+  724.9942,
+  "Al registrar cada paso de integración de LAMMPS, el intervalo se reduce a 0,836 femtosegundos.",
+  18,
+  2
+ ],
+ [
+  727.3061,
+  732.3453,
+  "A los 10,392 picosegundos hay tres vacancias y tres autointersticiales.",
+  19,
+  0
+ ],
+ [
+  732.8192,
+  739.0496,
+  "El número residual de pares de Frenkel equivale al 9,7 por ciento del máximo registrado.",
+  19,
+  0
+ ],
+ [
+  739.8053,
+  745.4756,
+  "En una simulación de control a la misma temperatura, sin retroceso inicial, el recuento final es cero.",
+  19,
+  1
+ ],
+ [
+  745.8723,
+  752.1488,
+  "Para estimar la dispersión entre cascadas se requieren otras orientaciones y condiciones térmicas iniciales.",
+  19,
+  1
+ ],
+ [
+  752.8787,
+  760.0652,
+  "A tiempos mayores, los defectos pueden migrar, agruparse o alcanzar sumideros como dislocaciones y límites de grano.",
+  19,
+  2
+ ],
+ [
+  760.5478,
+  765.4914,
+  "La población residual calculada aquí es una condición inicial para esos procesos.",
+  19,
+  2
+ ],
+ [
+  766.5926,
+  774.0574,
+  "El modelo de Norgett, Robinson y Torrens, o NRT, predice el número de desplazamientos a partir de la energía de daño.",
+  20,
+  0
+ ],
+ [
+  774.9374,
+  779.1651,
+  "La energía umbral de desplazamiento depende de la dirección del retroceso.",
+  20,
+  0
+ ],
+ [
+  780.3784,
+  785.1371,
+  "La función NRT aproxima la dependencia direccional mediante un umbral efectivo.",
+  20,
+  1
+ ],
+ [
+  785.5185,
+  788.3708,
+  "Por debajo del umbral asigna cero desplazamientos.",
+  20,
+  1
+ ],
+ [
+  788.7522,
+  792.973,
+  "A continuación asigna uno, hasta alcanzar el inicio de la rama lineal.",
+  20,
+  1
+ ],
+ [
+  794.0981,
+  799.2365,
+  "En el ajuste de Nordlund para tungsteno se adopta un umbral de 70 eV.",
+  20,
+  2
+ ],
+ [
+  800.1165,
+  804.5628,
+  "La rama lineal comienza en 175 eV.",
+  20,
+  2
+ ],
+ [
+  805.4428,
+  810.8202,
+  "El cociente entre la energía de daño y ese valor da 9,61 desplazamientos.",
+  20,
+  2
+ ],
+ [
+  812.4149,
+  818.0789,
+  "Durante el enfriamiento inicial de la cascada se recombinan vacancias y autointersticiales.",
+  21,
+  0
+ ],
+ [
+  818.7212,
+  823.735,
+  "El modelo arc-dpa corrige la predicción de NRT por esta recombinación atérmica.",
+  21,
+  0
+ ],
+ [
+  824.6681,
+  829.652,
+  "En la rama lineal, el número de desplazamientos NRT se multiplica por una eficiencia.",
+  21,
+  1
+ ],
+ [
+  830.0484,
+  836.5611,
+  "Para el tungsteno, el exponente es menos 0,56 y la eficiencia tiende a 0,12 al aumentar la energía.",
+  21,
+  1
+ ],
+ [
+  837.4228,
+  843.9336,
+  "Para este retroceso, el modelo corregido predice una media de 3,54 pares de Frenkel.",
+  21,
+  2
+ ],
+ [
+  844.6205,
+  846.9382,
+  "La trayectoria de LAMMPS termina con tres.",
+  21,
+  2
+ ],
+ [
+  847.6251,
+  851.276,
+  "Para contrastar esa media hace falta un conjunto de cascadas.",
+  21,
+  2
+ ],
+ [
+  852.3303,
+  859.1813,
+  "El promedio sobre el espectro requiere aplicar la partición de energía a cada uno de los 16097 retrocesos.",
+  22,
+  0
+ ],
+ [
+  859.6926,
+  865.0441,
+  "Para cada energía de daño se evalúan ambas funciones con el mismo umbral de 70 eV.",
+  22,
+  0
+ ],
+ [
+  866.0369,
+  875.2814,
+  "Por cada retroceso seleccionado, NRT predice en promedio 93,50 desplazamientos y arc-dpa, 15,93.",
+  22,
+  1
+ ],
+ [
+  875.984,
+  880.5415,
+  "Evaluar este último modelo a la energía de daño media da 17,70.",
+  22,
+  1
+ ],
+ [
+  881.6678,
+  884.0037,
+  "La respuesta corregida es no lineal.",
+  22,
+  2
+ ],
+ [
+  884.601,
+  889.3306,
+  "Invertir el orden de las operaciones sobrestima la media en un 11,1 por ciento.",
+  22,
+  2
+ ],
+ [
+  889.9279,
+  894.3705,
+  "Esta muestra solo incluye primeras colisiones elásticas a incidencia normal.",
+  22,
+  2
+ ],
+ [
+  895.2931,
+  897.2501,
+  "Se muestran tres curvas acumuladas.",
+  23,
+  0
+ ],
+ [
+  897.7038,
+  899.0701,
+  "Una cuenta los sucesos.",
+  23,
+  0
+ ],
+ [
+  899.5237,
+  906.4028,
+  "Las otras dos ponderan cada retroceso por los desplazamientos que predicen los modelos NRT y arc-dpa.",
+  23,
+  0
+ ],
+ [
+  907.1371,
+  914.3509,
+  "Los retrocesos con energías superiores a 100 keV representan el 6,52 por ciento de la muestra.",
+  23,
+  1
+ ],
+ [
+  914.7473,
+  920.5912,
+  "Esos mismos sucesos aportan el 48,06 por ciento de los desplazamientos NRT.",
+  23,
+  1
+ ],
+ [
+  921.4066,
+  927.1795,
+  "Con la corrección por recombinación atérmica, su contribución se reduce al 40,14 por ciento.",
+  23,
+  2
+ ],
+ [
+  927.795,
+  934.3513,
+  "El peso de estos sucesos explica la sensibilidad de la media al muestreo de la región de alta energía.",
+  23,
+  2
+ ],
+ [
+  935.4526,
+  937.8565,
+  "Cada cascada parte de la configuración anterior.",
+  24,
+  0
+ ],
+ [
+  938.5572,
+  941.6815,
+  "Se aplican cuatro impulsos en la misma región de la caja.",
+  24,
+  0
+ ],
+ [
+  942.3821,
+  945.7735,
+  "Esta secuencia fuerza el solapamiento de las zonas dañadas.",
+  24,
+  0
+ ],
+ [
+  946.7936,
+  949.3942,
+  "Después del primer impulso quedan tres pares de Frenkel.",
+  24,
+  1
+ ],
+ [
+  949.8301,
+  953.014,
+  "Después del segundo quedan cinco y tras el tercero se cuentan diez.",
+  24,
+  1
+ ],
+ [
+  953.4499,
+  957.8106,
+  "La cuarta cascada alcanza un máximo de 37 pares y termina de nuevo con diez.",
+  24,
+  1
+ ],
+ [
+  958.6113,
+  965.5296,
+  "La igualdad de los dos últimos recuentos es compatible con la creación y la aniquilación simultáneas de defectos.",
+  24,
+  2
+ ],
+ [
+  966.0579,
+  969.021,
+  "El solapamiento se impuso para estudiar esa interacción.",
+  24,
+  2
+ ],
+ [
+  969.5493,
+  972.4432,
+  "Los intervalos entre impulsos son artificiales.",
+  24,
+  2
+ ],
+ [
+  973.3304,
+  978.7544,
+  "Para estimar el cambio de volumen, se minimiza la energía de cada configuración a presión externa nula.",
+  25,
+  0
+ ],
+ [
+  979.2659,
+  985.1319,
+  "El volumen de referencia corresponde a un cristal sin irradiar, relajado mediante el mismo procedimiento.",
+  25,
+  0
+ ],
+ [
+  985.9272,
+  991.9132,
+  "Después del cuarto impulso, el incremento relativo de volumen es de 229,5 partes por millón.",
+  25,
+  1
+ ],
+ [
+  992.3097,
+  997.711,
+  "Esta magnitud expresa la diferencia entre dos configuraciones microscópicas minimizadas.",
+  25,
+  1
+ ],
+ [
+  998.4347,
+  1004.4536,
+  "El hinchamiento macroscópico depende, entre otros factores, de la nucleación y el crecimiento de cavidades.",
+  25,
+  2
+ ],
+ [
+  1004.9268,
+  1012.5013,
+  "Para predecirlo hacen falta la temperatura de operación, la retención de gases y la evolución de los defectos durante la exposición.",
+  25,
+  2
+ ],
+ [
+  1013.2993,
+  1016.8632,
+  "La comparación de materiales requiere especificar la exposición.",
+  26,
+  0
+ ],
+ [
+  1017.3265,
+  1022.8548,
+  "Como referencia de ingeniería se adopta una carga neutrónica incidente de un megavatio por metro cuadrado.",
+  26,
+  0
+ ],
+ [
+  1023.3181,
+  1028.1847,
+  "Es una condición impuesta al modelo y ajena al régimen de operación del Wendelstein 7-X.",
+  26,
+  0
+ ],
+ [
+  1029.011,
+  1040.1686,
+  "La potencia por unidad de área dividida entre la energía del neutrón da una densidad de corriente de 4,43 por diez elevado a trece neutrones por centímetro cuadrado y segundo.",
+  26,
+  1
+ ],
+ [
+  1041.3374,
+  1052.1465,
+  "Al integrar esa densidad de corriente durante 365 días se obtienen 1,396 por diez elevado a veintiuno neutrones incidentes por centímetro cuadrado.",
+  26,
+  2
+ ],
+ [
+  1053.0265,
+  1055.9927,
+  "Se cuentan las entradas por la superficie frontal.",
+  26,
+  2
+ ],
+ [
+  1058.0939,
+  1068.0482,
+  "Para cada tramo de trayectoria, OpenMC multiplica la longitud recorrida por el peso del neutrón y por la sección eficaz macroscópica de producción de energía de daño.",
+  27,
+  0
+ ],
+ [
+  1070.0891,
+  1077.0231,
+  "La respuesta MT 444 de la biblioteca ya incluye la partición entre pérdidas electrónicas y energía de daño.",
+  27,
+  1
+ ],
+ [
+  1077.4197,
+  1081.9791,
+  "Una segunda aplicación de la partición de Lindhard descontaría dos veces las pérdidas electrónicas.",
+  27,
+  1
+ ],
+ [
+  1082.7226,
+  1088.4248,
+  "En la sección del deflector se simularon un millón doscientas mil historias de neutrones con incidencia angular.",
+  27,
+  2
+ ],
+ [
+  1088.9289,
+  1098.4687,
+  "La energía de daño media en el tungsteno es de 5297 eV por neutrón incidente, incluidas las historias sin colisión.",
+  27,
+  2
+ ],
+ [
+  1099.3303,
+  1106.8415,
+  "La densidad atómica del tungsteno se obtiene multiplicando su densidad másica por la constante de Avogadro y dividiendo por la masa molar.",
+  28,
+  0
+ ],
+ [
+  1107.3528,
+  1112.2361,
+  "El producto de la densidad atómica por el espesor da el número de átomos por unidad de área.",
+  28,
+  0
+ ],
+ [
+  1113.106,
+  1120.8173,
+  "Para convertir la energía de daño integrada en dosis de desplazamiento NRT se usa un umbral de 90 eV.",
+  28,
+  1
+ ],
+ [
+  1121.3296,
+  1129.249,
+  "En la comparación anterior de retrocesos individuales se usaron 70 eV tanto en NRT como en arc-dpa.",
+  28,
+  1
+ ],
+ [
+  1130.0985,
+  1136.8386,
+  "En el año de referencia la dosis media es de 1,040 desplazamientos por átomo, abreviado dpa.",
+  28,
+  2
+ ],
+ [
+  1137.3177,
+  1143.495,
+  "Un mismo átomo puede desplazarse varias veces y las vacancias pueden recombinarse con los autointersticiales.",
+  28,
+  2
+ ],
+ [
+  1144.4794,
+  1153.9429,
+  "A igual densidad de corriente neutrónica incidente, la dosis NRT media para incidencia normal es de 0,659 desplazamientos por átomo.",
+  29,
+  0
+ ],
+ [
+  1154.9812,
+  1161.8097,
+  "Para una intensidad isotrópica en el hemisferio incidente, la probabilidad de cruce incluye la proyección sobre la normal.",
+  29,
+  1
+ ],
+ [
+  1162.2063,
+  1166.348,
+  "La densidad de probabilidad del coseno del ángulo polar es dos veces ese coseno.",
+  29,
+  1
+ ],
+ [
+  1167.0597,
+  1172.7298,
+  "En una lámina infinita sin colisiones, la longitud media de trayectoria sería el doble del espesor.",
+  29,
+  2
+ ],
+ [
+  1173.1844,
+  1177.0674,
+  "En la probeta finita, la razón de dosis es de 1,58.",
+  29,
+  2
+ ],
+ [
+  1177.522,
+  1182.5209,
+  "Influyen las fugas laterales, la dispersión y el retorno desde otras capas.",
+  29,
+  2
+ ],
+ [
+  1183.3081,
+  1186.7685,
+  "Se divide el espesor en veinte intervalos de un cuarto de milímetro.",
+  30,
+  0
+ ],
+ [
+  1187.2454,
+  1195.1744,
+  "La dosis NRT media baja de 1,28 a 0,86 desplazamientos por átomo entre el primero y el último.",
+  30,
+  0
+ ],
+ [
+  1195.9591,
+  1198.5651,
+  "Cada franja se subdivide en 24 columnas.",
+  30,
+  1
+ ],
+ [
+  1199.0017,
+  1202.3981,
+  "La proyección integra los diez centímetros de longitud del tubo.",
+  30,
+  1
+ ],
+ [
+  1202.8347,
+  1206.5428,
+  "La probabilidad de fuga lateral aumenta cerca de los bordes de la pieza.",
+  30,
+  1
+ ],
+ [
+  1207.4245,
+  1212.7624,
+  "La suma de las energías de daño en las 480 celdas coincide con el resultado integral.",
+  30,
+  2
+ ],
+ [
+  1213.4148,
+  1221.3123,
+  "Puesto que todas las celdas contienen el mismo número de átomos, la media aritmética de las dosis locales reproduce la dosis global.",
+  30,
+  2
+ ],
+ [
+  1222.6755,
+  1225.4398,
+  "El espesor de cinco milímetros es aproximado.",
+  31,
+  0
+ ],
+ [
+  1226.3198,
+  1232.6158,
+  "Repetimos el cálculo con cuatro y seis milímetros para medir la sensibilidad del resultado a esa elección.",
+  31,
+  0
+ ],
+ [
+  1233.9741,
+  1240.9858,
+  "Entre cuatro y seis milímetros la energía de daño aumenta de 4,37 a 6,17 keV por neutrón.",
+  31,
+  1
+ ],
+ [
+  1241.3823,
+  1244.9151,
+  "En ese mismo intervalo, el número de átomos aumenta en un cincuenta por ciento.",
+  31,
+  1
+ ],
+ [
+  1245.6526,
+  1251.3779,
+  "La dosis media disminuye de 1,073 a 1,009 desplazamientos por átomo.",
+  31,
+  2
+ ],
+ [
+  1251.8726,
+  1259.4786,
+  "La selección de un espesor para servicio exigiría estudiar también los esfuerzos térmicos y el desgaste de la superficie.",
+  31,
+  2
+ ],
+ [
+  1260.3305,
+  1268.4406,
+  "La vista en despiece representa una fila del deflector vertical con cuatro piezas metálicas centrales y dos de grafito en los extremos.",
+  32,
+  0
+ ],
+ [
+  1268.9522,
+  1272.8218,
+  "El cálculo de transporte se restringe a una sección con una sola pieza.",
+  32,
+  0
+ ],
+ [
+  1273.617,
+  1283.863,
+  "El modelo incluye cinco milímetros de tungsteno, una interfaz de grafito flexible, un disipador de cobre con cromo y circonio, y un tubo de acero inoxidable con agua.",
+  32,
+  1
+ ],
+ [
+  1284.2594,
+  1287.0013,
+  "El tubo tiene doce milímetros de diámetro exterior.",
+  32,
+  1
+ ],
+ [
+  1287.7271,
+  1292.8563,
+  "El diseño publicado de los deflectores de grafito sirve de referencia para el disipador y el tubo.",
+  32,
+  2
+ ],
+ [
+  1293.3333,
+  1300.4973,
+  "La interfaz de un milímetro bajo el tungsteno, el ancho de la sección y el encaje del tubo son hipótesis geométricas.",
+  32,
+  2
+ ],
+ [
+  1301.3289,
+  1306.0973,
+  "La respuesta de calentamiento local estima la energía depositada en cada material.",
+  33,
+  0
+ ],
+ [
+  1306.6064,
+  1311.3124,
+  "En esta aproximación se atribuye la energía de los fotones secundarios al lugar de emisión.",
+  33,
+  0
+ ],
+ [
+  1312.1114,
+  1317.7506,
+  "El producto de la energía depositada por neutrón y la densidad de corriente da la potencia por área frontal.",
+  33,
+  1
+ ],
+ [
+  1318.1569,
+  1323.1668,
+  "La potencia volumétrica se obtiene al dividir la potencia total entre el volumen.",
+  33,
+  1
+ ],
+ [
+  1323.9295,
+  1331.4442,
+  "La suma del calentamiento local equivale a 91,1 kilovatios por metro cuadrado de área frontal.",
+  33,
+  2
+ ],
+ [
+  1331.962,
+  1338.4542,
+  "Este resultado depende del volumen de cada material y de la aproximación de depósito local de los fotones.",
+  33,
+  2
+ ],
+ [
+  1339.3303,
+  1343.6929,
+  "La pieza de tungsteno del deflector recibe partículas y radiación del plasma.",
+  34,
+  0
+ ],
+ [
+  1344.2042,
+  1351.574,
+  "El cálculo que se presenta a continuación aísla el calentamiento de origen nuclear para la fuente hipotética de deuterio y tritio.",
+  34,
+  0
+ ],
+ [
+  1352.3692,
+  1358.3975,
+  "Los cinco milímetros de tungsteno absorben 37,53 kilovatios por metro cuadrado.",
+  34,
+  1
+ ],
+ [
+  1358.7941,
+  1364.903,
+  "Al dividir esta potencia superficial por el espesor se obtienen 7,51 megavatios por metro cúbico.",
+  34,
+  1
+ ],
+ [
+  1365.8999,
+  1373.8529,
+  "En un año, por cada millón de átomos de tungsteno se producen 5,72 protones y 1,93 partículas alfa.",
+  34,
+  2
+ ],
+ [
+  1374.7329,
+  1379.0555,
+  "El transporte y el atrapamiento de los gases determinan la fracción retenida.",
+  34,
+  2
+ ],
+ [
+  1380.3004,
+  1385.0647,
+  "El disipador de once milímetros está fabricado con una aleación de cobre, cromo y circonio.",
+  35,
+  0
+ ],
+ [
+  1385.5297,
+  1388.4375,
+  "El cobre facilita la conducción térmica hasta el tubo.",
+  35,
+  0
+ ],
+ [
+  1388.9026,
+  1393.1008,
+  "El cromo y el circonio contribuyen al endurecimiento por precipitación.",
+  35,
+  0
+ ],
+ [
+  1393.8474,
+  1400.2832,
+  "La energía de daño en este volumen alcanza 22,38 keV por neutrón incidente.",
+  35,
+  1
+ ],
+ [
+  1400.6802,
+  1407.6886,
+  "El calentamiento local equivale a 43,70 kilovatios por metro cuadrado de superficie frontal.",
+  35,
+  1
+ ],
+ [
+  1408.4168,
+  1412.7652,
+  "Esta aleación contiene tres elementos con distintas respuestas al desplazamiento.",
+  35,
+  2
+ ],
+ [
+  1413.2447,
+  1420.4946,
+  "Para convertir la energía de daño en una dosis de la aleación se requiere un criterio explícito para los umbrales de cada especie.",
+  35,
+  2
+ ],
+ [
+  1421.812,
+  1427.6102,
+  "El tubo de acero inoxidable tiene una pared de un milímetro y diez milímetros de diámetro interior.",
+  36,
+  0
+ ],
+ [
+  1428.4902,
+  1430.9441,
+  "El canal de agua sigue el eje del tubo.",
+  36,
+  0
+ ],
+ [
+  1432.5251,
+  1438.7734,
+  "En el agua, la dispersión elástica representa el 91,39 por ciento de las interacciones.",
+  36,
+  1
+ ],
+ [
+  1439.1699,
+  1445.4641,
+  "La similitud entre las masas del protón y del neutrón favorece la transferencia de energía durante la moderación.",
+  36,
+  1
+ ],
+ [
+  1446.1742,
+  1453.2637,
+  "El calentamiento equivale a 3,18 kilovatios por metro cuadrado en el acero y a 5,04 en el agua.",
+  36,
+  2
+ ],
+ [
+  1453.716,
+  1457.1926,
+  "Ambas potencias se refieren al área frontal del modelo.",
+  36,
+  2
+ ],
+ [
+  1457.6449,
+  1462.5233,
+  "La temperatura de salida requiere además el caudal y las condiciones de entrada.",
+  36,
+  2
+ ],
+ [
+  1463.3303,
+  1467.6823,
+  "La configuración convencional del deflector emplea baldosas de grafito de grano fino.",
+  37,
+  0
+ ],
+ [
+  1468.1937,
+  1475.9191,
+  "Para comparar ambas superficies se sustituye el tungsteno por ocho milímetros de grafito, dentro del intervalo publicado de seis a diez milímetros.",
+  37,
+  0
+ ],
+ [
+  1476.766,
+  1479.7403,
+  "La interfaz y el sistema de refrigeración se mantienen.",
+  37,
+  1
+ ],
+ [
+  1480.217,
+  1490.6425,
+  "A igual densidad de corriente neutrónica incidente, el calentamiento por área frontal disminuye de 91,1 a 79,1 kilovatios por metro cuadrado.",
+  37,
+  1
+ ],
+ [
+  1491.5176,
+  1496.3135,
+  "Los espesores y las densidades atómicas difieren entre ambas piezas.",
+  37,
+  2
+ ],
+ [
+  1496.8903,
+  1499.9589,
+  "El resultado caracteriza dos configuraciones del deflector.",
+  37,
+  2
+ ],
+ [
+  1500.5357,
+  1505.3921,
+  "Para aislar la dependencia con la composición habría que controlar también la geometría.",
+  37,
+  2
+ ],
+ [
+  1506.5627,
+  1515.5976,
+  "En una de las ramas de la fusión de dos núcleos de deuterio se producen un núcleo de helio tres y un neutrón de unos 2,45 MeV.",
+  38,
+  0
+ ],
+ [
+  1516.4687,
+  1518.6888,
+  "Es la segunda energía de referencia.",
+  38,
+  0
+ ],
+ [
+  1519.8688,
+  1528.6408,
+  "Con igual número de neutrones incidentes por área, la energía de daño en tungsteno baja de 5,30 a 2,76 keV por neutrón.",
+  38,
+  1
+ ],
+ [
+  1529.046,
+  1534.8169,
+  "La dosis NRT pasa de 1,040 a 0,541 desplazamientos por átomo.",
+  38,
+  1
+ ],
+ [
+  1535.657,
+  1541.175,
+  "A igual densidad de corriente, la menor energía del neutrón reduce la potencia incidente.",
+  38,
+  2
+ ],
+ [
+  1541.8143,
+  1548.3261,
+  "Para estimar una exposición real se necesita la producción y la distribución espacial de los neutrones.",
+  38,
+  2
+ ],
+ [
+  1549.3304,
+  1552.1861,
+  "El espectro se ha dividido en ochenta grupos de energía.",
+  39,
+  0
+ ],
+ [
+  1552.6976,
+  1561.1749,
+  "Los dos grupos superiores abarcan desde 13,07 hasta 20 MeV e incluyen la energía de emisión de la fuente de deuterio y tritio.",
+  39,
+  0
+ ],
+ [
+  1561.9702,
+  1570.1501,
+  "En tungsteno, estos dos grupos representan el 77,5 por ciento del flujo escalar y el 90 por ciento de la energía de daño.",
+  39,
+  1
+ ],
+ [
+  1570.5466,
+  1577.4721,
+  "En el disipador, las fracciones respectivas son del 71,5 y del 89,6 por ciento.",
+  39,
+  1
+ ],
+ [
+  1578.3257,
+  1584.162,
+  "La diferencia entre ambas fracciones refleja la dependencia energética de la sección eficaz de daño.",
+  39,
+  2
+ ],
+ [
+  1584.8364,
+  1591.2892,
+  "El cálculo de desplazamientos requiere ponderar el espectro neutrónico con la respuesta específica de cada material.",
+  39,
+  2
+ ],
+ [
+  1592.3236,
+  1596.402,
+  "Cada cálculo de OpenMC consta de sesenta lotes de veinte mil historias.",
+  40,
+  0
+ ],
+ [
+  1596.9029,
+  1601.6351,
+  "El error estándar en tungsteno es de unas siete diezmilésimas de desplazamiento por átomo.",
+  40,
+  0
+ ],
+ [
+  1602.4191,
+  1609.9302,
+  "Una repetición independiente, con una semilla distinta, difiere del cálculo principal en 1,13 errores estándar combinados.",
+  40,
+  1
+ ],
+ [
+  1610.3266,
+  1613.6271,
+  "Ese contraste mide la repetibilidad estadística del cálculo.",
+  40,
+  1
+ ],
+ [
+  1614.3524,
+  1625.0225,
+  "Al reducir la interfaz de grafito flexible de un milímetro a diez micrómetros, la dosis pasa de 1,040 a 1,043 desplazamientos por átomo.",
+  40,
+  2
+ ],
+ [
+  1625.4983,
+  1630.4984,
+  "Esta variación ilustra la sensibilidad a una hipótesis del modelo de contacto.",
+  40,
+  2
+ ],
+ [
+  1631.2606,
+  1634.5747,
+  "Los agregados de defectos pueden frenar el deslizamiento de dislocaciones.",
+  41,
+  0
+ ],
+ [
+  1634.9782,
+  1644.1027,
+  "En el modelo de barreras dispersas, el incremento del límite elástico es proporcional a la raíz cuadrada del producto de la densidad de obstáculos por su diámetro medio.",
+  41,
+  0
+ ],
+ [
+  1644.7843,
+  1650.4514,
+  "Si solo se cuadruplica la densidad de obstáculos, el incremento del límite elástico se duplica.",
+  41,
+  1
+ ],
+ [
+  1650.8482,
+  1659.6878,
+  "El factor de proporcionalidad incluye el factor de Taylor, la resistencia de los obstáculos, el módulo de corte y el módulo del vector de Burgers.",
+  41,
+  1
+ ],
+ [
+  1660.4126,
+  1667.6806,
+  "Para predecir el endurecimiento se necesitan la densidad y la distribución de tamaños de los obstáculos tras la irradiación.",
+  41,
+  2
+ ],
+ [
+  1668.1552,
+  1672.4997,
+  "La dosis de desplazamientos por sí sola deja indeterminadas esas variables.",
+  41,
+  2
+ ],
+ [
+  1673.3304,
+  1678.5311,
+  "Hu y colaboradores midieron la dureza de una muestra de tungsteno irradiada en un reactor de fisión.",
+  42,
+  0
+ ],
+ [
+  1679.0426,
+  1684.8099,
+  "La exposición se realizó a 90 grados Celsius hasta alcanzar 0,03 desplazamientos por átomo.",
+  42,
+  0
+ ],
+ [
+  1685.6878,
+  1691.4836,
+  "La dureza Vickers de la muestra de referencia era de 3,69 gigapascales.",
+  42,
+  1
+ ],
+ [
+  1692.0081,
+  1694.3659,
+  "En la irradiada fue de 4,30.",
+  42,
+  1
+ ],
+ [
+  1694.8904,
+  1698.4351,
+  "A igual carga de indentación, la diagonal de la huella se acorta.",
+  42,
+  1
+ ],
+ [
+  1699.32,
+  1702.6113,
+  "El incremento medido fue del 16,5 por ciento.",
+  42,
+  2
+ ],
+ [
+  1703.1251,
+  1712.4584,
+  "La aplicación de este resultado a una pared de fusión exigiría demostrar la equivalencia de espectros, temperaturas y condiciones microestructurales.",
+  42,
+  2
+ ],
+ [
+  1713.4468,
+  1717.8341,
+  "En la trayectoria de LAMMPS, el recuento baja de 31 pares de Frenkel a tres.",
+  43,
+  0
+ ],
+ [
+  1718.5257,
+  1726.643,
+  "En la recombinación observada, un átomo de tungsteno ocupa la vacancia vecina y desaparecen una vacancia y un autointersticial.",
+  43,
+  0
+ ],
+ [
+  1728.375,
+  1730.9765,
+  "¿Qué dosis de desplazamiento se acumula en toda la placa?",
+  43,
+  1
+ ],
+ [
+  1731.9265,
+  1738.293,
+  "Consideremos cinco milímetros de tungsteno natural expuestos a neutrones de 14,1 MeV.",
+  43,
+  1
+ ],
+ [
+  1739.243,
+  1743.7498,
+  "Suponemos un megavatio por metro cuadrado durante 365 días.",
+  43,
+  1
+ ],
+ [
+  1744.6998,
+  1749.3635,
+  "La geometría se inspira en Wendelstein 7-X y la irradiación es hipotética.",
+  43,
+  1
+ ],
+ [
+  1751.4087,
+  1755.9219,
+  "En una trayectoria oblicua, el recorrido puede superar el espesor de la placa.",
+  43,
+  2
+ ],
+ [
+  1756.6388,
+  1760.0158,
+  "También contribuyen la dispersión y los neutrones secundarios.",
+  43,
+  2
+ ],
+ [
+  1760.7328,
+  1767.3332,
+  "Por eso, la fluencia escalar media en el tungsteno es casi el doble del número de neutrones incidentes por unidad de área.",
+  43,
+  2
+ ],
+ [
+  1768.3815,
+  1777.2902,
+  "La estimación anterior de 1,040 desplazamientos por átomo procede de una conversión lineal de la energía de daño calculada con OpenMC.",
+  43,
+  3
+ ],
+ [
+  1777.9595,
+  1784.6979,
+  "Al reducir el umbral de desplazamiento de 90 a 70 eV, obtenemos 1,337.",
+  43,
+  3
+ ],
+ [
+  1785.3672,
+  1787.3775,
+  "Solo ha cambiado el denominador.",
+  43,
+  3
+ ],
+ [
+  1788.5373,
+  1795.2853,
+  "Para comparar ambos modelos usamos dos secciones eficaces de desplazamiento de la misma evaluación de tungsteno de JEFF 3,3.",
+  43,
+  4
+ ],
+ [
+  1796.2279,
+  1800.9575,
+  "A la energía de la fuente, la respuesta NRT vale 1134 barns.",
+  43,
+  4
+ ],
+ [
+  1801.9001,
+  1805.6415,
+  "La conversión lineal al mismo umbral da 554 barns.",
+  43,
+  4
+ ],
+ [
+  1806.5841,
+  1810.1234,
+  "La diferencia ya existe antes de corregir por recombinación.",
+  43,
+  4
+ ],
+ [
+  1811.3589,
+  1816.5124,
+  "OpenMC pondera cada tramo por su longitud y por la sección eficaz a la energía del neutrón.",
+  43,
+  5
+ ],
+ [
+  1817.1421,
+  1820.9462,
+  "Sumamos las contribuciones y promediamos sobre las historias de la fuente.",
+  43,
+  5
+ ],
+ [
+  1821.5759,
+  1826.513,
+  "Multiplicamos por el número de neutrones incidentes por unidad de área y dividimos por el espesor.",
+  43,
+  5
+ ],
+ [
+  1827.1427,
+  1831.4144,
+  "Las secciones eficaces ya incorporan la distribución de energías de retroceso.",
+  43,
+  5
+ ],
+ [
+  1832.3628,
+  1837.7678,
+  "Al cabo de un año, el modelo NRT predice 2,628 desplazamientos por átomo.",
+  43,
+  6
+ ],
+ [
+  1838.4043,
+  1842.1456,
+  "Con la corrección por recombinación atérmica obtenemos 0,416.",
+  43,
+  6
+ ],
+ [
+  1842.7821,
+  1846.3736,
+  "Ambas estimaciones usan las mismas trayectorias de neutrones.",
+  43,
+  6
+ ],
+ [
+  1847.0101,
+  1849.8387,
+  "El cociente es aproximadamente 0,158.",
+  43,
+  6
+ ],
+ [
+  1850.4752,
+  1855.4081,
+  "La corrección reduce la dosis de desplazamiento calculada en un 84,18 por ciento.",
+  43,
+  6
+ ],
+ [
+  1856.4992,
+  1858.3369,
+  "La dosis varía con la profundidad.",
+  43,
+  7
+ ],
+ [
+  1859.2126,
+  1862.0963,
+  "Dividimos el tungsteno en veinte capas de igual volumen.",
+  43,
+  7
+ ],
+ [
+  1862.972,
+  1868.6186,
+  "En el primer cuarto de milímetro, la dosis corregida es de 0,516 desplazamientos por átomo.",
+  43,
+  7
+ ],
+ [
+  1869.4943,
+  1872.4745,
+  "En la última capa baja a 0,342.",
+  43,
+  7
+ ],
+ [
+  1873.3502,
+  1877.1856,
+  "Al promediar las veinte capas recuperamos el valor de la placa completa.",
+  43,
+  7
+ ],
+ [
+  1878.359,
+  1881.3275,
+  "También registramos por separado el espectro de neutrones.",
+  43,
+  8
+ ],
+ [
+  1881.9574,
+  1889.5221,
+  "Un intervalo de apenas un electronvoltio alrededor de la energía de la fuente aporta el 82 por ciento de la dosis corregida.",
+  43,
+  8
+ ],
+ [
+  1890.152,
+  1896.067,
+  "La integración por intervalos reproduce ambos resultados con una diferencia inferior a una parte por millón.",
+  43,
+  8
+ ],
+ [
+  1896.6969,
+  1899.4142,
+  "Esta prueba numérica usa las mismas historias.",
+  43,
+  8
+ ],
+ [
+  1900.3915,
+  1907.5385,
+  "Para una comprobación independiente, cambiamos la semilla aleatoria y duplicamos el número de historias hasta llegar a 2,4 millones.",
+  43,
+  9
+ ],
+ [
+  1908.2254,
+  1913.9128,
+  "En ambos modelos, la diferencia respecto de la referencia es inferior a una décima del error estándar combinado.",
+  43,
+  9
+ ],
+ [
+  1914.5997,
+  1918.1262,
+  "Las barras solo representan el error estadístico del muestreo.",
+  43,
+  9
+ ],
+ [
+  1918.8131,
+  1921.3612,
+  "Persiste la incertidumbre de los datos nucleares.",
+  43,
+  9
+ ],
+ [
+  1922.3605,
+  1926.6153,
+  "Las dos estimaciones fluctúan juntas porque comparten las mismas trayectorias.",
+  43,
+  10
+ ],
+ [
+  1927.2478,
+  1931.9782,
+  "Para determinar la incertidumbre del cociente también acumulamos la suma de ambas respuestas.",
+  43,
+  10
+ ],
+ [
+  1932.6107,
+  1935.2766,
+  "Su varianza permite calcular la covarianza.",
+  43,
+  10
+ ],
+ [
+  1935.9091,
+  1940.4118,
+  "La precisión obtenida se refiere a la comparación dentro de esta evaluación de datos nucleares.",
+  43,
+  10
+ ],
+ [
+  1941.3771,
+  1947.3933,
+  "Una dosis de 0,416 desplazamientos por átomo cuantifica la producción de daño durante la irradiación.",
+  43,
+  11
+ ],
+ [
+  1948.0548,
+  1950.7825,
+  "Un mismo átomo puede desplazarse varias veces.",
+  43,
+  11
+ ],
+ [
+  1951.444,
+  1959.7734,
+  "Para estimar cuántas vacancias persisten, necesitamos la historia térmica, las tasas de migración y la densidad de sumideros de defectos.",
+  43,
+  11
+ ],
+ [
+  1960.4349,
+  1963.3848,
+  "La vida útil depende además del criterio de fallo.",
+  43,
+  11
+ ]
+]

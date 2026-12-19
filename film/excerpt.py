@@ -4,14 +4,16 @@ from chapters import cards,timing
 from master import srt
 import os, json, subprocess as sp, sys, tempfile
 
-selection=[0,7,8,11,15,16,17,18,24]
+dose="--dose" in sys.argv
+selection=[43] if dose else [0,7,8,11,15,16,17,18,24]
 languages=['es','en'] if '--dual' in sys.argv else ['en']
 source=Path(sys.argv[1])
 assert source.is_file()
 dest=Path(os.getenv('DEST','release'))
 dest.mkdir(exist_ok=True)
-title='Neutron scattering and displacement cascades in tungsten'
-out=dest/('W7X-cascade'+('-ES-EN' if len(languages)>1 else '')+'.mp4')
+title=cards[43][0] if dose else 'Neutron scattering and displacement cascades in tungsten'
+name = 'W7X-dose' if dose else 'W7X-cascade'
+out=dest/(name+('-ES-EN' if len(languages)>1 else '')+'.mp4')
 with tempfile.TemporaryDirectory() as tmp:
     td=Path(tmp)
     ff=['ffmpeg','-y','-v','error']
@@ -28,7 +30,7 @@ with tempfile.TemporaryDirectory() as tmp:
         files.append(f"file '{filename}'")
         meta+=['[CHAPTER]','TIMEBASE=1/1000',f'START={offset*1000}',f'END={(offset+dt)*1000}','title='+cards[i][0]]
         for l in languages:
-            p=Path('voice/cues.json') if l=='en' else Path('builds/es-cues.json')
+            p=Path('voice/cues.json') if l=='en' else Path('voice/es-cues.json')
             for a,b,text,k,j in json.loads(p.read_text()):
                 if k==i:
                     assert start<=a<b<=start+dt

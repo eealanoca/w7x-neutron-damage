@@ -432,12 +432,30 @@ The measured increase was 16.5 percent. Applying that result to a fusion compone
 
 [Hu et al. · Neutron irradiation hardening in tungsten](https://www.sciencedirect.com/science/article/pii/S0022311516303543) · [Hu et al. · HFIR specimen 1W25, table 1](https://www.osti.gov/servlets/purl/1327659#page=8)
 
-## 28:33 · Residual defects and integrated displacement dose
+## 28:33 · NRT and arc-dpa in the tungsten baffle tile
 
 In this LAMMPS trajectory, the peak of 31 Frenkel pairs falls to three. A tungsten atom fills a neighbouring vacancy, removing one vacancy and one self-interstitial from the local count.
 
-For a single recoil the arc-dpa model predicts an average of 3.54 Frenkel pairs. The integrated OpenMC damage energy gives an NRT displacement dose of 1.040 displacements per atom in the tile.
+How much displacement damage accumulates across the entire tile? Consider five millimetres of natural tungsten exposed to 14.1 MeV neutrons. We prescribe one megawatt per square metre for 365 days. This is a hypothetical exposure in a geometry based on Wendelstein 7-X.
 
-A component lifetime estimate needs a link between dose, evolving microstructure and a critical material property. That link must be tested under irradiation conditions representative of service.
+An oblique track can be longer than the thickness of the plate. Scattering and secondary neutrons also contribute to the path length. This explains why the scalar fluence inside the tungsten is about twice the number of incident neutrons per unit area.
 
-[Nordlund et al. · Athermal recombination parameters for W, table 1](https://doi.org/10.1038/s41467-018-03415-5) · [IAEA meeting · Critique of the threshold convention, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) · [IPP · Example of the 90 eV convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143) · [Hu et al. · Neutron irradiation hardening in tungsten](https://www.sciencedirect.com/science/article/pii/S0022311516303543)
+The earlier estimate of 1.040 displacements per atom came from a linear conversion of the damage energy scored by OpenMC. Lowering the displacement threshold from 90 to 70 eV raises that estimate to 1.337. Only the denominator has changed.
+
+For a direct comparison we use two displacement cross sections from the same tungsten evaluation in JEFF 3.3. At the source energy, the NRT response is 1,134 barns. The linear conversion at the same threshold gives 554 barns. This discrepancy already exists before any recombination correction.
+
+OpenMC weights each track segment by its length and by the cross section at that neutron energy. We sum over tracks, average over source histories, and multiply by the incident count per unit area divided by the thickness. The cross sections already include the distribution of recoil energies.
+
+After one year, NRT predicts 2.628 displacements per atom. The model with athermal recombination gives 0.416. The two estimates use the same neutron tracks. Their ratio is about 0.158, so the correction reduces the predicted displacement dose by 84.18 percent.
+
+The dose varies with depth. We divided the tungsten into twenty layers of equal volume. In the first quarter of a millimetre the corrected dose is 0.516 displacements per atom. In the last layer it falls to 0.342. Averaging all twenty layers recovers the whole-tile value.
+
+We also scored the neutron spectrum separately. A window just one electron volt wide around the source energy accounts for 82 percent of the corrected dose. Integrating the binned spectrum reproduces both direct estimates to within one part per million. This checks the numerical integration using the same histories.
+
+For an independent check, we changed the random seed and doubled the number of histories to 2.4 million. Both results agree with the reference to within a tenth of a combined standard error. The error bars quantify Monte Carlo sampling alone. Uncertainty in the nuclear data remains.
+
+The two scores fluctuate together because they share the same tracks. To estimate the uncertainty of their ratio, we also score their sum. Its variance gives us the covariance. The resulting precision applies to this comparison within the chosen set of nuclear data.
+
+A dose of 0.416 displacements per atom counts damage production over the exposure. A given atom can move more than once. To predict how many vacancies persist, we need the temperature history, defect migration rates and the density of sinks. Component lifetime also depends on the failure criterion.
+
+[OpenMC · Three runs, response functions and normalization](ARC_DPA.md) · [JEFF-3.3 · Displacement data](https://doi.org/10.82555/328e3-swx19) · [Plompen et al. · MF 3 MT 900 and 901, §2.6](https://doi.org/10.1140/epja/s10050-020-00141-9) · [Nordlund et al. · Athermal recombination](https://doi.org/10.1038/s41467-018-03415-5) · [Hu et al. · Irradiation hardening](https://www.sciencedirect.com/science/article/pii/S0022311516303543)

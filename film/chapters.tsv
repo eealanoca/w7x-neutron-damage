@@ -41,4 +41,4 @@ Scalar flux and damage energy above 13.07 MeV|Highest two groups in an 80-group 
 Sampling error and interface sensitivity|Independent OpenMC runs and a thickness perturbation
 Irradiation hardening by dispersed barriers|Dislocation motion and yield stress
 Vickers hardness of neutron-irradiated tungsten|Hu et al. · HFIR specimen 1W25
-Residual defects and integrated displacement dose|Limits of extrapolation to component lifetime
+NRT and arc-dpa in the tungsten baffle tile|OpenMC   /   JEFF-3.3 DPA     ·     Natural W     ·     5 mm

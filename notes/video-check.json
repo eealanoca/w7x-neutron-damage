@@ -1,10 +1,10 @@
 {
-  "duration_s": 1761,
-  "frames": 105660,
+  "duration_s": 1964,
+  "frames": 117840,
   "frame_rate": 60,
   "chapters": 44,
-  "captions": 361,
-  "segments_with_changes": 132,
+  "captions": 410,
+  "segments_with_changes": 141,
   "same_sampled_luma_as_previous": 11,
   "longest_run_of_unchanged_transitions": 1,
   "chapter_statistics": [
@@ -268,10 +268,10 @@
     },
     {
       "start_s": 1713,
-      "duration_s": 48,
-      "sampled_changes": 2880,
+      "duration_s": 251,
+      "sampled_changes": 15060,
       "longest_steady_run": 0
     }
   ],
-  "sha256": "f08f9c0e6f61ddecb9cd825ec1a164a91656d700a37351e9a9f4d6766e79874b"
+  "sha256": "5147e6c104a8d1f51f7f797fc8d0b454682e1c81019b69e129150ffeec5db91f"
 }

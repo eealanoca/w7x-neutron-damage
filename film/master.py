@@ -25,7 +25,10 @@ def srt(cues):
     return ''.join(lines)
 def audio_and_subtitles():
     for lang in languages:
-        cues=json.load(open(tmp/(lang+'-cues.json')))
+        cuefile=tmp/(lang+'-cues.json')
+        if not cuefile.exists():
+            cuefile=Path('voice')/('cues.json' if lang=='en' else 'es-cues.json')
+        cues=json.load(open(cuefile))
         (target/(lang+'.srt')).write_text(srt(cues))
         wav=Path('cache')/(lang+'.wav')
         aac=tmp/(lang+'.m4a')

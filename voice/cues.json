@@ -1939,31 +1939,297 @@
   0
  ],
  [
-  1727.6285,
-  1734.3145,
-  "For a single recoil the arc-dpa model predicts an average of 3.54 Frenkel pairs.",
+  1727.7324,
+  1731.6915,
+  "How much displacement damage accumulates across the entire tile?",
   43,
   1
  ],
  [
-  1734.7116,
-  1743.6445,
-  "The integrated OpenMC damage energy gives an NRT displacement dose of 1.040 displacements per atom in the tile.",
+  1732.3238,
+  1739.1934,
+  "Consider five millimetres of natural tungsten exposed to 14.1 MeV neutrons.",
   43,
   1
  ],
  [
-  1745.243,
-  1752.4835,
-  "A component lifetime estimate needs a link between dose, evolving microstructure and a critical material property.",
+  1739.8257,
+  1744.672,
+  "We prescribe one megawatt per square metre for 365 days.",
+  43,
+  1
+ ],
+ [
+  1745.3044,
+  1750.4119,
+  "This is a hypothetical exposure in a geometry based on Wendelstein 7-X.",
+  43,
+  1
+ ],
+ [
+  1751.3912,
+  1754.6158,
+  "An oblique track can be longer than the thickness of the plate.",
   43,
   2
  ],
  [
-  1753.3635,
-  1758.3116,
-  "That link must be tested under irradiation conditions representative of service.",
+  1755.3022,
+  1759.5448,
+  "Scattering and secondary neutrons also contribute to the path length.",
   43,
   2
+ ],
+ [
+  1760.2311,
+  1767.3617,
+  "This explains why the scalar fluence inside the tungsten is about twice the number of incident neutrons per unit area.",
+  43,
+  2
+ ],
+ [
+  1768.3476,
+  1777.2762,
+  "The earlier estimate of 1.040 displacements per atom came from a linear conversion of the damage energy scored by OpenMC.",
+  43,
+  3
+ ],
+ [
+  1777.8859,
+  1784.692,
+  "Lowering the displacement threshold from 90 to 70 eV raises that estimate to 1.337.",
+  43,
+  3
+ ],
+ [
+  1785.3018,
+  1787.4329,
+  "Only the denominator has changed.",
+  43,
+  3
+ ],
+ [
+  1788.3082,
+  1794.7978,
+  "For a direct comparison we use two displacement cross sections from the same tungsten evaluation in JEFF 3.3.",
+  43,
+  4
+ ],
+ [
+  1795.3384,
+  1800.9068,
+  "At the source energy, the NRT response is 1,134 barns.",
+  43,
+  4
+ ],
+ [
+  1801.4474,
+  1805.9549,
+  "The linear conversion at the same threshold gives 554 barns.",
+  43,
+  4
+ ],
+ [
+  1806.4956,
+  1810.4972,
+  "This discrepancy already exists before any recombination correction.",
+  43,
+  4
+ ],
+ [
+  1811.4805,
+  1817.6062,
+  "OpenMC weights each track segment by its length and by the cross section at that neutron energy.",
+  43,
+  5
+ ],
+ [
+  1818.4491,
+  1826.1229,
+  "We sum over tracks, average over source histories, and multiply by the incident count per unit area divided by the thickness.",
+  43,
+  5
+ ],
+ [
+  1826.9658,
+  1831.2161,
+  "The cross sections already include the distribution of recoil energies.",
+  43,
+  5
+ ],
+ [
+  1832.3609,
+  1837.4605,
+  "After one year, NRT predicts 2.628 displacements per atom.",
+  43,
+  6
+ ],
+ [
+  1838.0936,
+  1842.571,
+  "The model with athermal recombination gives 0.416.",
+  43,
+  6
+ ],
+ [
+  1843.204,
+  1846.2008,
+  "The two estimates use the same neutron tracks.",
+  43,
+  6
+ ],
+ [
+  1846.8339,
+  1855.4112,
+  "Their ratio is about 0.158, so the correction reduces the predicted displacement dose by 84.18 percent.",
+  43,
+  6
+ ],
+ [
+  1856.3769,
+  1858.0801,
+  "The dose varies with depth.",
+  43,
+  7
+ ],
+ [
+  1858.7413,
+  1862.1392,
+  "We divided the tungsten into twenty layers of equal volume.",
+  43,
+  7
+ ],
+ [
+  1862.8004,
+  1869.1457,
+  "In the first quarter of a millimetre the corrected dose is 0.516 displacements per atom.",
+  43,
+  7
+ ],
+ [
+  1869.807,
+  1873.3513,
+  "In the last layer it falls to 0.342.",
+  43,
+  7
+ ],
+ [
+  1874.0125,
+  1877.3851,
+  "Averaging all twenty layers recovers the whole-tile value.",
+  43,
+  7
+ ],
+ [
+  1878.4705,
+  1881.1459,
+  "We also scored the neutron spectrum separately.",
+  43,
+  8
+ ],
+ [
+  1881.9713,
+  1888.3841,
+  "A window just one electron volt wide around the source energy accounts for 82 percent of the corrected dose.",
+  43,
+  8
+ ],
+ [
+  1889.2095,
+  1894.6263,
+  "Integrating the binned spectrum reproduces both direct estimates to within one part per million.",
+  43,
+  8
+ ],
+ [
+  1895.4517,
+  1899.2324,
+  "This checks the numerical integration using the same histories.",
+  43,
+  8
+ ],
+ [
+  1900.8429,
+  1907.279,
+  "For an independent check, we changed the random seed and doubled the number of histories to 2.4 million.",
+  43,
+  9
+ ],
+ [
+  1908.229,
+  1912.7135,
+  "Both results agree with the reference to within a tenth of a combined standard error.",
+  43,
+  9
+ ],
+ [
+  1913.6635,
+  1917.0292,
+  "The error bars quantify Monte Carlo sampling alone.",
+  43,
+  9
+ ],
+ [
+  1917.9792,
+  1920.6248,
+  "Uncertainty in the nuclear data remains.",
+  43,
+  9
+ ],
+ [
+  1922.4808,
+  1926.5364,
+  "The two scores fluctuate together because they share the same tracks.",
+  43,
+  10
+ ],
+ [
+  1927.3799,
+  1931.1412,
+  "To estimate the uncertainty of their ratio, we also score their sum.",
+  43,
+  10
+ ],
+ [
+  1931.9847,
+  1934.3199,
+  "Its variance gives us the covariance.",
+  43,
+  10
+ ],
+ [
+  1935.1633,
+  1940.2156,
+  "The resulting precision applies to this comparison within the chosen set of nuclear data.",
+  43,
+  10
+ ],
+ [
+  1941.387,
+  1948.071,
+  "A dose of 0.416 displacements per atom counts damage production over the exposure.",
+  43,
+  11
+ ],
+ [
+  1948.7499,
+  1951.1108,
+  "A given atom can move more than once.",
+  43,
+  11
+ ],
+ [
+  1951.7897,
+  1959.1909,
+  "To predict how many vacancies persist, we need the temperature history, defect migration rates and the density of sinks.",
+  43,
+  11
+ ],
+ [
+  1959.8698,
+  1963.3686,
+  "Component lifetime also depends on the failure criterion.",
+  43,
+  11
  ]
 ]

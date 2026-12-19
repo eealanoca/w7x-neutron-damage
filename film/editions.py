@@ -31,7 +31,7 @@ def check(path,indices,langs):
         assert [a['tags']['language'] for a in select(key)]==langs
     for j,a in enumerate(select('audio')):
         assert abs(float(a['duration'])-duration)<.001
-        fn=Path('voice/cues.json' if langs[j]=='eng' else 'builds/es-cues.json')
+        fn=Path('voice/cues.json' if langs[j]=='eng' else 'voice/es-cues.json')
         cues=[]
         for lo,hi,msg,k,_ in json.load(fn.open()):
             if k in starts:
@@ -49,6 +49,8 @@ if __name__=='__main__':
     records=[]
     for short,indices in [(True,[0,7,8,11,15,16,17,18,24]),(False,list(range(44)))]:
         movie=pub/('Cascade-60fps.mp4' if short else 'W7X-60fps.mp4')
+        if short and not movie.is_file() and (pub/'W7X-dose.mp4').is_file():
+            continue
         result=check(movie,indices,['eng']);records.append(result)
         if local:
             twin=local/('W7X-cascade-ES-EN.mp4' if short else 'W7X-60fps-ES-EN.mp4')
@@ -81,4 +83,15 @@ if __name__=='__main__':
                 np.testing.assert_array_equal(saved[0,::5],d[cursor,::5])
                 cursor+=len(saved)
             assert cursor==len(d)
+    if (pub/'W7X-dose.mp4').is_file():
+        excerpt=check(pub/'W7X-dose.mp4',[43],['eng'])
+        records.append(excerpt)
+        if local:
+            twin=check(local/'W7X-dose-ES-EN.mp4',[43],['spa','eng'])
+            assert twin['video']==excerpt['video']
+            records.append(twin)
+        if len(sys.argv)>3:
+            original=Path(sys.argv[3])
+            pixels=scan(pub/'W7X-dose.mp4',excerpt['frames'],original.parent/'dose.npz')
+            np.testing.assert_array_equal(np.load(original/'43.npz')['pixels'],pixels)
     print(json.dumps(records,indent=2))

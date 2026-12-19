@@ -13,10 +13,12 @@ for chapter,card,entry in zip(meta['chapters'],cards,timing):
     assert card[0]==chapter['tags']['title']
     assert float(chapter['start_time'])==entry['start']
     assert float(chapter['end_time'])==entry['start']+entry['duration']
+duration=sum(t['duration'] for t in timing)
+counts=np.cumsum([0]+[len(t['cuts'])-1 for t in timing])
 v,a,s=meta['streams'][:3]
 assert v['codec_name']=='h264' and (v['width'],v['height'])==(1920,1080)
 assert v['avg_frame_rate']==v['r_frame_rate']=='60/1'
-assert float(v['duration'])==float(a['duration'])==1761.
+assert float(v['duration'])==float(a['duration'])==duration
 assert a['tags']['language']==s['tags']['language']=='eng'
 assert a['codec_name']=='aac' and s['codec_name']=='mov_text'
 captions=Path('voice/en.srt').read_text()
@@ -52,13 +54,13 @@ with av.open(str(file)) as container:
             repeat=0
             changes[index]+=1
         previous=sample.copy()
-assert frame_id+1==105660 and index==131
+assert frame_id+1==duration*60 and index==len(windows)-1
 assert changes.min()>0
-print(json.dumps(dict(duration_s=1761,frames=frame_id+1,frame_rate=60,chapters=44,
+print(json.dumps(dict(duration_s=duration,frames=frame_id+1,frame_rate=60,chapters=44,
     captions=len(captions.strip().split('\n\n')),segments_with_changes=int((changes>0).sum()),
     same_sampled_luma_as_previous=frame_id+1-int(changes.sum()),
     longest_run_of_unchanged_transitions=longest,
     chapter_statistics=[dict(start_s=t["start"], duration_s=t["duration"],
-        sampled_changes=int(changes[3*i:3*i+3].sum()), longest_steady_run=int(holds[3*i:3*i+3].max()))
+        sampled_changes=int(changes[counts[i]:counts[i+1]].sum()), longest_steady_run=int(holds[counts[i]:counts[i+1]].max()))
         for i,t in enumerate(timing)],
     sha256=hashlib.file_digest(file.open('rb'),'sha256').hexdigest()),indent=2))

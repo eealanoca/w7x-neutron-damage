@@ -19,7 +19,7 @@ detail={
 38:[(r'$ ^2{\rm H}+{}^2{\rm H}\to{}^3{\rm He}+n','Neutron branch of D–D fusion with a nominal neutron energy of 2.45 MeV.'),('5.297 and 2.755 keV','Damage energy per neutron in the same tile for D–T and D–D sources.'),(r'$F_{\rm DT}=F_{\rm DD},\quad P_A=J E_n','The two sources deliver the same number of neutrons per area in the same time. Their energy fluxes differ.')],
 39:[(r'$f_g=\Phi_g/\sum_h\Phi_h','Fraction of scalar flux in group g. The two highest groups span 13.068 to 20 MeV.'),('W · 77.5% and 90.0%','Fractions of scalar flux and damage energy, respectively.'),('CuCrZr · 71.5% and 89.6%','Fractions depend on the local spectrum and material response functions.')],
 40:[(r'$s_{\bar D}=\sqrt{\frac{\sum_b(D_b-\bar D)^2}{B(B-1)}}','60 batches of 20,000 histories. Standard error of 0.000696 dpa.'),(r'$z=\frac{D_1-D_2}{\sqrt{s_1^2+s_2^2}}=-1.13','Independent seed with the same nuclear data library.'),('Interface from 1 mm to 10 µm','Dose changes from 1.03960 to 1.04346 dpa in this sensitivity test.')],
-43:[('31 → 3 Frenkel pairs','LAMMPS · Peak and residual counts of vacancy–SIA pairs in this cascade.'),('3.54 pairs and 1.040 dpa','Mean arc-dpa prediction for one recoil (70 eV threshold) and NRT dose for the tile (90 eV threshold).'),('Baffle lifetime','A failure criterion and representative irradiation tests are needed.')]}
+}
 @cache(16)
 @cache(16)
 def paths(case,j):
@@ -167,7 +167,5 @@ def results(k,j,u):
                 ln([(xp,yp-26),(xp,714)],ivory,3);dot(xp,yp,7,white)
                 tx(1091,866,'Cursor within ±1 σ      '+fmt(v0,6)+' dpa',28,'u',silver,limit=690)
             tx(1064,y,['Reference','Replicate','10 µm'][i],26,'m',text,'r')
-    elif k==43:
-        summary(j,u);foot='Local section based on BM1v. Both the D–T source and the exposure are hypothetical.'
     side(j,detail[k],92,725)
     footer(k,foot)

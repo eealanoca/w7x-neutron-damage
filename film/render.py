@@ -6,7 +6,10 @@ from pixels import convert
 folder=Path(os.getenv('SEGMENTS','builds'))
 folder.mkdir(parents=True,exist_ok=True)
 def draw(k,j,u):
-    if k<=8:
+    if k==43:
+        from dosimetry import dose
+        dose(j,u)
+    elif k<=8:
         from device import machine,flight
         (machine if k<7 else flight)(k,j,u)
     elif k in [13,14,15,16,17,18,19,24]:
@@ -39,7 +42,7 @@ def encode(k):
             u=q/(n-1)
             now=draw(k,j,u)
             if q<cut:now=Image.blend(prev,now,ss((q+1)/cut))
-            if k!=7 and j==2 and n-q<20:now=Image.blend(black,now,ss((n-1-q)/19))
+            if k!=7 and j==len(Q)-2 and n-q<20:now=Image.blend(black,now,ss((n-1-q)/19))
             send(now,q+a)
             if os.getenv('BENCH') and q==119:
                 print('120 frames',time.time()-t0,flush=True);out.close();return
@@ -52,5 +55,5 @@ def encode(k):
 if __name__=='__main__':
     for i in map(int,sys.argv[2:]):
         if sys.argv[1]=='test':
-            for j in range(3):draw(i,j,.76).resize((800,450)).save(f'builds/test{i:02}{j}.jpg')
+            for j in range(len(timing[i]["cuts"])-1):draw(i,j,.76).resize((800,450)).save(f'builds/test{i:02}{j}.jpg')
         elif not folder.joinpath(f'{i:02}.mp4').exists():encode(i)

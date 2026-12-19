@@ -1,4 +1,4 @@
-"""Validate every presentation time, compare every YUV sample, audit all 132 shots."""
+"""Validate every presentation time, compare every YUV sample, audit all shots."""
 from pathlib import Path
 import numpy as np
 import av, ctypes as C, sys, os, json, time, hashlib
@@ -71,7 +71,7 @@ if __name__=='__main__':
     else:
         output=Path(sys.argv[2])
         movie=Path(sys.argv[1])
-        data=scan(movie,105660,output)
+        data=scan(movie,60*sum(t["duration"] for t in timing),output)
         result=[]
         for k,t in enumerate(timing):
             a=60*t['start']

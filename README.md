@@ -10,12 +10,13 @@ The model uses the [BM1v vertical baffle geometry](https://doi.org/10.1088/1741-
 
 | 1080p · 60 fps | Spanish and English | English |
 |---|---|---|
-| **Full film** · 29 min 21 s | [Download bilingual MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-60fps-ES-EN.mp4) | [Download English MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-60fps.mp4) |
+| **Full film** · 32 min 44 s | [Download bilingual MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-60fps-ES-EN.mp4) | [Download English MP4](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-60fps.mp4) |
+| **NRT and arc-dpa** · 4 min 11 s | [Download bilingual chapter](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-dose-ES-EN.mp4) | [Download English chapter](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-dose.mp4) |
 | **Fusion and cascade** · 5 min 43 s | [Download bilingual excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-cascade-ES-EN.mp4) | [Download English excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/Cascade-60fps.mp4) |
 
 The bilingual files start in Spanish. Use the player's **Audio** and **Subtitles** menus to select either language independently. The figures and labels are in English. Both narrations use synthetic male voices.
 
-[Spanish subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/es.srt) · [English subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/en.srt) · [English transcript](voice/narration.txt) · [Still frames](notes/preview.jpg) · [All release files](https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.2.0)
+[Spanish subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/es.srt) · [English subtitles](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/en.srt) · [Spanish transcript](voice/narration-es.txt) · [English transcript](voice/narration.txt) · [Still frames](notes/preview.jpg) · [All release files](https://github.com/eealanoca/w7x-neutron-damage/releases/tag/v1.3.0)
 
 ## From fusion to a displacement cascade
 
@@ -39,7 +40,13 @@ At **10:13** and **11:30** the film shows individual transfers in synchronised 3
 |---|---:|---|
 | Residual Frenkel pairs | 3 | [One LAMMPS trajectory](data/md1.npz) at 10.392 ps |
 | Expected Frenkel pair count | 3.54 | [Athermal recombination correction](notes/METHODS.md) for the selected recoil |
-| NRT displacement dose | 1.0396 dpa | [OpenMC damage energy](data/openmc/WDT/responses.csv) in 5 mm of tungsten for a hypothetical 365 days at 1 MW/m² |
+| Linear NRT estimate | 1.0396 dpa | [OpenMC damage energy](data/openmc/WDT/responses.csv), MT 444 at 90 eV |
+| NRT-dpa | **2.627918 ± 0.001697** | [JEFF-3.3 DPA](notes/ARC_DPA.md), MT 901 |
+| arc-dpa | **0.415722 ± 0.000271** | [Same histories and evaluation](data/arc/comparison.csv), MT 900 |
+
+**Chapter 44 starts at 28:33** and compares the last two rows for 5 mm of natural tungsten at 1 MW/m² for 365 days. The athermal recombination correction reduces the predicted displacement dose by **84.18%**. At a common threshold of 70 eV the linear MT 444 estimate rises to 1.3366 dpa. The remaining difference between NRT estimates comes from the choice of damage response.
+
+The annual comparison appears at **30:32**, the depth profile at **30:56** and the independent runs at **31:40**. A [third run with 2.4 million histories](data/arc/validation.json) gives 2.627724 ± 0.001122 NRT-dpa and 0.415731 ± 0.000180 arc-dpa. All error bars represent one Monte Carlo standard error. [Download the OpenMC records and verification scripts](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/OpenMC-W-arc-dpa.zip).
 
 OpenMC supplies the vacuum flight and the exposure calculation. The scattering event comes from an independent Geant4 history. Its recoil direction and estimated damage energy set the initial condition for the molecular dynamics. Displacements per atom measure accumulated exposure. The number of defects remaining after one cascade depends on recombination and the observation time.
 
@@ -58,8 +65,9 @@ OpenMC supplies the vacuum flight and the exposure calculation. The scattering e
 | 11:30 | Transfer of atom 33,014 between Wigner–Seitz cells | [Local replay](data/zoom.npz) |
 | 12:46 | NRT and athermal recombination correction | [Recoil spectrum](data/recoils.csv) |
 | 15:35 | Four overlapping displacement cascades | [Relaxed volumes](data/relaxation.csv) |
-| 18:19 | NRT dose in the tungsten tile | [OpenMC statepoints](data/openmc) |
+| 18:19 | Linear MT 444 dose in the tungsten tile | [OpenMC statepoints](data/openmc) |
 | 21:00 | Heat sink, interface, steel tube and coolant | [Scores by material](data/openmc/WDT/responses.csv) |
+| 28:33 | Matched NRT and arc-dpa, depth and uncertainty | [Dose calculation](notes/ARC_DPA.md) · [20 layers](data/arc/WDT-depth.csv) |
 
 Particle sizes, flight times and camera distances use different display scales. Plasma light is illustrative. The cryostat, ports and baffle cross-section are approximations.
 
@@ -67,7 +75,7 @@ Particle sizes, flight times and camera distances use different display scales. 
 
 ## Research materials
 
-[Calculation methods](notes/METHODS.md) · [Literature by chapter](notes/SOURCES.md) · [Validation](notes/VALIDATION.md) · [Blender scenes and English audio](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-render-assets.zip) · [Geometry licences](notes/licenses)
+[Calculation methods](notes/METHODS.md) · [Literature by chapter](notes/SOURCES.md) · [Validation](notes/VALIDATION.md) · [Blender scenes and bilingual audio](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-render-assets.zip) · [Geometry licences](notes/licenses)
 
 <details>
 <summary><strong>Reproduce the numerical checks and animations</strong></summary>
@@ -80,6 +88,8 @@ python research/events.py
 python research/analyze.py
 python research/benchmarks.py
 python research/verify.py
+python research/arc_reduce.py
+python research/arc_check.py
 python research/overlap.py
 python research/geometry.py
 ~~~
@@ -91,6 +101,6 @@ python -m pip install -r requirements.txt
 python film/previews.py --optimize
 ~~~
 
-The [edition checks](notes/editions.json) compare the encoded video streams. The [pixel audit](notes/pixel-check.json) covers all 105,660 frames. To check the downloaded files, use the [bilingual checksums](notes/Bilingual.sha256) or the [English checksums](notes/CHECKSUMS.sha256).
+The [edition checks](notes/editions.json) compare the encoded video streams. The [pixel audit](notes/pixel-check.json) covers all 117,840 frames. To check the downloaded files, use the [bilingual checksums](notes/Bilingual.sha256) or the [complete release checksums](notes/CHECKSUMS.sha256).
 
 </details>

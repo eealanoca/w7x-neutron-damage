@@ -17,7 +17,7 @@ def number(v):
     for k,label in [(1000000,'million'),(1000,'thousand'),(100,'hundred')]:
         if v>=k:return number(v//k)+' '+label+(' '+number(v%k) if v%k else '')
 def spoken(s):
-    for key,reading in [('SIA','ess eye eigh'),('PKA','pee kay eigh'),('arc-dpa','ark dee pee eigh'),('dpa','dee pee eigh')]:
+    for key,reading in [('JEFF','Jeff'),('SIA','ess eye eigh'),('PKA','pee kay eigh'),('arc-dpa','ark dee pee eigh'),('dpa','dee pee eigh')]:
         s=re.sub(r'\b'+re.escape(key)+r'\b',reading,s)
     for a,b in [('Wendelstein 7-X','Vendelshtine seven X'),('Greifswald','Grifes valt'),('Biot–Savart','Bee oh Sah var'),('Geant4','Gee ant four'),('OpenMC','Open em see'),('LAMMPS','lamps'),('NRT','en ar tee'),('Wigner–Seitz','Vigner Sites'),('MT 444','em tee four forty four'),('MeV','mega electron volts'),('keV','kilo electron volts'),(' eV',' electron volts'),('Hu and','Who and'),('tungsten 183','tungsten one eighty three')]:s=s.replace(a,b)
     s=re.sub(r'(?<=\d),(?=\d{3}\b)','',s)
@@ -56,7 +56,7 @@ def align(parts,script,timeline,lang):
             data=parts[i,j];z=script[i,j];dur=b-a
             total=sum(map(len,data))/rate
             gap=.38 if total<dur-1 else .23
-            budget=dur-.88-gap*(len(data)-1)-(.8 if i==43 and j==2 else 0)
+            budget=dur-.88-gap*(len(data)-1)-(.8 if i==len(timeline)-1 and j==len(c['cuts'])-2 else 0)
             speed=max(.92,total/budget)
             audio=[tempo(x,speed) for x in data]
             slack=dur-sum(map(len,audio))/rate
@@ -80,7 +80,7 @@ if __name__=='__main__':
     store=root/'sentences';store.mkdir(exist_ok=True)
     parts={};script={}
     for i,b in enumerate(blocks):
-        assert len(b.splitlines())==3
+        assert len(b.splitlines())==len(timeline[i]['cuts'])-1
         for j,s in enumerate(b.splitlines()):
             z=re.split(r'(?<=[.!?]) +',s)
             script[i,j]=z

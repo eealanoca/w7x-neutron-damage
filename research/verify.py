@@ -111,9 +111,11 @@ for k,pair in [(j,[2,0]),(j+1,[1,1])]:
 a = pd.read_csv('data/relaxation.csv')
 close(a.deltaV_ppm,(a.volume_A3/a.volume_A3[0]-1)*1e6)
 timeline = read('film/timeline.json')
-assert len(timeline)==44 and sum(p['duration'] for p in timeline)==1761
+duration = sum(p['duration'] for p in timeline)
+assert len(timeline)==44 and all(t['start']==sum(v['duration'] for v in timeline[:i]) and
+    t['cuts'][0]==0 and t['cuts'][-1]==t['duration'] for i,t in enumerate(timeline))
 cues = read('voice/cues.json')
-assert all(0<=b<e<=1761 for b,e,*_ in cues)
+assert all(0<=b<e<=duration for b,e,*_ in cues)
 assert all(a[1]<=b[0] for a,b in zip(cues,cues[1:]))
 assert ' '.join(s[2] for s in cues)==' '.join(Path('voice/narration.txt').read_text().split())
 # Each visual section has a spoken explanation wholly inside its time window.
@@ -128,4 +130,14 @@ script = [row for row in Path('voice/narration.txt').read_text().splitlines() if
 assert [' '.join(sentences) for sentences in sections.values()] == script
 guide = Path('notes/SOURCES.md').read_text()
 assert all(row in guide for row in script)
-print('All numerical checks passed. Speech cues',len(cues))
+spanish = read('voice/es-cues.json')
+assert all(a[1] <= b[0] for a,b in zip(spanish,spanish[1:]))
+spanish_sections = {pair: [] for pair in sections}
+for start, end, sentence, k, j in spanish:
+    t = timeline[k]
+    left, right = t['cuts'][j:j+2]
+    assert t['start'] + left <= start < end <= t['start'] + right
+    spanish_sections[k, j].append(sentence)
+script_es = [row for row in Path('voice/narration-es.txt').read_text().splitlines() if row]
+assert [' '.join(sentences) for sentences in spanish_sections.values()] == script_es
+print('All numerical checks passed. English and Spanish cues',len(cues),len(spanish))

@@ -1,0 +1,2 @@
+# Preserve the blank separator after the final subtitle block.
+*.srt -text whitespace=-blank-at-eof

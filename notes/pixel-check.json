@@ -1,9 +1,9 @@
 {
-  "frames": 105660,
+  "frames": 117840,
   "fps": 60,
   "samples_per_frame": 3110400,
   "channels": "All Y, U and V samples of decoded 8-bit 4:2:0 video",
-  "sha256": "f08f9c0e6f61ddecb9cd825ec1a164a91656d700a37351e9a9f4d6766e79874b",
+  "sha256": "5147e6c104a8d1f51f7f797fc8d0b454682e1c81019b69e129150ffeec5db91f",
   "chapter_checks": [
     {
       "chapter": 1,
@@ -699,18 +699,27 @@
     },
     {
       "chapter": 44,
-      "frames": 2880,
+      "frames": 15060,
       "longest_repeat": 0,
       "repeat_at": 0,
       "transitions_without_change": 0,
       "longest_quiet": 1,
-      "quiet_at": 2879,
+      "quiet_at": 15059,
       "unexpected_blank_frames": [],
       "large_changes": [],
       "section_changes": [
         862,
-        1002,
-        1016
+        1418,
+        1020,
+        1200,
+        1380,
+        1260,
+        1440,
+        1320,
+        1320,
+        1320,
+        1140,
+        1380
       ]
     }
   ]

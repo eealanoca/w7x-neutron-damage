@@ -48,7 +48,7 @@ Each atom is assigned to its nearest reference site using the periodic boundarie
 
 These impulses overlap by design. A small periodic cell over picoseconds cannot determine macroscopic swelling, service lifetime or long-time defect migration. The HFIR hardness comparison in the film is an independent experiment with a different neutron spectrum.
 
-## Tile-averaged NRT dose
+## Linear conversion of tile-averaged MT 444 damage energy
 
 For a normal energy current $q=10^6$ W/m² and $\tau=365$ days the number of incoming crossings per unit frontal area is $F=q\tau/E_n=1.39597\times10^{21}$ neutrons/cm², after converting joules and square metres. The 2.45 MeV case holds the number of crossings per unit area fixed. This time-integrated inward partial current weights directions by their normal cosine. Scalar fluence integrates the angular flux over time and direction without this weight. Using the [90 eV engineering convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143), the integrated damage-energy approximation gives
 
@@ -66,7 +66,7 @@ Here $n_{\rm W}$ is number density, $h$ is tile thickness and the OpenMC MT 444 
 | 10 µm contact layer | 1.043456 | 0.000775 |
 | D–D at equal incident crossings per area | 0.540801 | 0.000319 |
 
-The effective displacement threshold is a model parameter. The [IAEA meeting presentation, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) questions the use of 90 eV as a physical average. It is retained here to make the engineering convention explicit. At fixed integrated damage energy the linear formula scales as $1/E_d$. A change of threshold would constitute a separate calculation. It would also require consistent parameters for any arc-dpa comparison.
+The effective displacement threshold is a model parameter. The [IAEA meeting presentation, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) questions the use of 90 eV as a physical average. It is retained here to make the engineering convention explicit. At fixed integrated damage energy the linear formula scales as $1/E_d$. At 70 eV the same calculation gives 1.336635 dpa. The [matched response calculation in chapter 44](ARC_DPA.md) uses JEFF-3.3 MT 901 for NRT and MT 900 for arc. It gives 2.627918 and 0.415722 dpa for the same WDT histories. The nuclear responses differ even at the same threshold.
 
 The eighth case is a graphite comparison. No 90 eV tungsten conversion is reported for graphite. Each run uses 60 batches of 20,000 particles. The quoted errors describe sampling only. Material composition, threshold energy, incident spectrum and geometric simplifications introduce separate uncertainties. Local heating assumes that secondary photon energy is deposited locally. The predicted H and He production yields do not specify retained gas inventories.
 
@@ -141,7 +141,7 @@ In [Hu et al., table 1](https://www.osti.gov/servlets/purl/1327659#page=8), the 
 
 ## Rendering
 
-The [render archive](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-render-assets.zip) includes four editable Blender 5.2 scenes and lossless English narration. The renderer projects the device meshes at each exposure, with four-sample antialiasing. The [baffle exporter](../research/baffle.py) extracts the evaluated mesh from the Blender scene. Successive camera positions, cutaway planes, atomic coordinates and annotations are evaluated at 60 Hz. The Fourier surface is shaded with several translucent layers. Colours and optical intensity are illustrative. The reaction is a schematic depiction of particle content and two-body kinematics, with visual scales chosen for legibility.
+The [render archive](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.3.0/W7X-render-assets.zip) includes four editable Blender 5.2 scenes and lossless English and Spanish narration. The renderer projects the device meshes at each exposure, with four-sample antialiasing. The [baffle exporter](../research/baffle.py) extracts the evaluated mesh from the Blender scene. Successive camera positions, cutaway planes, atomic coordinates and annotations are evaluated at 60 Hz. The Fourier surface is shaded with several translucent layers. Colours and optical intensity are illustrative. The reaction is a schematic depiction of particle content and two-body kinematics, with visual scales chosen for legibility.
 
 The central region uses higher-cadence LAMMPS coordinates wherever the atom IDs match. Linear interpolation between stored states is for display. The camera target is smoothed independently of atomic displacements. Full-box counts, markers and graph values use the nearest full-box record. The two local projections display the nearest local time and occupancy, with coordinates interpolated for display. A full render needs several GB of working space, a working EGL environment, FFmpeg with libx264 and a compatible PyAV build.
 
@@ -151,9 +151,11 @@ unzip -n W7X-render-assets.zip
 mkdir -p builds
 cp voice/cues.json builds/en-cues.json
 ffmpeg -i cache/en.flac cache/en.wav
+ffmpeg -i cache/es.flac cache/es.wav
 g++ -O3 -march=native -fopenmp-simd -shared -fPIC film/convert.cpp -o builds/convert.so
 python film/render.py render $(seq 0 43)
 python film/master.py
+python film/master.py --spanish-first
 ~~~
 
 The optional native pixel conversion has a Python fallback. The layout uses locally installed SF Pro, SF Mono and New York with DejaVu fallbacks. Typeface substitution can change line breaks. The English voice was synthesized with [Piper Joe medium](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/joe/medium). To regenerate the narration, install piper-tts 1.9.2 and onnxruntime, supply cache/joe.onnx and cache/joe.onnx.json, and run the voice/narrate.py script in place of the FLAC and cue import. The model SHA-256 is abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2. The voice model and font files are external dependencies.
@@ -177,6 +179,8 @@ Use the following commands to check the published film or extract the selected n
 ~~~sh
 python film/inspect_movie.py W7X-60fps.mp4
 python film/excerpt.py W7X-60fps.mp4
+python film/excerpt.py W7X-60fps.mp4 --dose
+python film/excerpt.py W7X-60fps-ES-EN.mp4 --dose --dual --spanish-first
 ~~~
 
 The [timing record](video-check.json) compares each frame timestamp with its zero-based index divided by 60, and checks the subtitle text and chapter boundaries. The [pixel audit](pixel-check.json) uses every decoded luma and chroma sample of the full movie. Each chapter lists exact repeats, runs with fewer than ten pixels changing by at least six luma levels, bright-pixel dropouts outside fades and transitions affecting over 500,000 pixels. Frame indices in that report start at zero within each chapter. The reported motion is a display property. Interpolation cannot add physical time resolution.
