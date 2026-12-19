@@ -35,9 +35,9 @@ Lower branches stay unchanged. Apply this nonlinear function to individual recoi
 
 The periodic BCC crystal contains $2(28)^3=43,904$ atoms. The cell edge is 8.86256 nm. An outer Langevin bath removes energy. The adaptive integrator limits estimated motion to 0.025 Å per step. For site occupancies $n_i$,
 
-$$N_v=\sum_i {\bf1}_{n_i=0},\qquad N_{\rm excess}=\sum_i\max(0,n_i-1).$$
+$$N_v=\sum_i {\bf1}_{n_i=0},\qquad N_{\rm SIA}=\sum_i\max(0,n_i-1).$$
 
-The two counts agree by number conservation. During the ballistic stage they quantify instantaneous disorder. The final configurations can be checked independently from the five full-cell dumps. The trajectory archives contain a display subset, full-box disorder counts and defect positions. The replay captures atom 33,014 moving from a doubly occupied cell to an empty neighbour between 0.292971 and 0.296314 ps. The saved interval brackets the transfer.
+Each atom is assigned to its nearest reference site using the periodic boundaries. An empty cell contributes one vacancy. A cell with two atoms contributes one self-interstitial atom (SIA), and a cell with three contributes two. The diamond locates the reference site for that count. The [terminology guide](TERMINOLOGY.md) describes the limits of this assignment. The two counts agree because the periodic crystal contains as many atoms as reference sites. During the ballistic stage they quantify instantaneous disorder. The final configurations can be checked independently from the five full-cell dumps. The trajectory archives contain a display subset, full-box disorder counts and the positions of the corresponding reference sites. The replay captures atom 33,014 moving from a doubly occupied cell to an empty neighbour between 0.292971 and 0.296314 ps. The saved interval brackets the transfer.
 
 | Sequential impulse | Peak empty sites | Remaining | Relaxed volume change relative to the control |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ These impulses overlap by design. A small periodic cell over picoseconds cannot 
 
 ## Tile-averaged NRT dose
 
-For a normal energy current $q=10^6$ W/m² and $\tau=365$ days the reference crossing fluence is $F=q\tau/E_n=1.39597\times10^{21}$ neutrons/cm², after converting joules and square metres. The 2.45 MeV case holds this **fluence** fixed. Using the [90 eV engineering convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143), the integrated damage-energy approximation gives
+For a normal energy current $q=10^6$ W/m² and $\tau=365$ days the number of incoming crossings per unit frontal area is $F=q\tau/E_n=1.39597\times10^{21}$ neutrons/cm², after converting joules and square metres. The 2.45 MeV case holds the number of crossings per unit area fixed. This time-integrated inward partial current weights directions by their normal cosine. Scalar fluence integrates the angular flux over time and direction without this weight. Using the [90 eV engineering convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143), the integrated damage-energy approximation gives
 
 $$D_{\rm NRT}=\frac{0.8 F \langle T_{\rm dam}\rangle}{2 E_d\, n_{\rm W} h}.$$
 
@@ -64,7 +64,7 @@ Here $n_{\rm W}$ is number density, $h$ is tile thickness and the OpenMC MT 444 
 | 4 mm W | 1.073226 | 0.000778 |
 | 6 mm W | 1.008669 | 0.000571 |
 | 10 µm contact layer | 1.043456 | 0.000775 |
-| D–D at equal fluence | 0.540801 | 0.000319 |
+| D–D at equal incident crossings per area | 0.540801 | 0.000319 |
 
 The effective displacement threshold is a model parameter. The [IAEA meeting presentation, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) questions the use of 90 eV as a physical average. It is retained here to make the engineering convention explicit. At fixed integrated damage energy the linear formula scales as $1/E_d$. A change of threshold would constitute a separate calculation. It would also require consistent parameters for any arc-dpa comparison.
 
@@ -141,7 +141,7 @@ In [Hu et al., table 1](https://www.osti.gov/servlets/purl/1327659#page=8), the 
 
 ## Rendering
 
-The [render archive](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/W7X-render-assets.zip) includes four editable Blender 5.2 scenes and lossless English narration. The renderer projects the device meshes at each exposure, with four-sample antialiasing. The [baffle exporter](../research/baffle.py) extracts the evaluated mesh from the Blender scene. Successive camera positions, cutaway planes, atomic coordinates and annotations are evaluated at 60 Hz. The Fourier surface is shaded with several translucent layers. Colours and optical intensity are illustrative. The reaction is a schematic depiction of particle content and two-body kinematics, with visual scales chosen for legibility.
+The [render archive](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-render-assets.zip) includes four editable Blender 5.2 scenes and lossless English narration. The renderer projects the device meshes at each exposure, with four-sample antialiasing. The [baffle exporter](../research/baffle.py) extracts the evaluated mesh from the Blender scene. Successive camera positions, cutaway planes, atomic coordinates and annotations are evaluated at 60 Hz. The Fourier surface is shaded with several translucent layers. Colours and optical intensity are illustrative. The reaction is a schematic depiction of particle content and two-body kinematics, with visual scales chosen for legibility.
 
 The central region uses higher-cadence LAMMPS coordinates wherever the atom IDs match. Linear interpolation between stored states is for display. The camera target is smoothed independently of atomic displacements. Full-box counts, markers and graph values use the nearest full-box record. The two local projections display the nearest local time and occupancy, with coordinates interpolated for display. A full render needs several GB of working space, a working EGL environment, FFmpeg with libx264 and a compatible PyAV build.
 
@@ -172,7 +172,7 @@ done
 python research/overlap.py builds/geant4
 ~~~
 
-Use the following commands to check the published film or extract the selected nine chapters as a continuous 1080p60 segment. The [release excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/Cascade-60fps.mp4) uses the original 1080p60 video stream.
+Use the following commands to check the published film or extract the selected nine chapters as a continuous 1080p60 segment. The [release excerpt](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/Cascade-60fps.mp4) uses the original 1080p60 video stream.
 
 ~~~sh
 python film/inspect_movie.py W7X-60fps.mp4

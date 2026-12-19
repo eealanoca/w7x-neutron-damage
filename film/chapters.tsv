@@ -19,14 +19,14 @@ Frenkel pair population during cascade recovery|LAMMPS · Site occupancy in the 
 Vacancy and self-interstitial recombination|Atom 33,014 · Transfer between neighbouring cells
 Residual point defects after 10.392 ps|1.682 keV damage energy and thermal control
 Norgett–Robinson–Torrens displacement function|70 eV threshold for comparison with arc-dpa
-Athermal recombination efficiency in tungsten|Tungsten parameters from Nordlund et al. (2018)
+Athermal recombination correction in tungsten|Tungsten parameters from Nordlund et al. (2018)
 Event-wise averaging of the arc-dpa response|Recoil spectrum versus mean damage energy
 Contribution of recoils above 100 keV|Cumulative event and displacement fractions
 Spatial overlap of four displacement cascades|LAMMPS · Sequential impulses in the same cell
 Volume relaxation at zero external pressure|Energy minimization after each impulse
-Incident neutron current at 1 MW/m²|14.1 MeV monoenergetic source · 365 days
+Incident neutron current density at 1 MW/m²|14.1 MeV monoenergetic source · 365 days
 Damage energy from the MT 444 response|OpenMC · Track-length estimator
-NRT dose averaged over the tungsten tile|Areal atom density and a 90 eV threshold
+NRT displacement dose in the tungsten tile|Areal atom density and a 90 eV threshold
 Angular dependence of the displacement dose|Normal incidence and cosine-weighted crossings
 Depth profile and transverse variation of NRT dose|OpenMC · 24 × 20 mesh in the tungsten tile
 Sensitivity to tungsten thickness|Mean dose for three local baffle geometries
@@ -35,9 +35,9 @@ Nuclear heating in the baffle cross-section|OpenMC · Local deposition of second
 Proton and alpha production in the tungsten tile|5 mm of natural W · Reference D–T exposure
 Damage energy in the CuCrZr heat sink|Nominal alloy composition · 11 mm heat sink
 Elastic scattering in the cooling channel|Stainless steel tube and water
-Graphite and tungsten baffle configurations|Section heating at equal incident fluence
-Dependence on neutron source energy|D–D and D–T sources at equal incident fluence
-Flux and damage above 13.07 MeV|Highest two groups in an 80-group energy spectrum
+Graphite and tungsten baffle configurations|Section heating at equal incident neutron current density
+Dependence on neutron source energy|D–D and D–T sources at equal crossings per unit area
+Scalar flux and damage energy above 13.07 MeV|Highest two groups in an 80-group energy spectrum
 Sampling error and interface sensitivity|Independent OpenMC runs and a thickness perturbation
 Irradiation hardening by dispersed barriers|Dislocation motion and yield stress
 Vickers hardness of neutron-irradiated tungsten|Hu et al. · HFIR specimen 1W25

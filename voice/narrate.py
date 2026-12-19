@@ -17,6 +17,8 @@ def number(v):
     for k,label in [(1000000,'million'),(1000,'thousand'),(100,'hundred')]:
         if v>=k:return number(v//k)+' '+label+(' '+number(v%k) if v%k else '')
 def spoken(s):
+    for key,reading in [('SIA','ess eye eigh'),('PKA','pee kay eigh'),('arc-dpa','ark dee pee eigh'),('dpa','dee pee eigh')]:
+        s=re.sub(r'\b'+re.escape(key)+r'\b',reading,s)
     for a,b in [('Wendelstein 7-X','Vendelshtine seven X'),('Greifswald','Grifes valt'),('Biot–Savart','Bee oh Sah var'),('Geant4','Gee ant four'),('OpenMC','Open em see'),('LAMMPS','lamps'),('NRT','en ar tee'),('Wigner–Seitz','Vigner Sites'),('MT 444','em tee four forty four'),('MeV','mega electron volts'),('keV','kilo electron volts'),(' eV',' electron volts'),('Hu and','Who and'),('tungsten 183','tungsten one eighty three')]:s=s.replace(a,b)
     s=re.sub(r'(?<=\d),(?=\d{3}\b)','',s)
     def read(m):

@@ -12,13 +12,13 @@ def scatter(k,j,u):
     p=ss(u)
     if k in [9,10,12] and j==1:u=1-u
     if k==9:
-        side(j,[(r'$\hat p=30\,374/200\,000=0.15187$'.rstrip('$'),'Measured fraction with a first collision in W at normal incidence.'),(r'$P(X\leq d)=1-e^{-\Sigma_t d}','The total macroscopic cross section governs attenuation of the uncollided beam.'),(r'$\Sigma_t=-\ln(1-\hat p)/d','Effective total cross section, 0.32944 cm⁻¹, fitted to 5 mm of W.')])
+        side(j,[(r'$\hat p=30\,374/200\,000=0.15187$'.rstrip('$'),'Fraction of simulated histories with a first collision in W at normal incidence.'),(r'$P(X\leq d)=1-e^{-\Sigma_t d}','The total macroscopic cross section governs attenuation of the uncollided beam.'),(r'$\Sigma_t=-\ln(1-\hat p)/d','Effective total cross section, 0.32944 cm⁻¹, fitted to 5 mm of W.')])
         f=drawline(988,390,778,337,[0,5],[0,16],[0,1,2,3,4,5],[0,4,8,12,16],'Depth in tungsten  /  mm','First collision within depth d  /  %')
         x=np.linspace(0,5,150);y=100*(1-(1-.15187)**(x/5));path(f,x,y,u if j==0 else 1)
         X,Y=f(u*5,100*(1-(1-.15187)**u));ln([(X,Y),(X,727)],silver);dot(X,Y,7,white)
         tx(988,890,'d = '+fmt(5*u)+' mm      P = '+fmt(100*(1-(1-.15187)**u),3)+' %',31,'u')
         if j==2:tx(1740,604,'16,097 identified elastic recoils',31,'m',white,'r')
-        footer(k,'Geant4 · FTFP_BERT_HP. The curve uses the measured survival probability at 5 mm.')
+        footer(k,'Geant4 · FTFP_BERT_HP. The curve uses the simulated uncollided fraction at 5 mm.')
     if k==10:
         f=drawline(173,371,840,376,[-1,6],[0,1400],list(range(-1,7)),[0,350,700,1050,1400],'Recoil energy  /  eV  ·  logarithmic axis','Counts per equal logarithmic bin',['0.1','1','10','10²','10³','10⁴','10⁵','10⁶'])
         y,b=histogram
@@ -36,12 +36,14 @@ def scatter(k,j,u):
         from collision import animate
         return animate(j,u)
     if k==12:
-        side(j,[(r'$T_d=\frac{T_R}{1+k g(\epsilon)}','Recoil energy T_R is partitioned into electronic losses and damage energy T_d.'),(r'$g=3.4008\epsilon^{1/6}+0.40244\epsilon^{3/4}+\epsilon','ε = T_R [eV] / (86.931 Z^(7/3))   and   k = 0.1337 Z^(2/3) / √M.'),(r'$v_0=\sqrt{2T_d/m_{\mathrm{W}}}=42.02\ \mathrm{km/s}','Initial condition for molecular dynamics.')],92,793)
+        side(j,[(r'$T_d=\frac{T_R}{1+k g(\epsilon)}','Recoil energy is partitioned into electronic losses and damage energy.'),(r'$g=3.4008\epsilon^{1/6}+0.40244\epsilon^{3/4}+\epsilon','For tungsten, Z = 74 and M = 183.84 u. The reduced energy ε includes nuclear screening.'),(r'$v_0=\sqrt{2T_d/m_{\mathrm{W}}}=42.02\ \mathrm{km/s}','Initial condition for molecular dynamics.')],92,793)
+        if j==1:
+            eq(92,786,r'\epsilon=\frac{T_R/\mathrm{eV}}{86.931\, Z^{7/3}},\qquad k=\frac{0.1337\,Z^{2/3}}{\sqrt{M/\mathrm{u}}}',48,763)
         tx(1010,346,'Recoil energy budget',42,'s')
         tx(1010,482,'1,997.51 eV',62,'m')
         rect(1010,574,1784,626,iron);rect(1010,574,1010+774*1682.1645/1997.5148,626,cu)
         q=1010+774*u;ln([(q,562),(q,640)],white,3);tx(1778,486,fmt(u*1997.5148,1)+' eV',30,'u',text,'r')
-        legend(1010,704,'Atomic motion      1,682.16 eV',cu,31)
+        legend(1010,704,'Damage energy      1,682.16 eV',cu,31)
         legend(1010,793,'Electronic loss          315.35 eV',iron,31)
         footer(k,'Atomic number 74 and mean mass 183.84 u. The electronic loss is subtracted once, before starting LAMMPS.')
 def model(k,j,u):
@@ -51,7 +53,7 @@ def model(k,j,u):
         if k==20:
             side(j,[(r'$E_d=70\ \mathrm{eV},\quad T_*=2E_d/0.8','Threshold and onset of the linear branch for the tungsten fit.'),(r'$N=0,\quad 1,\quad T_d/T_*','Below threshold, between threshold and T*, and above T*, respectively.'),(r'$N=1\,682.16/175=9.61','NRT prediction for the selected recoil in event 67,335.')])
         else:
-            side(j,[(r'$N_{\rm arc}=N\,\xi(N)','Athermal recombination during early cascade recovery.'),(r'$\xi(N)=(1-c)N^b+c','b = −0.56 and c = 0.12 on the linear branch. The lower NRT branches remain unchanged.'),(r'$9.612\times0.368\simeq3.54','Mean prediction per recoil. Three residual pairs in one MD trajectory.')])
+            side(j,[(r'$N_{\rm arc}=N\,\xi(N)','The arc-dpa model corrects the NRT displacement count for athermal recombination.'),(r'$\xi(N)=(1-c)N^b+c','b = −0.56 and c = 0.12 on the linear branch. The lower NRT branches remain unchanged.'),(r'$9.612\times0.368\simeq3.54','Mean prediction per recoil. Three residual pairs in one MD trajectory.')])
         hi=500 if k==20 and j<=1 else 2100
         f=drawline(979,380,778,374,[0,hi],[0,3 if hi==500 else 13],[0,70,175,300,500] if hi==500 else [0,500,1000,1500,2000],[0,1,2,3] if hi==500 else [0,3,6,9,12],'Damage energy  /  eV','Displacements per recoil')
         x=np.r_[0,69.999,70.,np.linspace(175,hi,251)]
@@ -69,24 +71,24 @@ def model(k,j,u):
         if j==2:
             for a,c in [(9.612,iron)]+([(3.535409,cu)] if k==21 else []):
                 X,Y=f(1682.16,a);dot(X,Y,10,c,white);tx(X-15,Y-35,fmt(a,2),30,'m',white,'r')
-        footer(k,'Both curves use a threshold of 70 eV. The separate engineering conversion of integrated damage energy uses 90 eV.')
+        footer(k,'The single-recoil calculations use a 70 eV displacement threshold. The integrated NRT dose uses 90 eV.')
     elif k==22:
         side(j,[(r'$\langle N\rangle=\frac{1}{M}\sum_i N(T_{d,i})','Each of the 16,097 recoils has its own damage energy.'),('93.50    and    15.93','NRT and arc-dpa sample means. Standard errors of 1.45 and 0.20, respectively.'),(r'$\langle N_{\rm arc}(T_d)\rangle\ne N_{\rm arc}(\langle T_d\rangle)','Applying arc to the mean energy overestimates the event-wise mean by 11.1%.')])
         tx(973,342,'Mean per first elastic collision',39,'s')
         n=1+round((len(D)-1)*u)
         m=D[:n,3].mean()/175
         valores=[D[:n,4].mean(),D[:n,5].mean(),m*(.88*m**(-.56)+.12)]
-        for i,(label,r,c) in enumerate(zip(('NRT','Event-wise arc','Arc at mean energy'),valores[:j+1],(iron,cu,cream))):
+        for i,(label,r,c) in enumerate(zip(('NRT','Event-wise arc-dpa','arc-dpa at mean energy'),valores[:j+1],(iron,cu,cream))):
             tx(973,445+i*141,label,31,'m');tx(1742,445+i*141,fmt(r,2),32,'u',white,'r')
             rect(973,478+i*141,973+768*r/200,506+i*141,c)
         tx(974,855,'Events included     '+fmt(n,0)+' / 16 097',28,'u',silver)
         ln([(974,899),(1741,899)],sep,4);ln([(974,899),(974+767*u,899)],ivory,6)
         dot(974+767*u,899,8,white)
-        footer(k,'Normal incidence, first elastic collisions only. The ratio of these two means is specific to this sample.')
+        footer(k,'Normal incidence. Each selected first collision is elastic. The animated bars show running means over the indicated sample.')
     elif k==23:
 
         f=drawline(189,380,819,399,[-1,6],[0,100],list(range(-1,7)),[0,25,50,75,100],'Recoil energy  /  eV  ·  log scale','Cumulative contribution  /  %',['0.1','1','10','10²','10³','10⁴','10⁵','10⁶'])
-        for l,(w,n,c) in enumerate([(np.ones(len(D)),'Events',cream),(D[:,4],'NRT',iron),(D[:,5],'arc',cu)][:j+1]):
+        for l,(w,n,c) in enumerate([(np.ones(len(D)),'Events',cream),(D[:,4],'NRT',iron),(D[:,5],'arc-dpa',cu)][:j+1]):
             xx=log_energy;yy=curves[l]
             cut=-1+7*u
             idx=np.searchsorted(xx,cut,'right')
@@ -102,7 +104,7 @@ def model(k,j,u):
                 tx(996,290,fmt(rt,2)+' %',26,'u',white,'r')
             legend(208+l*230,289,n,c)
         ln([f(5,0),f(5,100)],silver)
-        side(j,[('T_R > 100 keV','Subtract the fraction below the cut from one to find the fraction above it.'),('6.52% of events','These recoils account for 48.06% of the NRT displacements in the sample.'),('40.14% of the arc total','Recombination reduces the relative weight of the high-energy tail.')],1110,675)
+        side(j,[(r'$T_R > 100\ \mathrm{keV}','Subtract the fraction below the cut from one to find the fraction above it.'),('6.52% of events','These recoils account for 48.06% of the NRT displacements in the sample.'),('40.14% of the arc-dpa total','Recombination reduces the relative weight of the high-energy tail.')],1110,675)
         footer(k,'The fixed line marks 100 keV. Each recoil carries unit weight in the event distribution.')
     elif k==25:
         side(j,[(r'$\delta_V=(V_i-V_0)/V_0','Zero-pressure relaxation. The undamaged reference volume is 696,107.93 Å³.'),('+229.5 ppm','Relaxed volume of 696,267.69 Å³ after the fourth impact.'),('Ten pairs after hits 3 and 4','Equal residual pair counts can accompany different relaxed volumes.')])

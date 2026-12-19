@@ -79,6 +79,26 @@ for i,(peak,final) in enumerate([(0,0),(31,3),(23,5),(34,10),(37,10)]):
     if i:
         m = np.load(f'data/md{i}.npz')
         assert m['ws'][-1]==final and m['ws'].max()==peak
+        # Reference sites are repeated once per SIA. One diamond can stand for two.
+        multiple = 0
+        for n, vac, inter in zip(m['ws'], m['vac'], m['inter']):
+            empty = nearest(vac[:n])
+            sites, counts = np.unique(nearest(inter[:n]), return_counts=True)
+            assert len(np.unique(empty)) == counts.sum() == n
+            assert not np.intersect1d(empty, sites).size
+            assert np.all(counts <= 2)
+            multiple += int(np.any(counts > 1))
+        assert multiple == [15, 1, 0, 0][i - 1]
+        # Check the final marker positions against the independent full-cell dump.
+        np.testing.assert_array_equal(np.sort(empty), np.flatnonzero(occupancy == 0))
+        np.testing.assert_array_equal(sites, np.flatnonzero(occupancy > 1))
+        np.testing.assert_array_equal(counts, occupancy[sites] - 1)
+        if i == 1:
+            sample = 65  # 11:04 in the full film
+            close(m['t'][sample], 0.05446362417846384)
+            n = m['ws'][sample]
+            _, counts = np.unique(nearest(m['inter'][sample, :n]), return_counts=True)
+            assert n == 9 and sorted(counts) == [1] * 7 + [2]
     print('thermal control' if not i else f'cascade {i}',final,'residual pairs')
 z = np.load('data/zoom.npz')
 site = nearest(z['sites'])
@@ -96,4 +116,16 @@ cues = read('voice/cues.json')
 assert all(0<=b<e<=1761 for b,e,*_ in cues)
 assert all(a[1]<=b[0] for a,b in zip(cues,cues[1:]))
 assert ' '.join(s[2] for s in cues)==' '.join(Path('voice/narration.txt').read_text().split())
+# Each visual section has a spoken explanation wholly inside its time window.
+sections = {(k, j): [] for k, chapter in enumerate(timeline)
+            for j in range(len(chapter['cuts']) - 1)}
+for start, end, sentence, k, j in cues:
+    t = timeline[k]
+    left, right = t['cuts'][j:j+2]
+    assert t['start'] + left <= start < end <= t['start'] + right
+    sections[k, j].append(sentence)
+script = [row for row in Path('voice/narration.txt').read_text().splitlines() if row]
+assert [' '.join(sentences) for sentences in sections.values()] == script
+guide = Path('notes/SOURCES.md').read_text()
+assert all(row in guide for row in script)
 print('All numerical checks passed. Speech cues',len(cues))

@@ -2,11 +2,13 @@
 
 **Wendelstein 7-X vertical baffle BM1v · 14.1 MeV neutron exposure · 29 min 21 s · 1080p60**
 
-[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/W7X-60fps.mp4) · [Watch the 5 min 43 s fusion and cascade sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Validation](notes/VALIDATION.md) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.1.0/W7X-render-assets.zip)
+[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-60fps.mp4) · [Watch the 5 min 43 s fusion and cascade sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Scientific terminology](notes/TERMINOLOGY.md) · [Validation](notes/VALIDATION.md) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.2.0/W7X-render-assets.zip)
 
 ![Deuterium and tritium fusion, elastic scattering, tungsten displacement cascade and local recombination](notes/preview.jpg)
 
 The opening shows a schematic D–T reaction, an elastic collision in tungsten and a three-dimensional LAMMPS cascade. At **10:13** and **11:30**, the same atoms appear in synchronised 3D and 2D views. The two examples involve different atoms and lattice sites. The [local event records](data/dense/events.json) give the identities of all occupants before and after both transfers.
+
+**Reading the cascade.** Circles identify vacant sites (V). Diamonds identify reference cells with self-interstitial atoms (SIAs). A diamond labelled ×2 represents two SIAs in a cell containing three tungsten atoms. Each Frenkel pair accounts for one vacancy and one SIA.
 
 How many defects survive a collision? A 14.1 MeV neutron transfers 1,997.5 eV to a tungsten-183 nucleus in one Geant4 event. After an estimate of electronic losses, a LAMMPS run follows the resulting 1,682.2 eV impulse in a periodic tungsten crystal at 300 K. The count of unoccupied reference sites rises to 31 and falls to three by 10.392 ps.
 

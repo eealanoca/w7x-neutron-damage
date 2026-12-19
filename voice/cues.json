@@ -14,37 +14,37 @@
   0
  ],
  [
-  11.5422,
-  14.7909,
-  "In this cascade, the vacancy count peaks at 31.",
+  11.5755,
+  14.7785,
+  "The cascade peaks at 31 Frenkel pairs.",
   0,
   1
  ],
  [
-  15.237,
-  20.3417,
-  "Ten picoseconds later, just three vacancies and three self-interstitials remain.",
+  15.2762,
+  20.2874,
+  "The last frame contains three vacancies and three self-interstitial atoms.",
   0,
   1
  ],
  [
-  21.992,
-  23.6745,
-  "The tungsten tiles are real.",
+  21.6573,
+  27.0132,
+  "The tile geometry is based on the vertical baffle in Wendelstein 7-X.",
   0,
   2
  ],
  [
-  24.5545,
-  29.3316,
-  "The deuterium–tritium source is a hypothetical exposure for this calculation.",
+  27.8932,
+  30.6539,
+  "The device operates without tritium fuel.",
   0,
   2
  ],
  [
-  30.2116,
-  33.7398,
-  "Wendelstein 7-X does not use tritium as fuel.",
+  31.5339,
+  34.6209,
+  "The deuterium–tritium neutron source is hypothetical.",
   0,
   2
  ],
@@ -301,16 +301,16 @@
   1
  ],
  [
-  242.7581,
-  247.5259,
-  "At the entrance plane, we switch to the local coordinates of a flat tile.",
+  243.4022,
+  246.9787,
+  "At the entrance plane we switch to a local model of the baffle.",
   6,
   2
  ],
  [
-  248.0772,
-  255.4189,
-  "The transport model resolves tungsten, a graphite interface, a copper alloy heat sink and a water-cooled steel tube.",
+  247.8587,
+  254.3681,
+  "It includes tungsten, flexible graphite, a copper alloy heat sink and a water-cooled stainless steel tube.",
   6,
   2
  ],
@@ -441,44 +441,51 @@
   1
  ],
  [
-  359.7017,
-  364.5854,
-  "Inverting the measured survival probability gives 0.329 per centimetre.",
+  359.7039,
+  365.5904,
+  "The simulated uncollided fraction gives a macroscopic cross section of 0.329 per centimetre.",
   9,
   2
  ],
  [
-  364.989,
-  371.5747,
-  "Among the first interactions, 16,097 were elastic collisions with an identified recoil ion.",
+  365.9973,
+  371.5711,
+  "Of the first collisions, 16,097 were elastic with an identified recoil ion.",
   9,
   2
  ],
  [
-  372.4006,
-  378.6552,
-  "For a head-on elastic collision, the mass ratio sets the maximum fraction of energy transferred.",
+  372.4523,
+  377.1622,
+  "The maximum energy transfer in an elastic collision occurs head-on.",
   10,
   0
  ],
  [
-  379.2753,
-  386.5214,
-  "A mass ratio of 184 gives a classical upper bound of about 303 keV.",
+  377.8624,
+  386.437,
+  "With a target-to-neutron mass ratio of 184, the classical estimate is about 303 keV.",
   10,
   0
  ],
  [
-  387.9713,
-  395.4405,
-  "The median kinetic energy of the identified elastic recoils is only 4.23 keV.",
+  387.4081,
+  391.8322,
+  "The median recoil energy is 4.23 keV.",
   10,
   1
  ],
  [
-  396.3205,
-  401.3918,
-  "The distribution has a long tail extending to several hundred kiloelectronvolts.",
+  392.193,
+  395.1776,
+  "Geant4 resolves individual tungsten isotopes.",
+  10,
+  1
+ ],
+ [
+  395.5384,
+  402.3107,
+  "The observed tail reaches about 311 keV, beyond the approximate estimate for one mass ratio.",
   10,
   1
  ],
@@ -532,16 +539,16 @@
   1
  ],
  [
-  450.5015,
-  454.1637,
-  "The primary knock-on atom now sets neighbouring atoms in motion.",
+  450.0932,
+  454.5943,
+  "The struck tungsten atom is the primary knock-on atom, or PKA.",
   11,
   2
  ],
  [
-  455.0437,
-  460.826,
-  "This close-up follows the LAMMPS trajectory after the electronic energy loss is subtracted.",
+  455.076,
+  461.4923,
+  "After accounting for electronic losses, LAMMPS follows the transfer of energy to neighbouring atoms.",
   11,
   2
  ],
@@ -574,23 +581,23 @@
   1
  ],
  [
-  484.6501,
-  489.6217,
-  "We subtract about 315 eV for electronic excitation.",
+  484.6406,
+  490.402,
+  "Of the recoil energy, about 315 eV go into electronic excitation.",
   12,
   2
  ],
  [
-  490.0754,
-  498.3619,
-  "The remaining 1,682 eV give the primary atom an initial speed of about 42 kilometres per second.",
+  490.841,
+  495.614,
+  "The remaining 1,682 eV are the damage energy.",
   12,
   2
  ],
  [
-  498.8157,
-  503.5217,
-  "The molecular dynamics run applies no further electronic stopping force.",
+  496.053,
+  503.5372,
+  "We use this energy to set the initial recoil speed at 42 kilometres per second, with no additional electronic stopping force.",
   12,
   2
  ],
@@ -679,30 +686,30 @@
   2
  ],
  [
-  579.4269,
-  583.5014,
-  "The ring follows the primary atom through the first few femtoseconds.",
+  579.5831,
+  582.0347,
+  "The ring follows the primary knock-on atom.",
   15,
   0
  ],
  [
-  584.1623,
-  588.6744,
-  "Changes in direction accompany energy transfer to neighbouring atoms.",
+  582.9147,
+  588.4196,
+  "The first changes in its trajectory accompany the transfer of kinetic energy to its neighbours.",
   15,
   0
  ],
  [
-  590.0164,
-  593.7881,
-  "Some secondary recoils can displace further atoms.",
+  589.8154,
+  595.4909,
+  "Some secondary recoils acquire enough energy to displace other tungsten atoms.",
   15,
   1
  ],
  [
-  594.6681,
-  599.711,
-  "The disturbance spreads through the crystal even as the primary atom loses energy.",
+  596.1788,
+  600.0389,
+  "The cascade spreads as the primary recoil slows down.",
   15,
   1
  ],
@@ -721,163 +728,177 @@
   2
  ],
  [
-  614.1269,
-  618.4591,
-  "Each Wigner–Seitz cell contains the points closest to one lattice site.",
+  614.0434,
+  618.4664,
+  "A Wigner–Seitz cell contains the points nearest to a particular lattice site.",
   16,
   0
  ],
  [
-  619.3391,
-  623.2373,
-  "The dashed line marks the boundary between two sites in projection.",
+  619.3464,
+  623.3735,
+  "The dashed line shows the boundary between two such cells in projection.",
   16,
   0
  ],
  [
-  625.7933,
-  627.1338,
-  "Follow the amber atom.",
+  625.6092,
+  631.7487,
+  "About four femtoseconds after the impulse, the amber atom crosses into an occupied cell.",
   16,
   1
  ],
  [
-  628.0138,
-  635.3308,
-  "About four femtoseconds after the impulse, it leaves a vacancy on the left and enters an occupied cell on the right.",
+  632.5741,
+  635.6311,
+  "The empty cell it leaves behind is a vacancy.",
   16,
   1
  ],
  [
-  637.5885,
-  639.4497,
-  "Two atoms now share a cell.",
+  637.4736,
+  639.7166,
+  "Two tungsten atoms now share a cell.",
   16,
   2
  ],
  [
-  640.3297,
-  642.8575,
-  "This counts as one self-interstitial.",
+  640.5966,
+  644.9672,
+  "We count one self-interstitial atom, abbreviated SIA.",
   16,
   2
  ],
  [
-  643.7375,
-  650.2257,
-  "Across the periodic crystal, there are as many atoms as sites, so the vacancy and excess counts agree.",
+  645.8472,
+  650.4132,
+  "A vacancy and a self-interstitial together constitute a Frenkel pair.",
   16,
   2
  ],
  [
-  652.2117,
-  656.4768,
-  "Circles locate vacancies and diamonds locate excess occupancy.",
+  652.2864,
+  654.1189,
+  "Circles mark vacancies.",
   17,
   0
  ],
  [
-  656.8046,
-  664.3076,
-  "The camera shows a subset of the lattice, while the graph counts Frenkel pairs across all 43,904 sites.",
+  654.5622,
+  657.4164,
+  "Diamonds mark cells with self-interstitials.",
   17,
   0
  ],
  [
-  665.0058,
-  670.7319,
-  "The recorded maximum is 31 pairs at about 185 femtoseconds.",
+  657.8597,
+  661.3884,
+  "Three atoms in one cell contribute two self-interstitials.",
+  17,
+  0
+ ],
+ [
+  661.8317,
+  664.1857,
+  "The graph covers the entire crystal.",
+  17,
+  0
+ ],
+ [
+  664.9623,
+  670.1032,
+  "The recorded peak is 31 Frenkel pairs at about 185 femtoseconds.",
   17,
   1
  ],
  [
-  671.278,
-  676.0874,
-  "During intense local motion, an atom may cross a cell boundary repeatedly.",
+  670.582,
+  676.1583,
+  "During the ballistic phase, repeated crossings can change the count from one instant to the next.",
   17,
   1
  ],
  [
-  677.4663,
-  681.7289,
-  "During recovery the count falls to three in just over ten picoseconds.",
+  677.4548,
+  681.0517,
+  "As the cascade cools, the count falls to three pairs.",
   17,
   2
  ],
  [
-  682.6089,
-  688.6894,
-  "The net loss of 28 pairs combines defect creation and annihilation throughout the cascade.",
+  681.9317,
+  685.0259,
+  "The decrease of 28 is a net change.",
   17,
   2
  ],
  [
-  691.18,
-  694.3176,
-  "These two cells lie elsewhere in the same cascade.",
+  685.9059,
+  688.7082,
+  "New defects can form while others recombine.",
+  17,
+  2
+ ],
+ [
+  690.6995,
+  696.1999,
+  "Elsewhere in this cascade, cell A contains two tungsten atoms and cell B is empty.",
   18,
   0
  ],
  [
-  695.1976,
-  697.5079,
-  "The cell on the left has two atoms.",
+  697.0799,
+  701.1868,
+  "The two cells account for one self-interstitial and one vacancy.",
   18,
   0
  ],
  [
-  698.3879,
-  700.2119,
-  "The one on the right is empty.",
-  18,
-  0
- ],
- [
-  702.6194,
-  705.9288,
-  "Atom 33,014 crosses the boundary.",
+  702.6462,
+  705.9983,
+  "Atom 33,014 fills the vacancy.",
   18,
   1
  ],
  [
-  706.3799,
-  708.2599,
-  "Each site now has one occupant.",
+  706.4909,
+  708.4795,
+  "Both cells now have one occupant.",
   18,
   1
  ],
  [
-  708.7111,
-  710.8975,
-  "The local Frenkel pair has disappeared.",
+  708.9721,
+  710.8538,
+  "This is local recombination.",
   18,
   1
  ],
  [
-  712.553,
-  717.9887,
-  "The first replay bracketed the crossing within 3.343 femtoseconds.",
+  712.2591,
+  718.3747,
+  "Saving every fourth step bracketed the crossing within 3.343 femtoseconds.",
   18,
   2
  ],
  [
-  718.8687,
-  724.5495,
-  "Recording every integration step in LAMMPS narrows that interval to less than one femtosecond.",
+  719.2547,
+  725.5542,
+  "With every LAMMPS step recorded, the interval narrows to 0.836 femtoseconds.",
   18,
   2
  ],
  [
-  727.6414,
-  732.1097,
-  "At 10.392 picoseconds, three Frenkel pairs remain.",
+  727.2864,
+  734.0077,
+  "At 10.392 picoseconds the crystal contains three vacancies and three self-interstitial atoms.",
   19,
   0
  ],
  [
-  732.9897,
-  738.5024,
-  "The final count is 9.7 percent of this trajectory's recorded maximum.",
+  734.4509,
+  739.0818,
+  "The residual Frenkel pair count is 9.7 percent of the recorded peak.",
   19,
   0
  ],
@@ -910,16 +931,16 @@
   2
  ],
  [
-  766.9599,
-  771.8964,
-  "The Norgett–Robinson–Torrens model relates damage energy to a displacement count.",
+  766.4374,
+  773.8154,
+  "The Norgett–Robinson–Torrens model, abbreviated NRT, predicts a displacement count from the damage energy.",
   20,
   0
  ],
  [
-  772.7764,
-  778.5658,
-  "For a given crystal direction, a threshold describes the energy needed to leave a stable defect.",
+  774.4926,
+  779.4183,
+  "The threshold displacement energy in a crystal depends on the recoil direction.",
   20,
   0
  ],
@@ -966,16 +987,16 @@
   2
  ],
  [
-  812.3666,
-  817.4909,
-  "During early cascade cooling, recombination reduces the defect population.",
+  812.4235,
+  817.0491,
+  "As the cascade cools, vacancies and self-interstitials recombine.",
   21,
   0
  ],
  [
-  818.0584,
-  823.8139,
-  "The athermal recombination correction accounts for how this reduction varies with damage energy.",
+  817.7047,
+  823.721,
+  "The arc-dpa model corrects the NRT prediction for this early athermal recombination.",
   21,
   0
  ],
@@ -994,23 +1015,23 @@
   1
  ],
  [
-  837.3839,
-  842.7888,
-  "For this recoil the corrected prediction is 3.54 pairs on average.",
+  837.3869,
+  843.122,
+  "For this recoil, the corrected model predicts a mean of 3.54 Frenkel pairs.",
   21,
   2
  ],
  [
-  843.4155,
-  846.854,
-  "One molecular dynamics trajectory ends with three.",
+  843.7534,
+  846.8187,
+  "The LAMMPS trajectory ends with three pairs.",
   21,
   2
  ],
  [
-  847.4808,
-  851.3394,
-  "A single realization cannot validate an ensemble average.",
+  847.45,
+  851.3345,
+  "Testing that mean requires an ensemble of cascades.",
   21,
   2
  ],
@@ -1029,16 +1050,23 @@
   0
  ],
  [
-  865.9422,
-  874.5831,
-  "The mean per selected collision is 93.50 displacements with NRT and 15.93 with the athermal correction.",
+  865.815,
+  871.0147,
+  "The NRT mean is 93.50 displacements per selected recoil.",
   22,
   1
  ],
  [
-  875.1391,
-  880.6959,
-  "Applying the correction to the mean damage energy gives 17.70 instead.",
+  871.3739,
+  875.3287,
+  "The arc-dpa model gives 15.93.",
+  22,
+  1
+ ],
+ [
+  875.6878,
+  880.9035,
+  "Evaluating the same model at the mean damage energy gives 17.70.",
   22,
   1
  ],
@@ -1197,30 +1225,30 @@
   0
  ],
  [
-  1029.8081,
-  1038.8679,
-  "Dividing incident power density by energy per neutron gives a crossing current of 4.43 times ten to the thirteenth per square centimetre per second.",
+  1029.4739,
+  1039.4133,
+  "Dividing the incident power per area by the neutron energy gives a current density of 4.43 times ten to the thirteenth neutrons per square centimetre per second.",
   26,
   1
  ],
  [
-  1041.5271,
-  1051.4846,
-  "Over 365 full-power days, this gives 1.396 times ten to the twenty-first incident neutrons per square centimetre.",
+  1041.4499,
+  1052.137,
+  "Integrating that incoming current density over 365 days gives 1.396 times ten to the twenty-first neutron crossings per square centimetre.",
   26,
   2
  ],
  [
-  1052.3646,
-  1055.6832,
-  "We hold the source and material composition fixed.",
+  1053.017,
+  1055.8091,
+  "This counts entries through the front surface.",
   26,
   2
  ],
  [
-  1058.18,
-  1067.3852,
-  "For each track segment, OpenMC multiplies its length by the macroscopic damage energy response and the statistical weight of the neutron.",
+  1058.1618,
+  1067.9374,
+  "For each track segment, OpenMC multiplies the path length by the neutron weight and the macroscopic damage energy cross section at that energy.",
   27,
   0
  ],
@@ -1267,37 +1295,37 @@
   0
  ],
  [
-  1113.2923,
-  1121.7054,
-  "For the engineering conversion of integrated damage energy to NRT dose, the tungsten threshold is 90 eV.",
+  1113.0829,
+  1119.9382,
+  "We convert the integrated damage energy to an NRT displacement dose using a 90 eV threshold.",
   28,
   1
  ],
  [
-  1122.5061,
-  1128.9451,
-  "The separate athermal recombination fit for individual recoils uses 70 eV.",
+  1120.4149,
+  1129.2866,
+  "The earlier comparison of NRT and arc-dpa for individual recoils used 70 eV in both models.",
   28,
   1
  ],
  [
-  1130.5071,
-  1137.9425,
-  "Over the reference year the mean dose in five millimetres of tungsten is 1.040 displacements per atom.",
+  1130.0543,
+  1137.8998,
+  "The mean displacement dose in the tile is 1.040 displacements per atom, or dpa, over the reference year.",
   28,
   2
  ],
  [
-  1138.8225,
-  1142.8283,
-  "Repeated displacements can involve the same atom more than once.",
+  1138.3104,
+  1143.5672,
+  "An atom can be displaced repeatedly, and vacancies can recombine with self-interstitials.",
   28,
   2
  ],
  [
-  1144.9486,
-  1153.1773,
-  "At normal incidence the mean dose falls to 0.659 displacements per atom at the same current across the entrance plane.",
+  1144.6734,
+  1153.6263,
+  "At the same incoming neutron current density, normal incidence gives a mean NRT dose of 0.659 displacements per atom.",
   29,
   0
  ],
@@ -1330,16 +1358,16 @@
   2
  ],
  [
-  1183.6912,
-  1187.3136,
-  "Twenty depth intervals are each a quarter of a millimetre thick.",
+  1183.3091,
+  1187.2392,
+  "Each of the twenty depth intervals is a quarter of a millimetre thick.",
   30,
   0
  ],
  [
-  1188.1936,
-  1194.5492,
-  "The mean dose falls from 1.28 in the front interval to 0.86 in the last.",
+  1187.7177,
+  1195.1727,
+  "The mean NRT dose falls from 1.28 to 0.86 displacements per atom across the tile.",
   30,
   0
  ],
@@ -1477,16 +1505,16 @@
   0
  ],
  [
-  1312.1487,
-  1316.8684,
-  "Deposited energy per neutron times incident current gives power per frontal area.",
+  1312.1337,
+  1317.8349,
+  "The energy deposited per neutron times the incident neutron current density gives power per frontal area.",
   33,
   1
  ],
  [
-  1317.3324,
-  1323.106,
-  "To obtain volumetric power density, multiply by that area and divide by the actual material volume.",
+  1318.2756,
+  1323.1305,
+  "Multiplying by that area and dividing by material volume gives volumetric heating.",
   33,
   1
  ],
@@ -1652,16 +1680,16 @@
   0
  ],
  [
-  1477.2286,
-  1480.4164,
-  "The interface, heat sink and tube remain in the model.",
+  1476.8701,
+  1480.085,
+  "The cooling assembly and interface are unchanged.",
   37,
   1
  ],
  [
-  1481.2964,
-  1489.8877,
-  "At equal incident fluence, the heating of the full section falls from 91.1 to 79.1 kilowatts per square metre.",
+  1480.723,
+  1490.4726,
+  "At the same incident neutron current density, the heating per frontal area decreases from 91.1 to 79.1 kilowatts per square metre.",
   37,
   1
  ],
@@ -1701,30 +1729,37 @@
   0
  ],
  [
-  1519.8701,
-  1528.4413,
-  "At fixed incident fluence, mean damage energy in tungsten falls from 5.30 to 2.76 keV per neutron.",
+  1519.8706,
+  1528.3745,
+  "For equal numbers of incident neutrons, damage energy in tungsten falls from 5.30 to 2.76 keV per neutron.",
   38,
   1
  ],
  [
-  1528.8486,
-  1534.8147,
-  "The dose falls from 1.040 to 0.541 displacements per atom.",
+  1528.7826,
+  1534.8139,
+  "The NRT dose falls from 1.040 to 0.541 dpa.",
   38,
   1
  ],
  [
-  1535.7438,
-  1540.1372,
-  "With equal numbers of incident neutrons, the incident power differs.",
+  1535.537,
+  1539.2,
+  "The exposure time and incident neutron current density are the same.",
   38,
   2
  ],
  [
-  1540.9109,
-  1548.1845,
-  "Estimating an actual experimental exposure would require discharge neutron yields and the spatial source distribution.",
+  1539.6535,
+  1542.8867,
+  "The lower neutron energy reduces the incident power.",
+  38,
+  2
+ ],
+ [
+  1543.3403,
+  1548.522,
+  "An experimental estimate would require measured neutron yields and a spatial source model.",
   38,
   2
  ],
@@ -1813,16 +1848,16 @@
   2
  ],
  [
-  1631.7597,
-  1634.7463,
-  "Defect clusters can impede dislocation glide.",
+  1631.4706,
+  1634.3055,
+  "Defect clusters impede dislocation glide.",
   41,
   0
  ],
  [
-  1635.6263,
-  1643.2884,
-  "In the dispersed barrier model, the yield stress increment scales with the square root of obstacle density times mean diameter.",
+  1635.0339,
+  1643.7602,
+  "In the dispersed barrier hardening model, the yield stress increment scales with the square root of the product of obstacle number density and mean diameter.",
   41,
   0
  ],
@@ -1890,44 +1925,30 @@
   2
  ],
  [
-  1713.299,
-  1717.4941,
-  "In this tungsten cascade the occupancy count peaks at 31 Frenkel pairs.",
+  1713.5449,
+  1718.4432,
+  "In this LAMMPS trajectory, the peak of 31 Frenkel pairs falls to three.",
   43,
   0
  ],
  [
-  1717.957,
-  1721.4012,
-  "After 10.392 picoseconds three remain.",
+  1719.2867,
+  1726.4829,
+  "A tungsten atom fills a neighbouring vacancy, removing one vacancy and one self-interstitial from the local count.",
   43,
   0
  ],
  [
-  1721.864,
-  1726.8842,
-  "The change in neighbouring site occupancies identifies a specific recombination.",
-  43,
-  0
- ],
- [
-  1727.6387,
-  1733.2686,
-  "At the same damage energy the athermal correction predicts 3.54 pairs on average.",
+  1727.6285,
+  1734.3145,
+  "For a single recoil the arc-dpa model predicts an average of 3.54 Frenkel pairs.",
   43,
   1
  ],
  [
-  1733.6814,
-  1736.874,
-  "The transport calculation answers a different question.",
-  43,
-  1
- ],
- [
-  1737.2869,
-  1743.6278,
-  "It gives a reference NRT dose of 1.040 displacements per atom in the whole tile.",
+  1734.7116,
+  1743.6445,
+  "The integrated OpenMC damage energy gives an NRT displacement dose of 1.040 displacements per atom in the tile.",
   43,
   1
  ],

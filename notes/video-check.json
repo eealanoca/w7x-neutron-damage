@@ -3,7 +3,7 @@
   "frames": 105660,
   "frame_rate": 60,
   "chapters": 44,
-  "captions": 356,
+  "captions": 361,
   "segments_with_changes": 132,
   "same_sampled_luma_as_previous": 11,
   "longest_run_of_unchanged_transitions": 1,
@@ -273,5 +273,5 @@
       "longest_steady_run": 0
     }
   ],
-  "sha256": "27618d36793cbd7f1a182ee7dd8069b18c46c9ec7fce60ce666ac9cea91ac52c"
+  "sha256": "f08f9c0e6f61ddecb9cd825ec1a164a91656d700a37351e9a9f4d6766e79874b"
 }

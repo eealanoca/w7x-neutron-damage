@@ -6,9 +6,9 @@ The publications support the geometry, physical models and experimental comparis
 
 Fusion of deuterium and tritium releases a neutron. In the collision shown here, it sets a tungsten atom in motion.
 
-In this cascade, the vacancy count peaks at 31. Ten picoseconds later, just three vacancies and three self-interstitials remain.
+The cascade peaks at 31 Frenkel pairs. The last frame contains three vacancies and three self-interstitial atoms.
 
-The tungsten tiles are real. The deuterium–tritium source is a hypothetical exposure for this calculation. Wendelstein 7-X does not use tritium as fuel.
+The tile geometry is based on the vertical baffle in Wendelstein 7-X. The device operates without tritium fuel. The deuterium–tritium neutron source is hypothetical.
 
 [IPP · Wendelstein 7-X fuels and dimensions](https://www.ipp.mpg.de/16931/einfuehrung) · [Nuclear Materials and Energy · Tungsten components in OP2.1](https://doi.org/10.1016/j.nme.2023.101514)
 
@@ -68,7 +68,7 @@ In a symmetry plane, the flight starts about 5.986 metres from the vertical axis
 
 The radial gap from the source to the bare vessel measures 479.2 millimetres. We use that gap as a flight scale. It does not specify the actual position of the baffle.
 
-At the entrance plane, we switch to the local coordinates of a flat tile. The transport model resolves tungsten, a graphite interface, a copper alloy heat sink and a water-cooled steel tube.
+At the entrance plane we switch to a local model of the baffle. It includes tungsten, flexible graphite, a copper alloy heat sink and a water-cooled stainless steel tube.
 
 [VMEC++ · W7-X boundary Fourier coefficients](https://github.com/proximafusion/vmecpp/blob/f5dbf764fb3627cfaea72747a06a77fcc32e7938/examples/data/w7x.json) · [Mendelevitch et al. · Baffles and heat shields](https://pure.mpg.de/rest/items/item_2145372_1/component/file_2145371/content)
 
@@ -98,15 +98,15 @@ In Geant4, two hundred thousand neutrons entered a five millimetre tungsten plat
 
 For a homogeneous plate, the probability of crossing without a collision decreases exponentially with thickness. The total macroscopic cross section sets the attenuation rate.
 
-Inverting the measured survival probability gives 0.329 per centimetre. Among the first interactions, 16,097 were elastic collisions with an identified recoil ion.
+The simulated uncollided fraction gives a macroscopic cross section of 0.329 per centimetre. Of the first collisions, 16,097 were elastic with an identified recoil ion.
 
 [Geant4 · FTFP_BERT_HP and high-precision neutron data](https://geant4.web.cern.ch/documentation/pipelines/master/plg_html/PhysicsListGuide/reference_PL/FTFP_BERT.html)
 
 ## 06:12 · Elastic recoil spectrum in natural tungsten
 
-For a head-on elastic collision, the mass ratio sets the maximum fraction of energy transferred. A mass ratio of 184 gives a classical upper bound of about 303 keV.
+The maximum energy transfer in an elastic collision occurs head-on. With a target-to-neutron mass ratio of 184, the classical estimate is about 303 keV.
 
-The median kinetic energy of the identified elastic recoils is only 4.23 keV. The distribution has a long tail extending to several hundred kiloelectronvolts.
+The median recoil energy is 4.23 keV. Geant4 resolves individual tungsten isotopes. The observed tail reaches about 311 keV, beyond the approximate estimate for one mass ratio.
 
 To examine the atomic response, we replayed a separate event chosen near two keV. The replay used the saved random generator state and the five millimetre plate geometry.
 
@@ -118,7 +118,7 @@ In event 67,335, the neutron strikes a tungsten 183 nucleus. The impact is 989 m
 
 The neutron turns by 9.16 degrees. The tungsten recoil takes up 1,997.5 eV and leaves at 85.4 degrees to the inward normal. Its transverse momentum balances that of the scattered neutron.
 
-The primary knock-on atom now sets neighbouring atoms in motion. This close-up follows the LAMMPS trajectory after the electronic energy loss is subtracted.
+The struck tungsten atom is the primary knock-on atom, or PKA. After accounting for electronic losses, LAMMPS follows the transfer of energy to neighbouring atoms.
 
 [Geant4 · FTFP_BERT_HP and high-precision neutron data](https://geant4.web.cern.ch/documentation/pipelines/master/plg_html/PhysicsListGuide/reference_PL/FTFP_BERT.html)
 
@@ -128,7 +128,7 @@ The recoil excites electrons as well as other nuclei. The Robinson approximation
 
 The reduced energy accounts for screening of the nuclear interaction. Here both the projectile and the target atoms are tungsten.
 
-We subtract about 315 eV for electronic excitation. The remaining 1,682 eV give the primary atom an initial speed of about 42 kilometres per second. The molecular dynamics run applies no further electronic stopping force.
+Of the recoil energy, about 315 eV go into electronic excitation. The remaining 1,682 eV are the damage energy. We use this energy to set the initial recoil speed at 42 kilometres per second, with no additional electronic stopping force.
 
 [Nordlund et al. · Primary radiation damage in materials](https://www.mv.helsinki.fi/home/knordlun/pub/Nor18.pdf)
 
@@ -154,9 +154,9 @@ A Langevin thermostat acts on an outer group of atoms. Atoms in the core exchang
 
 ## 09:39 · Ballistic energy transfer in the cascade
 
-The ring follows the primary atom through the first few femtoseconds. Changes in direction accompany energy transfer to neighbouring atoms.
+The ring follows the primary knock-on atom. The first changes in its trajectory accompany the transfer of kinetic energy to its neighbours.
 
-Some secondary recoils can displace further atoms. The disturbance spreads through the crystal even as the primary atom loses energy.
+Some secondary recoils acquire enough energy to displace other tungsten atoms. The cascade spreads as the primary recoil slows down.
 
 In a replacement sequence, an atom moves into a site vacated by its neighbour. The identity of the occupant can change while the site remains occupied.
 
@@ -164,37 +164,37 @@ In a replacement sequence, an atom moves into a site vacated by its neighbour. T
 
 ## 10:13 · Wigner–Seitz analysis of lattice occupancy
 
-Each Wigner–Seitz cell contains the points closest to one lattice site. The dashed line marks the boundary between two sites in projection.
+A Wigner–Seitz cell contains the points nearest to a particular lattice site. The dashed line shows the boundary between two such cells in projection.
 
-Follow the amber atom. About four femtoseconds after the impulse, it leaves a vacancy on the left and enters an occupied cell on the right.
+About four femtoseconds after the impulse, the amber atom crosses into an occupied cell. The empty cell it leaves behind is a vacancy.
 
-Two atoms now share a cell. This counts as one self-interstitial. Across the periodic crystal, there are as many atoms as sites, so the vacancy and excess counts agree.
+Two tungsten atoms now share a cell. We count one self-interstitial atom, abbreviated SIA. A vacancy and a self-interstitial together constitute a Frenkel pair.
 
 [OVITO · Wigner–Seitz defect analysis](https://ovito.org/docs/current/reference/pipelines/modifiers/wigner_seitz_analysis.html)
 
 ## 10:52 · Frenkel pair population during cascade recovery
 
-Circles locate vacancies and diamonds locate excess occupancy. The camera shows a subset of the lattice, while the graph counts Frenkel pairs across all 43,904 sites.
+Circles mark vacancies. Diamonds mark cells with self-interstitials. Three atoms in one cell contribute two self-interstitials. The graph covers the entire crystal.
 
-The recorded maximum is 31 pairs at about 185 femtoseconds. During intense local motion, an atom may cross a cell boundary repeatedly.
+The recorded peak is 31 Frenkel pairs at about 185 femtoseconds. During the ballistic phase, repeated crossings can change the count from one instant to the next.
 
-During recovery the count falls to three in just over ten picoseconds. The net loss of 28 pairs combines defect creation and annihilation throughout the cascade.
+As the cascade cools, the count falls to three pairs. The decrease of 28 is a net change. New defects can form while others recombine.
 
 [OVITO · Wigner–Seitz defect analysis](https://ovito.org/docs/current/reference/pipelines/modifiers/wigner_seitz_analysis.html) · [Nordlund et al. · Primary radiation damage in materials](https://www.mv.helsinki.fi/home/knordlun/pub/Nor18.pdf)
 
 ## 11:30 · Vacancy and self-interstitial recombination
 
-These two cells lie elsewhere in the same cascade. The cell on the left has two atoms. The one on the right is empty.
+Elsewhere in this cascade, cell A contains two tungsten atoms and cell B is empty. The two cells account for one self-interstitial and one vacancy.
 
-Atom 33,014 crosses the boundary. Each site now has one occupant. The local Frenkel pair has disappeared.
+Atom 33,014 fills the vacancy. Both cells now have one occupant. This is local recombination.
 
-The first replay bracketed the crossing within 3.343 femtoseconds. Recording every integration step in LAMMPS narrows that interval to less than one femtosecond.
+Saving every fourth step bracketed the crossing within 3.343 femtoseconds. With every LAMMPS step recorded, the interval narrows to 0.836 femtoseconds.
 
 [OVITO · Wigner–Seitz defect analysis](https://ovito.org/docs/current/reference/pipelines/modifiers/wigner_seitz_analysis.html)
 
 ## 12:07 · Residual point defects after 10.392 ps
 
-At 10.392 picoseconds, three Frenkel pairs remain. The final count is 9.7 percent of this trajectory's recorded maximum.
+At 10.392 picoseconds the crystal contains three vacancies and three self-interstitial atoms. The residual Frenkel pair count is 9.7 percent of the recorded peak.
 
 A thermal control at the same temperature ends with zero pairs. Estimating cascade variability would require more recoil directions and independent thermal configurations.
 
@@ -204,7 +204,7 @@ At longer times, defects may migrate, cluster or reach sinks such as dislocation
 
 ## 12:46 · Norgett–Robinson–Torrens displacement function
 
-The Norgett–Robinson–Torrens model relates damage energy to a displacement count. For a given crystal direction, a threshold describes the energy needed to leave a stable defect.
+The Norgett–Robinson–Torrens model, abbreviated NRT, predicts a displacement count from the damage energy. The threshold displacement energy in a crystal depends on the recoil direction.
 
 The model replaces this angular dependence with an effective threshold. Below it, the count is zero. The count is one until the linear branch begins.
 
@@ -212,13 +212,13 @@ For comparison with the tungsten fit of Nordlund and colleagues, we use a 70 eV 
 
 [Nordlund et al. · Athermal recombination parameters for W, table 1](https://doi.org/10.1038/s41467-018-03415-5) · [Nordlund et al. · Primary radiation damage in materials](https://www.mv.helsinki.fi/home/knordlun/pub/Nor18.pdf)
 
-## 13:32 · Athermal recombination efficiency in tungsten
+## 13:32 · Athermal recombination correction in tungsten
 
-During early cascade cooling, recombination reduces the defect population. The athermal recombination correction accounts for how this reduction varies with damage energy.
+As the cascade cools, vacancies and self-interstitials recombine. The arc-dpa model corrects the NRT prediction for this early athermal recombination.
 
 On the linear branch we multiply the NRT count by an efficiency. In tungsten the exponent is minus 0.56 and the high-energy limit is 0.12.
 
-For this recoil the corrected prediction is 3.54 pairs on average. One molecular dynamics trajectory ends with three. A single realization cannot validate an ensemble average.
+For this recoil, the corrected model predicts a mean of 3.54 Frenkel pairs. The LAMMPS trajectory ends with three pairs. Testing that mean requires an ensemble of cascades.
 
 [Nordlund et al. · Athermal recombination parameters for W, table 1](https://doi.org/10.1038/s41467-018-03415-5)
 
@@ -226,7 +226,7 @@ For this recoil the corrected prediction is 3.54 pairs on average. One molecular
 
 For each of the 16,097 elastic recoils, we first calculate its damage energy. We then evaluate both displacement functions at the same 70 eV threshold.
 
-The mean per selected collision is 93.50 displacements with NRT and 15.93 with the athermal correction. Applying the correction to the mean damage energy gives 17.70 instead.
+The NRT mean is 93.50 displacements per selected recoil. The arc-dpa model gives 15.93. Evaluating the same model at the mean damage energy gives 17.70.
 
 Reversing these operations overestimates the corrected mean by 11.1 percent. This result applies specifically to first elastic collisions at normal incidence.
 
@@ -262,19 +262,19 @@ Macroscopic swelling also depends on cavity nucleation and growth. Predicting it
 
 [Nordlund et al. · Primary radiation damage in materials](https://www.mv.helsinki.fi/home/knordlun/pub/Nor18.pdf) · [Mason, Nguyen-Manh and Becquart · Interatomic potential for tungsten](https://doi.org/10.1088/1361-648X/aa9776)
 
-## 16:53 · Incident neutron current at 1 MW/m²
+## 16:53 · Incident neutron current density at 1 MW/m²
 
 To compare configurations we prescribe one megawatt of incident neutron power per square metre. This engineering reference does not describe an operating condition of Wendelstein 7-X.
 
-Dividing incident power density by energy per neutron gives a crossing current of 4.43 times ten to the thirteenth per square centimetre per second.
+Dividing the incident power per area by the neutron energy gives a current density of 4.43 times ten to the thirteenth neutrons per square centimetre per second.
 
-Over 365 full-power days, this gives 1.396 times ten to the twenty-first incident neutrons per square centimetre. We hold the source and material composition fixed.
+Integrating that incoming current density over 365 days gives 1.396 times ten to the twenty-first neutron crossings per square centimetre. This counts entries through the front surface.
 
 [ITER · Energy partition in D–T fusion](https://www.iter.org/sites/default/files/education/1_1_Lecture_Heidbrink_1.pdf#page=2) · [OpenMC · Flux, damage energy and heating scores](https://docs.openmc.org/en/stable/usersguide/tallies.html)
 
 ## 17:37 · Damage energy from the MT 444 response
 
-For each track segment, OpenMC multiplies its length by the macroscopic damage energy response and the statistical weight of the neutron.
+For each track segment, OpenMC multiplies the path length by the neutron weight and the macroscopic damage energy cross section at that energy.
 
 The processed response, identified by MT 444, already accounts for electronic losses. Applying the Lindhard partition again would subtract those losses twice.
 
@@ -282,19 +282,19 @@ The reference calculation follows 1.2 million neutron histories with a distribut
 
 [OpenMC · Flux, damage energy and heating scores](https://docs.openmc.org/en/stable/usersguide/tallies.html)
 
-## 18:19 · NRT dose averaged over the tungsten tile
+## 18:19 · NRT displacement dose in the tungsten tile
 
 Mass density times the Avogadro constant divided by molar mass gives atomic number density. Multiplying by thickness gives the number of atoms per unit area.
 
-For the engineering conversion of integrated damage energy to NRT dose, the tungsten threshold is 90 eV. The separate athermal recombination fit for individual recoils uses 70 eV.
+We convert the integrated damage energy to an NRT displacement dose using a 90 eV threshold. The earlier comparison of NRT and arc-dpa for individual recoils used 70 eV in both models.
 
-Over the reference year the mean dose in five millimetres of tungsten is 1.040 displacements per atom. Repeated displacements can involve the same atom more than once.
+The mean displacement dose in the tile is 1.040 displacements per atom, or dpa, over the reference year. An atom can be displaced repeatedly, and vacancies can recombine with self-interstitials.
 
 [IAEA meeting · Critique of the threshold convention, slide 6](https://www-nds.iaea.org/CRPdpa/RCM1_Presentations/Sublet_Beyond-dpa-IAEA.pdf#page=6) · [IPP · Example of the 90 eV convention](https://pure.mpg.de/rest/items/item_3012092_5/component/file_3012458/content?download=true#page=143) · [OpenMC · Flux, damage energy and heating scores](https://docs.openmc.org/en/stable/usersguide/tallies.html)
 
 ## 19:04 · Angular dependence of the displacement dose
 
-At normal incidence the mean dose falls to 0.659 displacements per atom at the same current across the entrance plane.
+At the same incoming neutron current density, normal incidence gives a mean NRT dose of 0.659 displacements per atom.
 
 For isotropic intensity over the inward hemisphere, crossing probability includes the projection onto the surface normal. The density of the polar cosine is twice that cosine.
 
@@ -304,7 +304,7 @@ In a laterally infinite collisionless slab, the mean path would be twice its thi
 
 ## 19:43 · Depth profile and transverse variation of NRT dose
 
-Twenty depth intervals are each a quarter of a millimetre thick. The mean dose falls from 1.28 in the front interval to 0.86 in the last.
+Each of the twenty depth intervals is a quarter of a millimetre thick. The mean NRT dose falls from 1.28 to 0.86 displacements per atom across the tile.
 
 Each interval spans 24 columns. The projection integrates ten centimetres along the tube. Neutrons near the edges can escape through the sides.
 
@@ -336,7 +336,7 @@ The graphite baffle design provides the cooling reference. The one millimetre in
 
 The local heating response estimates energy deposition in each material. It assigns the energy of secondary photons to their production site.
 
-Deposited energy per neutron times incident current gives power per frontal area. To obtain volumetric power density, multiply by that area and divide by the actual material volume.
+The energy deposited per neutron times the incident neutron current density gives power per frontal area. Multiplying by that area and dividing by material volume gives volumetric heating.
 
 At full reference loading the contributions sum to 91.1 kilowatts per square metre of frontal area. Both the geometry and the local photon approximation affect this result.
 
@@ -376,7 +376,7 @@ Heating contributes 3.18 kilowatts per square metre in steel and 5.04 in water. 
 
 The conventional baffle uses fine-grain graphite. In the comparison model, eight millimetres of graphite replace the tungsten, within the published six to ten millimetre range.
 
-The interface, heat sink and tube remain in the model. At equal incident fluence, the heating of the full section falls from 91.1 to 79.1 kilowatts per square metre.
+The cooling assembly and interface are unchanged. At the same incident neutron current density, the heating per frontal area decreases from 91.1 to 79.1 kilowatts per square metre.
 
 The tile thickness and atomic density both change. This comparison therefore concerns two configurations. A separate calculation at fixed geometry would help isolate the effect of composition.
 
@@ -386,13 +386,13 @@ The tile thickness and atomic density both change. This comparison therefore con
 
 One branch of deuterium–deuterium fusion produces a helium-three nucleus and a neutron of about 2.45 MeV. This gives a second monoenergetic source for the same geometry.
 
-At fixed incident fluence, mean damage energy in tungsten falls from 5.30 to 2.76 keV per neutron. The dose falls from 1.040 to 0.541 displacements per atom.
+For equal numbers of incident neutrons, damage energy in tungsten falls from 5.30 to 2.76 keV per neutron. The NRT dose falls from 1.040 to 0.541 dpa.
 
-With equal numbers of incident neutrons, the incident power differs. Estimating an actual experimental exposure would require discharge neutron yields and the spatial source distribution.
+The exposure time and incident neutron current density are the same. The lower neutron energy reduces the incident power. An experimental estimate would require measured neutron yields and a spatial source model.
 
 [ITER · D–D and D–T neutron energies](https://www.iter.org/sites/default/files/education/2_1_salewski2023iis_EPdiagnostics.pdf#page=14) · [OpenMC · Flux, damage energy and heating scores](https://docs.openmc.org/en/stable/usersguide/tallies.html)
 
-## 25:49 · Flux and damage above 13.07 MeV
+## 25:49 · Scalar flux and damage energy above 13.07 MeV
 
 We divide the spectrum into eighty energy groups. The two highest groups span 13.07 to 20 MeV and include the 14.1 MeV source.
 
@@ -414,7 +414,7 @@ Reducing the assumed graphite contact from one millimetre to ten micrometres cha
 
 ## 27:11 · Irradiation hardening by dispersed barriers
 
-Defect clusters can impede dislocation glide. In the dispersed barrier model, the yield stress increment scales with the square root of obstacle density times mean diameter.
+Defect clusters impede dislocation glide. In the dispersed barrier hardening model, the yield stress increment scales with the square root of the product of obstacle number density and mean diameter.
 
 Quadrupling the number density alone doubles the predicted increment. The proportionality factor includes the Taylor factor, barrier strength, shear modulus and Burgers vector magnitude.
 
@@ -434,9 +434,9 @@ The measured increase was 16.5 percent. Applying that result to a fusion compone
 
 ## 28:33 · Residual defects and integrated displacement dose
 
-In this tungsten cascade the occupancy count peaks at 31 Frenkel pairs. After 10.392 picoseconds three remain. The change in neighbouring site occupancies identifies a specific recombination.
+In this LAMMPS trajectory, the peak of 31 Frenkel pairs falls to three. A tungsten atom fills a neighbouring vacancy, removing one vacancy and one self-interstitial from the local count.
 
-At the same damage energy the athermal correction predicts 3.54 pairs on average. The transport calculation answers a different question. It gives a reference NRT dose of 1.040 displacements per atom in the whole tile.
+For a single recoil the arc-dpa model predicts an average of 3.54 Frenkel pairs. The integrated OpenMC damage energy gives an NRT displacement dose of 1.040 displacements per atom in the tile.
 
 A component lifetime estimate needs a link between dose, evolving microstructure and a critical material property. That link must be tested under irradiation conditions representative of service.
 

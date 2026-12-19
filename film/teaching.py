@@ -53,10 +53,10 @@ def planar(k,j,u):
     if birth:
         items=[(r'$s(i)=\arg\min_j|\mathbf{r}_i-\mathbf{R}_j|','Each atom is assigned to its nearest lattice site in three dimensions.'),
                (r'$N_V=\sum_s\mathbf{1}_{n_s=0}','The primary atom leaves A. Its neighbour still occupies B when the recoil enters.'),
-               (r'$N_I=\sum_s\max(n_s-1,0)','Each atom beyond the first in a cell counts as one self-interstitial.')]
+               (r'$N_{\mathrm{SIA}}=\sum_s\max(n_s-1,0)','Two W atoms in one cell contribute one self-interstitial atom (SIA).')]
     else:
-        items=[('Two atoms in cell A','The empty site B is adjacent to A. The amber atom moves towards their common face.'),
-               ('Occupancy transfer','The same atom leaves the doubly occupied cell and fills the vacancy.'),
+        items=[('One SIA in cell A','Two W atoms share cell A. The adjacent cell B is vacant.'),
+               ('Vacancy–SIA recombination','Atom 33,014 moves from A to B. Each cell then contains one W atom.'),
                ('Timing of the crossing','Four-step output brackets the event in 3.343 fs. Saving each step narrows it to 0.836 fs.')]
     info(92,308,*items[j],44,665)
     mid=np.array([1324.,610.]);scale=116 if birth else 138
@@ -71,7 +71,7 @@ def planar(k,j,u):
         base=color=['#201c18','#151618','#151f1e'][num]
         accent=[ivory,silver,sage][num]
         rect(left,344,right,764,base)
-        tx((left+right)*.5,387,('A' if n==0 else 'B')+'     /     '+['vacancy','one atom','two atoms'][num],30,'m',accent,'c')
+        tx((left+right)*.5,387,('A' if n==0 else 'B')+'     /     '+['vacancy (V)','one atom','two atoms  ·  one SIA'][num],30,'m',accent,'c')
         a,b=pr(z['sites'][n])
         dot(a,b,46,None,accent,2)
         ln([(a-12,b),(a+12,b)],accent,2);ln([(a,b-12),(a,b+12)],accent,2)
@@ -87,8 +87,8 @@ def planar(k,j,u):
     dot(846,808,10,ivory)
     tx(872,808,'W  '+format(int(z['id'][atom]),','),26,'m')
     dot(1085,808,10,silver);tx(1111,808,'W  '+format(int(z['id'][partner]),','),26,'m')
-    tx(1818,808,'Excess atoms     '+str(max(0,max(A,B)-1)),26,'m',sage,'r')
+    tx(1818,808,'Self-interstitial atom (SIA)     '+str(sum(max(int(n)-1,0) for n in (A,B))),26,'m',sage,'r')
     ln([(820,853),(1829,853)],sep)
     tx(825,900,'Boundary crossing',26,'m',silver)
     tx(1824,900,('3.942 – 4.063 fs' if birth else '294.635 – 295.472 fs'),29,'u',white,'r')
-    footer(k,'The dashed line bisects the two sites. The projection follows two atoms. Occupancies are calculated in 3D.')
+    footer(k,'The dashed line marks the perpendicular bisector. The SIA count covers these two cells. Site assignment uses 3D distances.')
