@@ -10,6 +10,7 @@ log_energy=np.log10(D[order,2])
 histogram=np.histogram(np.log10(D[:,2]),np.linspace(-1,6,57))
 def scatter(k,j,u):
     p=ss(u)
+    if k in [9,10,12] and j==1:u=1-u
     if k==9:
         side(j,[(r'$\hat p=30\,374/200\,000=0.15187$'.rstrip('$'),'Measured fraction with a first collision in W at normal incidence.'),(r'$P(X\leq d)=1-e^{-\Sigma_t d}','The total macroscopic cross section governs attenuation of the uncollided beam.'),(r'$\Sigma_t=-\ln(1-\hat p)/d','Effective total cross section, 0.32944 cm⁻¹, fitted to 5 mm of W.')])
         f=drawline(988,390,778,337,[0,5],[0,16],[0,1,2,3,4,5],[0,4,8,12,16],'Depth in tungsten  /  mm','First collision within depth d  /  %')
@@ -45,6 +46,7 @@ def scatter(k,j,u):
         footer(k,'Atomic number 74 and mean mass 183.84 u. The electronic loss is subtracted once, before starting LAMMPS.')
 def model(k,j,u):
     p=ss(u)
+    if k in [20,21,23,25] and j==1:u=1-u
     if k in [20,21]:
         if k==20:
             side(j,[(r'$E_d=70\ \mathrm{eV},\quad T_*=2E_d/0.8','Threshold and onset of the linear branch for the tungsten fit.'),(r'$N=0,\quad 1,\quad T_d/T_*','Below threshold, between threshold and T*, and above T*, respectively.'),(r'$N=1\,682.16/175=9.61','NRT prediction for the selected recoil in event 67,335.')])
@@ -131,6 +133,7 @@ def end(k,j,u):
         tx(1352,822,'Bowing between obstacles',29,'m',silver,'c')
         footer(k,'Dispersed barrier hardening. The drawing illustrates pinning. The equation models the yield stress increment.')
     if k==42:
+        if j==1:u=1-u
         side(j,[('Tungsten specimen 1W25','Independent fission irradiation at 90 °C to 0.03 dpa.'),(r'$H_V\propto F/d_{\rm diag}^2','At constant load the diagonal ratio is the square root of 3.69 / 4.30, or 0.926.'),(r'$\Delta H/H_0=0.61/3.69=16.5\,\%','Measured relative hardness increase in this specimen. No extrapolation to the fusion wall.')],92,706)
         for i,(x,r) in enumerate([(1116,177),(1578,177*.92636)][:min(2,j+1)]):
             y=542;v=[(x-r,y),(x,y-r),(x+r,y),(x,y+r),(x-r,y)]

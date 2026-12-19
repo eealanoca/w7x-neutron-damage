@@ -3,6 +3,8 @@ from layout import *
 import layout as canvas
 import av
 from pixels import convert
+folder=Path(os.getenv('SEGMENTS','builds'))
+folder.mkdir(parents=True,exist_ok=True)
 def draw(k,j,u):
     if k<=8:
         from device import machine,flight
@@ -16,12 +18,12 @@ def draw(k,j,u):
     return canvas.im
 def encode(k):
     t0=time.time()
-    path=Path(f'builds/{k:02}.mp4')
+    path=folder.joinpath(f'{k:02}.mp4')
     dest=path.with_suffix('.partial.mp4')
     out=av.open(str(dest),'w')
     stream=out.add_stream('libx264',rate=F)
     stream.cctx.width=W;stream.cctx.height=H;stream.cctx.pix_fmt='yuv420p'
-    stream.cctx.options={'crf':os.getenv('QUALITY','19'),'preset':'superfast','threads':os.getenv('VIDEO_THREADS','3'),'x264-params':'keyint=180:min-keyint=30:scenecut=35:rc-lookahead=10'}
+    stream.cctx.options={'crf':os.getenv('QUALITY','18.5'),'preset':'veryfast','threads':os.getenv('VIDEO_THREADS','3'),'x264-params':'keyint=120:min-keyint=30:scenecut=32:rc-lookahead=12:aq-mode=2:aq-strength=0.7'}
     def send(m,i):
         if m.mode!='RGB':m=m.convert('RGB')
         a=convert(m)
@@ -51,4 +53,4 @@ if __name__=='__main__':
     for i in map(int,sys.argv[2:]):
         if sys.argv[1]=='test':
             for j in range(3):draw(i,j,.76).resize((800,450)).save(f'builds/test{i:02}{j}.jpg')
-        elif not Path(f'builds/{i:02}.mp4').exists():encode(i)
+        elif not folder.joinpath(f'{i:02}.mp4').exists():encode(i)

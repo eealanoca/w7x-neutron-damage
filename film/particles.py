@@ -49,6 +49,7 @@ def spheres(loc,radius,colors,glow=0):
         buf.write(a.tobytes());balls.render(mode=gl.TRIANGLE_STRIP,vertices=4,instances=len(a))
 def norm(x):return np.asarray(x)/np.linalg.norm(x)
 def begin(t,x=1000):
+    fbo.use()
     ctx.disable(gl.DEPTH_TEST | gl.BLEND);fbo.clear(0,0,0,1,depth=1)
     bgp['loc']=(x/W,.50);bg.render(vertices=3)
     ctx.enable(gl.DEPTH_TEST | gl.BLEND)

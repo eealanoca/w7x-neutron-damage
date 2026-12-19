@@ -4,7 +4,7 @@ The publications support the geometry, physical models and experimental comparis
 
 ## 00:00 · Neutron displacement damage in tungsten
 
-What can a single neutron do to a tungsten tile? The geometry here is based on a vertical baffle installed in Wendelstein 7-X.
+Fusion of deuterium and tritium releases a neutron. In the collision shown here, it sets a tungsten atom in motion.
 
 In this cascade, the vacancy count peaks at 31. Ten picoseconds later, just three vacancies and three self-interstitials remain.
 
@@ -164,11 +164,11 @@ In a replacement sequence, an atom moves into a site vacated by its neighbour. T
 
 ## 10:13 · Wigner–Seitz analysis of lattice occupancy
 
-The Wigner–Seitz construction assigns a region to each reference site. Between neighbouring sites the boundary is the plane of equal distance.
+Each Wigner–Seitz cell contains the points closest to one lattice site. The dashed line marks the boundary between two sites in projection.
 
-Each atom goes to the nearest site, including periodic images. An empty cell marks a vacancy. Two atoms in one cell contribute one excess atom.
+Follow the amber atom. About four femtoseconds after the impulse, it leaves a vacancy on the left and enters an occupied cell on the right.
 
-The crystal contains as many atoms as reference sites. The excess count therefore equals the vacancy count. These counts give the number of Frenkel pairs without matching individual partners.
+Two atoms now share a cell. This counts as one self-interstitial. Across the periodic crystal, there are as many atoms as sites, so the vacancy and excess counts agree.
 
 [OVITO · Wigner–Seitz defect analysis](https://ovito.org/docs/current/reference/pipelines/modifiers/wigner_seitz_analysis.html)
 
@@ -184,11 +184,11 @@ During recovery the count falls to three in just over ten picoseconds. The net l
 
 ## 11:30 · Vacancy and self-interstitial recombination
 
-To resolve one recombination, we saved positions every four integration steps in a replay. Initially the left cell contains two atoms and the right cell is empty.
+These two cells lie elsewhere in the same cascade. The cell on the left has two atoms. The one on the right is empty.
 
-Atom 33,014 crosses the dividing plane. Each site then has exactly one occupant.
+Atom 33,014 crosses the boundary. Each site now has one occupant. The local Frenkel pair has disappeared.
 
-The vacancy and excess occupancy disappear between records separated by 3.343 femtoseconds. This brackets the event in time. The atom filling the vacancy is different from the primary recoil.
+The first replay bracketed the crossing within 3.343 femtoseconds. Recording every integration step in LAMMPS narrows that interval to less than one femtosecond.
 
 [OVITO · Wigner–Seitz defect analysis](https://ovito.org/docs/current/reference/pipelines/modifiers/wigner_seitz_analysis.html)
 

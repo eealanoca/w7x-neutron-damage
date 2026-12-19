@@ -1,15 +1,15 @@
 [
  [
-  0.7026,
-  3.3826,
-  "What can a single neutron do to a tungsten tile?",
+  1.18,
+  4.4213,
+  "Fusion of deuterium and tritium releases a neutron.",
   0,
   0
  ],
  [
-  4.2626,
-  10.1077,
-  "The geometry here is based on a vertical baffle installed in Wendelstein 7-X.",
+  5.3013,
+  9.1899,
+  "In the collision shown here, it sets a tungsten atom in motion.",
   0,
   0
  ],
@@ -721,58 +721,51 @@
   2
  ],
  [
-  614.0195,
-  618.3861,
-  "The Wigner–Seitz construction assigns a region to each reference site.",
+  614.1269,
+  618.4591,
+  "Each Wigner–Seitz cell contains the points closest to one lattice site.",
   16,
   0
  ],
  [
-  619.2661,
-  623.4126,
-  "Between neighbouring sites the boundary is the plane of equal distance.",
+  619.3391,
+  623.2373,
+  "The dashed line marks the boundary between two sites in projection.",
   16,
   0
  ],
  [
-  625.3691,
-  629.5192,
-  "Each atom goes to the nearest site, including periodic images.",
+  625.7933,
+  627.1338,
+  "Follow the amber atom.",
   16,
   1
  ],
  [
-  629.9729,
-  632.213,
-  "An empty cell marks a vacancy.",
+  628.0138,
+  635.3308,
+  "About four femtoseconds after the impulse, it leaves a vacancy on the left and enters an occupied cell on the right.",
   16,
   1
  ],
  [
-  632.6667,
-  636.0228,
-  "Two atoms in one cell contribute one excess atom.",
-  16,
-  1
- ],
- [
-  637.3701,
-  641.0244,
-  "The crystal contains as many atoms as reference sites.",
+  637.5885,
+  639.4497,
+  "Two atoms now share a cell.",
   16,
   2
  ],
  [
-  641.9044,
-  644.9987,
-  "The excess count therefore equals the vacancy count.",
+  640.3297,
+  642.8575,
+  "This counts as one self-interstitial.",
   16,
   2
  ],
  [
-  645.8787,
-  650.582,
-  "These counts give the number of Frenkel pairs without matching individual partners.",
+  643.7375,
+  650.2257,
+  "Across the periodic crystal, there are as many atoms as sites, so the vacancy and excess counts agree.",
   16,
   2
  ],
@@ -819,51 +812,58 @@
   2
  ],
  [
-  690.3092,
-  696.7203,
-  "To resolve one recombination, we saved positions every four integration steps in a replay.",
+  691.18,
+  694.3176,
+  "These two cells lie elsewhere in the same cascade.",
   18,
   0
  ],
  [
-  697.1988,
-  701.8236,
-  "Initially the left cell contains two atoms and the right cell is empty.",
+  695.1976,
+  697.5079,
+  "The cell on the left has two atoms.",
   18,
   0
  ],
  [
-  702.9906,
-  706.7302,
-  "Atom 33,014 crosses the dividing plane.",
+  698.3879,
+  700.2119,
+  "The one on the right is empty.",
+  18,
+  0
+ ],
+ [
+  702.6194,
+  705.9288,
+  "Atom 33,014 crosses the boundary.",
   18,
   1
  ],
  [
-  707.6102,
-  710.2919,
-  "Each site then has exactly one occupant.",
+  706.3799,
+  708.2599,
+  "Each site now has one occupant.",
   18,
   1
  ],
  [
-  711.6916,
-  719.5132,
-  "The vacancy and excess occupancy disappear between records separated by 3.343 femtoseconds.",
+  708.7111,
+  710.8975,
+  "The local Frenkel pair has disappeared.",
+  18,
+  1
+ ],
+ [
+  712.553,
+  717.9887,
+  "The first replay bracketed the crossing within 3.343 femtoseconds.",
   18,
   2
  ],
  [
-  720.0064,
-  722.2039,
-  "This brackets the event in time.",
-  18,
-  2
- ],
- [
-  722.6971,
-  726.4802,
-  "The atom filling the vacancy is different from the primary recoil.",
+  718.8687,
+  724.5495,
+  "Recording every integration step in LAMMPS narrows that interval to less than one femtosecond.",
   18,
   2
  ],

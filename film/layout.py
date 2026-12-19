@@ -5,6 +5,7 @@ from math import pi,cos,sin
 from functools import lru_cache as cache
 def read(f):return json.loads(Path(f).read_text())
 from chapters import *
+import drawing as aa
 W,H=1920,1080
 F=60
 # Neutral typography with material-specific colours.
@@ -23,9 +24,10 @@ def font(n,w='r'):
         p='DejaVuSansMono.ttf' if w=='u' else 'DejaVuSerif.ttf' if w in ('s','h','i') else 'DejaVuSans.ttf'
     return ImageFont.truetype(str(p),n,layout_engine=ImageFont.Layout.BASIC)
 def start(bg=None):
-    global im,d
+    global im,d,ptr
     im=bg if bg is not None else Image.new('RGB',(W,H),ink)
     d=ImageDraw.Draw(im)
+    ptr=dict(im.im.unsafe_ptrs)['image32'] if aa.enabled and im.mode=='RGB' else None
 @cache(1900)
 def label(msg,n,w,limit):
     f=font(n,w)
@@ -42,9 +44,13 @@ def tx(x,y,msg,n=32,w='r',c=white,a='l',limit=0):
     if x< -5 or x+img.width>W+5 or y<0 or y+img.height>H:raise ValueError((x,y,msg))
     im.paste(c,(x,y,x+img.width,y+img.height),img)
 def ln(pts,c=sep,w=2):
+    if ptr:return aa.line(ptr,pts,c,w)
     d.line([tuple(p[:2]) for p in pts],fill=c,width=w,joint='curve')
-def rect(x,y,x1,y1,c):d.rectangle((x,y,x1,y1),fill=c)
+def rect(x,y,x1,y1,c):
+    if ptr:return aa.box(ptr,x,y,x1,y1,aa.rgb(c))
+    d.rectangle((x,y,x1,y1),fill=c)
 def dot(x,y,r,c=white,stroke=None,w=2):
+    if ptr:return aa.disc(ptr,x,y,r,aa.rgb(c),aa.rgb(stroke),w)
     d.ellipse((x-r,y-r,x+r,y+r),fill=c,outline=stroke,width=w)
 def diamond(x,y,r,c):
     p=[(x,y-r),(x+r,y),(x,y+r),(x-r,y),(x,y-r)]
@@ -120,7 +126,10 @@ def drawline(x,y,l,h,xx,yy,xc,yc,xlabel,ylabel,xxfmt=None,yyfmt=None):
     tx(x+l,y+h+92,xlabel,26,'t',silver,'r',l)
     return map1
 def path(f,x,y,p=1,c=cu,w=5):
-    n=max(2,min(len(x),round(p*len(x))));pts=[f(a,b) for a,b in zip(x[:n],y[:n])]
+    q=sat(p)*(len(x)-1)
+    n=int(q)+1
+    pts=[f(a,b) for a,b in zip(x[:n],y[:n])]
+    if n<len(x):pts.append(f(interp(q%1,x[n-1],x[n]),interp(q%1,y[n-1],y[n])))
     ln(pts,c,w);dot(*pts[-1],6,c)
 def rowbar(x,y,w,label,value,r,col):
     tx(x,y,label,29,'m',text,limit=170);rect(x+186,y-11,x+186+(w-362)*r,y+11,col);tx(x+w,y,value,28,'u',white,'r',175)

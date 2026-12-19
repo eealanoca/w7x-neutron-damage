@@ -21,6 +21,7 @@ detail={
 40:[(r'$s_{\bar D}=\sqrt{\frac{\sum_b(D_b-\bar D)^2}{B(B-1)}}','60 batches of 20,000 histories. Standard error of 0.000696 dpa.'),(r'$z=\frac{D_1-D_2}{\sqrt{s_1^2+s_2^2}}=-1.13','Independent seed with the same nuclear data library.'),('Interface from 1 mm to 10 µm','Dose changes from 1.03960 to 1.04346 dpa in this sensitivity test.')],
 43:[('31 → 3 Frenkel pairs','LAMMPS · Peak occupancy disorder and residual pairs in the selected cascade.'),('3.54 pairs and 1.040 dpa','Mean arc estimate for one recoil at 70 eV and integrated tile NRT dose at 90 eV.'),('Baffle lifetime','A failure criterion and representative irradiation tests are needed.')]}
 @cache(16)
+@cache(16)
 def paths(case,j):
     tracks=[]
     for r in d[case]["tracks"][17*j:17*j+34]:
@@ -49,7 +50,7 @@ def tile(u,j,case='WDT',focus=-1,gap=0,show=True):
         leader(cx+92,y+32,1570,831,'Steel',silver)
     if show:
         for n,(pp,dist,rr) in enumerate(paths(case,j)):
-            v=(u*2.5+n*.617)%1
+            v=(u*1.54+n*.617)%1
             pos=lambda t:np.array([np.interp(t,dist,a) for a in pp.T])
             a=pos(max(0,v-.18));b=pos(v)
             seg=[a]+list(pp[(dist>v-.18)&(dist<v)])+[b]
@@ -60,7 +61,7 @@ def tile(u,j,case='WDT',focus=-1,gap=0,show=True):
                 if 0<dv<1:
                     dot(*vertex,6+dv*13,None,ivory,2)
                     dot(*vertex,4,ink,white)
-            dot(*b,6 if n%4==0 else 4,white,ink,1)
+            dot(*b,(6 if n%4==0 else 4)*min(1.,v*34,(1-v)*34),white,ink,1)
     tx(cx,898,'Flexible graphite · CuCrZr · Stainless steel · Water',27,'m',text,'c',877)
 def accumulated(k,j,u):
     x=(j+u)/3
@@ -101,7 +102,12 @@ def results(k,j,u):
                 for b in range(24):
                     v=sat((m[a,b]-.59)/.82);C=tuple(int(y) for y in interp(v,np.array([42,65,80]),np.array([240,163,100])))
                     X=968+34*b;Y=368+22*a;rect(X,Y,X+32,Y+20,C)
-            X=968+34*x;P.d.rectangle([X,368,X+33,808],outline=white,width=2)
+            X=968+34*x
+            P.d.rectangle([X,368,X+33,808],outline=silver,width=1)
+            cursor=968+816*u
+            ln([(cursor,351),(cursor,820)],ivory,2)
+            dot(cursor,350,6,ivory)
+            dot(cursor,820,6,ivory)
             tx(966,299,'Column '+str(x+1)+'     ·     '+fmt(m[:,x].mean(),3)+' dpa on average',32,'m')
             tx(966,852,'Front face at top   ·    '+fmt(m.min(),2)+' to '+fmt(m.max(),2)+' dpa',27,'m',silver)
     elif k==31:
@@ -114,10 +120,11 @@ def results(k,j,u):
         foot='Lines between the three OpenMC calculations guide the eye. Incident loading and frontal area are held fixed.'
     elif k==32:
         if j==0:
-            from device import assembly
-            P.im.paste(assembly('baffle',u,1084,1314,550).crop((804,232,1920,936)),(804,232))
+            from device import mount
+            from instrument import panel
+            P.im.paste(mount(panel(32,0,u)[0]).crop((804,232,1920,936)),(804,232))
             tx(1330,860,'Graphite     ·     4 tungsten tiles     ·     Graphite',30,'m',white,'c')
-        else:tile(u,j,show=False,gap=round(38*ss(u if j==1 else 1-u)))
+        else:tile(u,j,show=False,gap=47*(u if j==1 else 1-u))
         foot='Mendelevitch et al., Fusion Engineering and Design (2013). The contact below W is a local approximation.'
     elif k==33:
         tx(940,313,'Power per unit frontal area  /  kW/m²',33,'m')
@@ -131,11 +138,16 @@ def results(k,j,u):
         tx(952,310,'Section heating  /  kW/m²' if k==37 else 'NRT dose in W  /  dpa',34,'m')
         for i,(v,l) in enumerate(args):
             tx(955,437+i*198,l,30,'m',text);tx(1775,437+i*198,fmt(v,3),35,'u',white,'r')
-            rect(955,496+i*198,955+818*((j+u)/3)*v/args[0][0],543+i*198,[cu,blue][i])
+            q=(j+u)/3
+            end=955+818*q*v/args[0][0]
+            rect(955,496+i*198,end,543+i*198,[cu,blue][i])
+            ln([(end,488+i*198),(end,551+i*198)],ivory,3)
+        tx(950,790,'Scale cursor     '+fmt(args[0][0]*q,3)+(' kW/m²' if k==37 else ' dpa'),26,'u',silver)
         tx(950,846,'Same incident fluence of 1.396 × 10²¹ cm⁻²',29,'m',text)
         foot='Model dimensions and prescribed source terms. These doses do not represent a W7-X discharge.'
     elif k==39:
-        legend(951,320,'Scalar flux',iron);legend(1376,320,'Damage energy',cu)
+        tx(1786,306,'Scale   '+fmt(100*(j+u)/3,2)+' %',24,'u',silver,'r')
+        legend(951,320,'Scalar flux',iron);legend(1264,320,'Damage energy',cu)
         for i,n in enumerate(tags):
             y=410+i*98;tx(946,y+12,n,28,'m',limit=177)
             for l,key in enumerate(['flux','damage']):

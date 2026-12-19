@@ -1,14 +1,14 @@
-"""Extract six complete chapters, cutting losslessly on their video keyframes."""
+"""Extract selected chapters, cutting losslessly on their video keyframes."""
 from pathlib import Path
 from chapters import cards,timing
 from master import srt
-import json, subprocess as sp, sys, tempfile
+import os, json, subprocess as sp, sys, tempfile
 
-selection=[11,15,16,17,18,24]
+selection=[0,7,8,11,15,16,17,18,24]
 languages=['es','en'] if '--dual' in sys.argv else ['en']
 source=Path(sys.argv[1])
 assert source.is_file()
-dest=Path('release')
+dest=Path(os.getenv('DEST','release'))
 dest.mkdir(exist_ok=True)
 title='Neutron scattering and displacement cascades in tungsten'
 out=dest/('W7X-cascade'+('-ES-EN' if len(languages)>1 else '')+'.mp4')
@@ -41,7 +41,7 @@ with tempfile.TemporaryDirectory() as tmp:
     filters=[]
     for index,lang in enumerate(languages):
         code='eng' if lang=='en' else 'spa'
-        stream=0 if lang=='en' else 1
+        stream=int(lang!=('es' if '--spanish-first' in sys.argv else 'en'))
         sub=td/(lang+'.srt')
         sub.write_text(srt(cues[lang]))
         args+=['-i',str(sub)]

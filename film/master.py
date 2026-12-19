@@ -4,7 +4,7 @@ from chapters import cards,timing
 import subprocess as sp,json,re,sys,os,textwrap
 target=Path(os.environ.get('DEST','release'));target.mkdir(exist_ok=True,parents=True)
 tmp=Path('builds')
-languages=['en','es'] if '--dual' in sys.argv else ['en']
+languages=['es','en'] if '--spanish-first' in sys.argv else (['en','es'] if '--dual' in sys.argv else ['en'])
 def stamp(t):
     s,m=divmod(round(t*1000),1000)
     h,v=divmod(s,3600)
@@ -35,10 +35,10 @@ def assemble():
     meta=[';FFMETADATA1','title=Neutron displacement damage in tungsten','comment=Hypothetical D-T exposure of a local W7-X baffle model']
     tracks=[]
     for i,(entry,(title,sub)) in enumerate(zip(timing,cards)):
-        f=tmp/f'{i:02}.mp4'
+        f=Path(os.getenv('SEGMENTS','builds'))/f'{i:02}.mp4'
         v=json.loads(sp.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_streams','-of','json',str(f)]))['streams'][0]
         assert int(v['nb_frames'])==60*entry['duration'] and v['avg_frame_rate']=='60/1',(i,v['nb_frames'])
-        tracks.append(f"file '{f.name}'\n")
+        tracks.append(f"file '{f.resolve()}'\n")
         meta+=['[CHAPTER]','TIMEBASE=1/1000','START='+str(entry['start']*1000),'END='+str((entry['start']+entry['duration'])*1000),'title='+title]
     (tmp/'chapters.meta').write_text('\n'.join(meta)+'\n')
     (tmp/'files.txt').write_text(''.join(tracks))
@@ -48,7 +48,7 @@ def assemble():
         code='eng' if lang=='en' else 'spa'
         args+=['-i',str(tmp/(lang+'.m4a')),'-i',str(target/(lang+'.srt'))]
         maps+=['-map',f'{i*2+2}:a','-map',f'{i*2+3}:s',f'-metadata:s:a:{i}','language='+code,f'-metadata:s:s:{i}','language='+code,f'-disposition:s:{i}','0',f'-disposition:a:{i}','default' if i==0 else '0']
-    output=target/('W7X-60fps-EN-ES.mp4' if len(languages)>1 else 'W7X-60fps.mp4')
+    output=target/('W7X-60fps-ES-EN.mp4' if languages[0]=='es' else ('W7X-60fps-EN-ES.mp4' if len(languages)>1 else 'W7X-60fps.mp4'))
     sp.run(args+maps+['-c:v','copy','-c:a','copy','-c:s','mov_text','-movflags','+faststart',str(output)],check=True)
 if __name__=='__main__':
     audio_and_subtitles()
