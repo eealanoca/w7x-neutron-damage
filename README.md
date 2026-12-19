@@ -2,7 +2,7 @@
 
 **Wendelstein 7-X vertical baffle BM1v · 14.1 MeV neutron exposure · 29 min 21 s · 1080p60**
 
-[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-60fps.mp4) · [Watch the 3 min 50 s collision sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-render-assets.zip)
+[Download the English film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-60fps.mp4) · [Watch the 3 min 50 s collision sequence](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/Cascade-60fps.mp4) · [English subtitles](voice/en.srt) · [Narration](voice/narration.txt) · [Validation](notes/VALIDATION.md) · [Chapter references](notes/SOURCES.md) · [Render assets and Blender scenes](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.0.0/W7X-render-assets.zip)
 
 ![Coil system, neutron scattering, tungsten displacement cascade and baffle section](notes/preview.jpg)
 
@@ -35,6 +35,7 @@ Use Python 3.12 at the repository root. The geometry check also needs g++ with C
 ~~~sh
 python -m pip install numpy pandas h5py
 python research/analyze.py
+python research/benchmarks.py
 python research/verify.py
 python research/overlap.py
 python research/geometry.py
