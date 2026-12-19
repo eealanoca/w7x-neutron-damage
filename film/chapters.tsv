@@ -1,0 +1,44 @@
+Neutron displacement damage in tungsten|Wendelstein 7-X baffle BM1v · Hypothetical D–T exposure
+Cryostat, plasma vessel and diagnostic ports|Max Planck Institute for Plasma Physics · Greifswald
+Fivefold periodicity of the superconducting coil system|50 nonplanar coils and 20 planar coils
+Vacuum field from discrete current filaments|Biot–Savart integration · Planar circuits off
+Fourier representation of the plasma boundary|Prescribed VMEC++ surface and vacuum field lines
+Divertor targets and vertical baffle materials|OP2.1 configuration · Module 2
+Radial flight scale and local transport geometry|W7-X reference section and idealized baffle
+Energy partition in deuterium–tritium fusion|Two-body kinematics in the centre-of-mass frame
+Time of flight of a 14.1 MeV neutron|OpenMC · Free flight to the entrance plane
+First-collision probability in 5 mm of tungsten|Geant4 · 200,000 normally incident histories
+Elastic recoil spectrum in natural tungsten|Geant4 · 16,097 identified primary elastic recoils
+Energy and direction of the ¹⁸³W recoil|Independent Geant4 replay · Event 67,335
+Lindhard–Robinson partition for tungsten self-recoils|Damage energy and initial recoil speed
+Body-centred cubic tungsten at 300 K|LAMMPS · 43,904 atoms with periodic boundaries
+Embedded-atom potential and time integration|MNB tungsten potential · Adaptive time step
+Ballistic energy transfer in the cascade|Kinetic energy of the primary knock-on atom
+Wigner–Seitz analysis of lattice occupancy|Nearest-site assignment in a BCC crystal
+Frenkel pair population during cascade recovery|LAMMPS · Site occupancy in the full simulation cell
+Vacancy and self-interstitial recombination|Atom 33,014 · Transfer between neighbouring cells
+Residual point defects after 10.392 ps|1.682 keV damage energy and thermal control
+Norgett–Robinson–Torrens displacement function|70 eV threshold for comparison with arc-dpa
+Athermal recombination efficiency in tungsten|Tungsten parameters from Nordlund et al. (2018)
+Event-wise averaging of the arc-dpa response|Recoil spectrum versus mean damage energy
+Contribution of recoils above 100 keV|Cumulative event and displacement fractions
+Spatial overlap of four displacement cascades|LAMMPS · Sequential impulses in the same cell
+Volume relaxation at zero external pressure|Energy minimization after each impulse
+Incident neutron current at 1 MW/m²|14.1 MeV monoenergetic source · 365 days
+Damage energy from the MT 444 response|OpenMC · Track-length estimator
+NRT dose averaged over the tungsten tile|Areal atom density and a 90 eV threshold
+Angular dependence of the displacement dose|Normal incidence and cosine-weighted crossings
+Depth profile and transverse variation of NRT dose|OpenMC · 24 × 20 mesh in the tungsten tile
+Sensitivity to tungsten thickness|Mean dose for three local baffle geometries
+Cross-section of the BM1v baffle model|OP2.1 reference · Approximate assembly
+Nuclear heating in the baffle cross-section|OpenMC · Local deposition of secondary photon energy
+Proton and alpha production in the tungsten tile|5 mm of natural W · Reference D–T exposure
+Damage energy in the CuCrZr heat sink|Nominal alloy composition · 11 mm heat sink
+Elastic scattering in the cooling channel|Stainless steel tube and water
+Graphite and tungsten baffle configurations|Section heating at equal incident fluence
+Dependence on neutron source energy|D–D and D–T sources at equal incident fluence
+Flux and damage above 13.07 MeV|Highest two groups in an 80-group energy spectrum
+Sampling error and interface sensitivity|Independent OpenMC runs and a thickness perturbation
+Irradiation hardening by dispersed barriers|Dislocation motion and yield stress
+Vickers hardness of neutron-irradiated tungsten|Hu et al. · HFIR specimen 1W25
+Residual defects and integrated displacement dose|Limits of extrapolation to component lifetime

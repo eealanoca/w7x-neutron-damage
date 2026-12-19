@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="Graphite">
+    <density value="1.8" units="g/cm3"/>
+    <nuclide name="C0" wo="1.0"/>
+  </material>
+  <material id="2" name="Contact">
+    <density value="1.0" units="g/cm3"/>
+    <nuclide name="C0" wo="1.0"/>
+  </material>
+  <material id="3" name="CuCrZr">
+    <density value="8.9" units="g/cm3"/>
+    <nuclide name="Cu63" wo="0.6786288244839186"/>
+    <nuclide name="Cu65" wo="0.3123711755160815"/>
+    <nuclide name="Cr50" wo="0.00033389492981746505"/>
+    <nuclide name="Cr52" wo="0.006695948988107672"/>
+    <nuclide name="Cr53" wo="0.0007738869454940147"/>
+    <nuclide name="Cr54" wo="0.00019626913658084914"/>
+    <nuclide name="Zr90" wo="0.0005070611750923316"/>
+    <nuclide name="Zr91" wo="0.00011180887453100784"/>
+    <nuclide name="Zr92" wo="0.0001727810146362816"/>
+    <nuclide name="Zr94" wo="0.00017891104342343414"/>
+    <nuclide name="Zr96" wo="2.9437892316944895e-05"/>
+  </material>
+  <material id="4" name="Steel">
+    <density value="8.0" units="g/cm3"/>
+    <nuclide name="Fe54" wo="0.03613157262532388"/>
+    <nuclide name="Fe56" wo="0.5881697841891997"/>
+    <nuclide name="Fe57" wo="0.013826359127517673"/>
+    <nuclide name="Fe58" wo="0.0018722840579587766"/>
+    <nuclide name="Cr50" wo="0.007512635920892964"/>
+    <nuclide name="Cr52" wo="0.15065885223242262"/>
+    <nuclide name="Cr53" wo="0.01741245627361533"/>
+    <nuclide name="Cr54" wo="0.0044160555730691055"/>
+    <nuclide name="Ni58" wo="0.09407678741522586"/>
+    <nuclide name="Ni60" wo="0.03748634805892139"/>
+    <nuclide name="Ni61" wo="0.0016567027194153944"/>
+    <nuclide name="Ni62" wo="0.005368751224882038"/>
+    <nuclide name="Ni64" wo="0.0014114105815553378"/>
+    <nuclide name="Mo92" wo="0.004209567414118365"/>
+    <nuclide name="Mo94" wo="0.002697395514189008"/>
+    <nuclide name="Mo95" wo="0.0047101393167091445"/>
+    <nuclide name="Mo96" wo="0.00499960090540818"/>
+    <nuclide name="Mo97" wo="0.0029032786522591304"/>
+    <nuclide name="Mo98" wo="0.00743621170690422"/>
+    <nuclide name="Mo100" wo="0.003043806490411952"/>
+    <nuclide name="Mn55" wo="0.01"/>
+  </material>
+  <material id="5" name="Water">
+    <density value="1.0" units="g/cm3"/>
+    <nuclide name="H1" wo="0.1118635221635439"/>
+    <nuclide name="H2" wo="3.482190882134617e-05"/>
+    <nuclide name="O16" wo="0.8877439415717197"/>
+    <nuclide name="O17" wo="0.0003577143559150614"/>
+  </material>
+</materials>

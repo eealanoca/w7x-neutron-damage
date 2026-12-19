@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.so
+*.onnx*
+*.wav
+*.mp4
+*.blend1
+*.log
+builds/
+cache
+release/
+.local/
+assets/

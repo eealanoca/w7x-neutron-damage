@@ -1,0 +1,26 @@
+units metal
+read_restart work/c2.restart
+pair_style eam/fs
+pair_coeff * * data/W_MNB_JPCM17.eam.fs W
+mass 1 183.84
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+
+reset_timestep 0 time 0
+group hit3 id 10897
+velocity hit3 set 120.82925024 -450.83795342 41.975442083 units box
+fix integrate all nve
+fix bath border langevin 300 300 0.15 765423 zero yes
+fix adaptive all dt/reset 1 NULL 0.002 0.025 units box
+timestep 0.00005
+compute energy all ke/atom
+thermo 200
+thermo_style custom step time dt atoms temp pe ke etotal
+thermo_modify flush yes
+dump trajectory all custom 50 work/c3.dump id x y z c_energy
+dump_modify trajectory time yes sort id format float %.7g
+run 1800
+dump_modify trajectory every 200
+run 5000
+write_restart work/c3.restart
+write_dump all custom data/c3.dump id x y z modify sort id format float %.9g

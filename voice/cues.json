@@ -1,0 +1,1948 @@
+[
+ [
+  0.7026,
+  3.3826,
+  "What can a single neutron do to a tungsten tile?",
+  0,
+  0
+ ],
+ [
+  4.2626,
+  10.1077,
+  "The geometry here is based on a vertical baffle installed in Wendelstein 7-X.",
+  0,
+  0
+ ],
+ [
+  11.5422,
+  14.7909,
+  "In this cascade, the vacancy count peaks at 31.",
+  0,
+  1
+ ],
+ [
+  15.237,
+  20.3417,
+  "Ten picoseconds later, just three vacancies and three self-interstitials remain.",
+  0,
+  1
+ ],
+ [
+  21.992,
+  23.6745,
+  "The tungsten tiles are real.",
+  0,
+  2
+ ],
+ [
+  24.5545,
+  29.3316,
+  "The deuterium–tritium source is a hypothetical exposure for this calculation.",
+  0,
+  2
+ ],
+ [
+  30.2116,
+  33.7398,
+  "Wendelstein 7-X does not use tritium as fuel.",
+  0,
+  2
+ ],
+ [
+  36.6175,
+  45.1086,
+  "At the Max Planck Institute for Plasma Physics in Greifswald, the stellarator has a major radius of about five and a half metres.",
+  1,
+  0
+ ],
+ [
+  46.4232,
+  51.4365,
+  "The superconducting coils lie between the outer cryostat shell and the plasma vessel.",
+  1,
+  1
+ ],
+ [
+  51.912,
+  55.8218,
+  "An insulating vacuum limits heat transfer by gas conduction.",
+  1,
+  1
+ ],
+ [
+  56.9845,
+  62.478,
+  "The machine has 254 ports for access, heating and diagnostics.",
+  1,
+  2
+ ],
+ [
+  63.358,
+  68.9206,
+  "The reconstruction follows the coil centre lines, but the layout of the ports is approximate.",
+  1,
+  2
+ ],
+ [
+  70.7854,
+  76.8886,
+  "Magnetic forces on the coils produce mechanical loads that the central support structure must carry.",
+  2,
+  0
+ ],
+ [
+  78.4792,
+  81.5221,
+  "The system repeats every 72 degrees.",
+  2,
+  1
+ ],
+ [
+  82.0008,
+  86.1524,
+  "Each sector contains ten nonplanar coils and four planar coils.",
+  2,
+  1
+ ],
+ [
+  87.0134,
+  90.1282,
+  "The 70 coils form seven families.",
+  2,
+  2
+ ],
+ [
+  90.6798,
+  95.4481,
+  "In the vacuum field calculation, all five nonplanar families carry current.",
+  2,
+  2
+ ],
+ [
+  95.9998,
+  98.4186,
+  "Both planar families are switched off.",
+  2,
+  2
+ ],
+ [
+  100.18,
+  103.3032,
+  "The Biot–Savart law gives the vacuum field.",
+  3,
+  0
+ ],
+ [
+  104.1832,
+  108.2487,
+  "The cross product fixes the direction of the field from each current element.",
+  3,
+  0
+ ],
+ [
+  110.764,
+  115.7207,
+  "We divide each of the 70 coil paths into 96 straight segments.",
+  3,
+  1
+ ],
+ [
+  116.3198,
+  121.4906,
+  "At the reference point, the field magnitude is 2.492 tesla.",
+  3,
+  1
+ ],
+ [
+  123.2071,
+  129.5355,
+  "Integrating each segment in eight subintervals changes the answer by 0.218 millitesla.",
+  3,
+  2
+ ],
+ [
+  130.4155,
+  134.2296,
+  "This tests the quadrature while keeping the same filament geometry.",
+  3,
+  2
+ ],
+ [
+  136.4114,
+  140.4423,
+  "Watch the cross-section change as the toroidal angle increases.",
+  4,
+  0
+ ],
+ [
+  141.0792,
+  146.4898,
+  "The factor of five in the Fourier phase imposes the fivefold periodicity of the boundary.",
+  4,
+  0
+ ],
+ [
+  147.6127,
+  153.4529,
+  "The prescribed Fourier surface encloses 27.78 cubic metres.",
+  4,
+  1
+ ],
+ [
+  154.1522,
+  157.7916,
+  "Visible light is concentrated near the edge in this rendering.",
+  4,
+  1
+ ],
+ [
+  158.4909,
+  161.628,
+  "Brightness here is not a measure of plasma temperature.",
+  4,
+  1
+ ],
+ [
+  162.9953,
+  167.2123,
+  "Following the unit vector along the vacuum field gives the field lines.",
+  4,
+  2
+ ],
+ [
+  168.0923,
+  170.4295,
+  "Their paths come from the calculation.",
+  4,
+  2
+ ],
+ [
+  171.3095,
+  174.9716,
+  "The apparent motion of the luminous filaments is illustrative.",
+  4,
+  2
+ ],
+ [
+  176.6259,
+  181.3669,
+  "In this campaign, the island divertor had carbon fibre composite targets.",
+  5,
+  0
+ ],
+ [
+  182.2469,
+  186.4977,
+  "The heat shields used graphite and the wall panels were made of stainless steel.",
+  5,
+  0
+ ],
+ [
+  188.122,
+  191.7237,
+  "The baffle helps restrict neutral gas flow near the divertor.",
+  5,
+  1
+ ],
+ [
+  192.6037,
+  200.9172,
+  "For the first actively cooled campaign, forty tiles of pure tungsten or tungsten heavy alloy were installed at selected baffle locations.",
+  5,
+  1
+ ],
+ [
+  203.081,
+  208.5203,
+  "Module two was fitted with pure tungsten because of the potential heat load from neutral beam injection.",
+  5,
+  2
+ ],
+ [
+  209.4003,
+  213.8216,
+  "This row shows four central metal tiles and graphite at both ends.",
+  5,
+  2
+ ],
+ [
+  216.3361,
+  222.4489,
+  "In a symmetry plane, the flight starts about 5.986 metres from the vertical axis.",
+  6,
+  0
+ ],
+ [
+  222.9692,
+  227.4056,
+  "The plasma and vessel contours come from separate geometrical descriptions.",
+  6,
+  0
+ ],
+ [
+  228.4048,
+  234.7074,
+  "The radial gap from the source to the bare vessel measures 479.2 millimetres.",
+  6,
+  1
+ ],
+ [
+  235.4052,
+  237.6122,
+  "We use that gap as a flight scale.",
+  6,
+  1
+ ],
+ [
+  238.31,
+  241.6665,
+  "It does not specify the actual position of the baffle.",
+  6,
+  1
+ ],
+ [
+  242.7581,
+  247.5259,
+  "At the entrance plane, we switch to the local coordinates of a flat tile.",
+  6,
+  2
+ ],
+ [
+  248.0772,
+  255.4189,
+  "The transport model resolves tungsten, a graphite interface, a copper alloy heat sink and a water-cooled steel tube.",
+  6,
+  2
+ ],
+ [
+  256.2278,
+  258.9707,
+  "A deuterium nucleus fuses with a tritium nucleus.",
+  7,
+  0
+ ],
+ [
+  259.3234,
+  262.0955,
+  "The products are a helium-four nucleus and a neutron.",
+  7,
+  0
+ ],
+ [
+  262.4482,
+  266.5823,
+  "The reaction releases about 17.6 MeV.",
+  7,
+  0
+ ],
+ [
+  267.3413,
+  272.5208,
+  "In the centre-of-mass frame, the two products have equal and opposite momenta.",
+  7,
+  1
+ ],
+ [
+  273.1203,
+  278.0661,
+  "At fixed momentum, classical kinetic energy varies inversely with mass.",
+  7,
+  1
+ ],
+ [
+  279.0072,
+  286.3272,
+  "With negligible initial kinetic energy, the alpha particle receives roughly 3.5 MeV.",
+  7,
+  2
+ ],
+ [
+  286.8059,
+  293.4955,
+  "For transport, we use the conventional neutron source energy of 14.1 MeV.",
+  7,
+  2
+ ],
+ [
+  294.453,
+  296.9729,
+  "The neutron has no electric charge.",
+  8,
+  0
+ ],
+ [
+  297.6742,
+  300.9335,
+  "In this model it flies straight across the magnetic field.",
+  8,
+  0
+ ],
+ [
+  301.6348,
+  304.3628,
+  "The radial markers are one centimetre apart.",
+  8,
+  0
+ ],
+ [
+  305.3655,
+  310.567,
+  "OpenMC records a vacuum path of 479.2 millimetres.",
+  8,
+  1
+ ],
+ [
+  310.9749,
+  318.577,
+  "At the relativistic speed of a 14.1 MeV neutron, that flight takes 9.33 nanoseconds.",
+  8,
+  1
+ ],
+ [
+  319.5587,
+  324.8009,
+  "A separate Geant4 history starts at the tungsten surface at normal incidence.",
+  8,
+  2
+ ],
+ [
+  325.6549,
+  332.0999,
+  "About 19.25 picoseconds later, an elastic collision launches the tungsten recoil.",
+  8,
+  2
+ ],
+ [
+  333.3411,
+  339.7531,
+  "In Geant4, two hundred thousand neutrons entered a five millimetre tungsten plate at normal incidence.",
+  9,
+  0
+ ],
+ [
+  340.2811,
+  347.6725,
+  "There were 30,374 first interactions, or 15.19 percent of the incident histories.",
+  9,
+  0
+ ],
+ [
+  348.5219,
+  354.75,
+  "For a homogeneous plate, the probability of crossing without a collision decreases exponentially with thickness.",
+  9,
+  1
+ ],
+ [
+  355.2034,
+  358.9631,
+  "The total macroscopic cross section sets the attenuation rate.",
+  9,
+  1
+ ],
+ [
+  359.7017,
+  364.5854,
+  "Inverting the measured survival probability gives 0.329 per centimetre.",
+  9,
+  2
+ ],
+ [
+  364.989,
+  371.5747,
+  "Among the first interactions, 16,097 were elastic collisions with an identified recoil ion.",
+  9,
+  2
+ ],
+ [
+  372.4006,
+  378.6552,
+  "For a head-on elastic collision, the mass ratio sets the maximum fraction of energy transferred.",
+  10,
+  0
+ ],
+ [
+  379.2753,
+  386.5214,
+  "A mass ratio of 184 gives a classical upper bound of about 303 keV.",
+  10,
+  0
+ ],
+ [
+  387.9713,
+  395.4405,
+  "The median kinetic energy of the identified elastic recoils is only 4.23 keV.",
+  10,
+  1
+ ],
+ [
+  396.3205,
+  401.3918,
+  "The distribution has a long tail extending to several hundred kiloelectronvolts.",
+  10,
+  1
+ ],
+ [
+  403.8122,
+  410.1435,
+  "To examine the atomic response, we replayed a separate event chosen near two keV.",
+  10,
+  2
+ ],
+ [
+  411.0235,
+  416.1706,
+  "The replay used the saved random generator state and the five millimetre plate geometry.",
+  10,
+  2
+ ],
+ [
+  418.4583,
+  425.2974,
+  "In event 67,335, the neutron strikes a tungsten 183 nucleus.",
+  11,
+  0
+ ],
+ [
+  426.0068,
+  432.8733,
+  "The impact is 989 micrometres below the surface, just inside the first millimetre of metal.",
+  11,
+  0
+ ],
+ [
+  433.8509,
+  436.9503,
+  "The neutron turns by 9.16 degrees.",
+  11,
+  1
+ ],
+ [
+  437.3062,
+  445.7622,
+  "The tungsten recoil takes up 1,997.5 eV and leaves at 85.4 degrees to the inward normal.",
+  11,
+  1
+ ],
+ [
+  446.1181,
+  449.4069,
+  "Its transverse momentum balances that of the scattered neutron.",
+  11,
+  1
+ ],
+ [
+  450.5015,
+  454.1637,
+  "The primary knock-on atom now sets neighbouring atoms in motion.",
+  11,
+  2
+ ],
+ [
+  455.0437,
+  460.826,
+  "This close-up follows the LAMMPS trajectory after the electronic energy loss is subtracted.",
+  11,
+  2
+ ],
+ [
+  462.5513,
+  466.2662,
+  "The recoil excites electrons as well as other nuclei.",
+  12,
+  0
+ ],
+ [
+  467.1196,
+  473.6546,
+  "The Robinson approximation to the Lindhard partition estimates the energy available to drive atomic motion.",
+  12,
+  0
+ ],
+ [
+  475.1571,
+  479.1332,
+  "The reduced energy accounts for screening of the nuclear interaction.",
+  12,
+  1
+ ],
+ [
+  480.0132,
+  483.373,
+  "Here both the projectile and the target atoms are tungsten.",
+  12,
+  1
+ ],
+ [
+  484.6501,
+  489.6217,
+  "We subtract about 315 eV for electronic excitation.",
+  12,
+  2
+ ],
+ [
+  490.0754,
+  498.3619,
+  "The remaining 1,682 eV give the primary atom an initial speed of about 42 kilometres per second.",
+  12,
+  2
+ ],
+ [
+  498.8157,
+  503.5217,
+  "The molecular dynamics run applies no further electronic stopping force.",
+  12,
+  2
+ ],
+ [
+  504.6404,
+  509.6009,
+  "A conventional tungsten cell has one atom at its centre and eight corner atoms.",
+  13,
+  0
+ ],
+ [
+  510.4809,
+  514.5961,
+  "Each corner contributes one eighth, giving two atoms per cell.",
+  13,
+  0
+ ],
+ [
+  515.9606,
+  522.8466,
+  "Repeating 28 cells along each axis gives 43,904 atoms in a periodic cube.",
+  13,
+  1
+ ],
+ [
+  523.3414,
+  526.7136,
+  "Each edge measures about 8.86 nanometres.",
+  13,
+  1
+ ],
+ [
+  527.7974,
+  533.8675,
+  "After equilibration at 300 kelvin, the central atom receives the recoil velocity.",
+  13,
+  2
+ ],
+ [
+  534.7382,
+  540.0823,
+  "We retain the Geant4 direction and use the mean atomic mass of natural tungsten.",
+  13,
+  2
+ ],
+ [
+  541.4426,
+  549.1898,
+  "In the embedded-atom model, the energy of placing an atom depends on the local electron density contributed by its neighbours.",
+  14,
+  0
+ ],
+ [
+  549.875,
+  553.0409,
+  "A second term describes pair interactions.",
+  14,
+  0
+ ],
+ [
+  554.2874,
+  557.8552,
+  "The force is the negative gradient of potential energy.",
+  14,
+  1
+ ],
+ [
+  558.667,
+  565.1633,
+  "LAMMPS adjusts the time step to limit the estimated displacement to 2.5 picometres per step.",
+  14,
+  1
+ ],
+ [
+  566.392,
+  570.0884,
+  "A Langevin thermostat acts on an outer group of atoms.",
+  14,
+  2
+ ],
+ [
+  570.6658,
+  578.3914,
+  "Atoms in the core exchange energy with their surroundings through interatomic forces, without direct thermostat forces.",
+  14,
+  2
+ ],
+ [
+  579.4269,
+  583.5014,
+  "The ring follows the primary atom through the first few femtoseconds.",
+  15,
+  0
+ ],
+ [
+  584.1623,
+  588.6744,
+  "Changes in direction accompany energy transfer to neighbouring atoms.",
+  15,
+  0
+ ],
+ [
+  590.0164,
+  593.7881,
+  "Some secondary recoils can displace further atoms.",
+  15,
+  1
+ ],
+ [
+  594.6681,
+  599.711,
+  "The disturbance spreads through the crystal even as the primary atom loses energy.",
+  15,
+  1
+ ],
+ [
+  601.6204,
+  606.5233,
+  "In a replacement sequence, an atom moves into a site vacated by its neighbour.",
+  15,
+  2
+ ],
+ [
+  607.4033,
+  611.6027,
+  "The identity of the occupant can change while the site remains occupied.",
+  15,
+  2
+ ],
+ [
+  614.0195,
+  618.3861,
+  "The Wigner–Seitz construction assigns a region to each reference site.",
+  16,
+  0
+ ],
+ [
+  619.2661,
+  623.4126,
+  "Between neighbouring sites the boundary is the plane of equal distance.",
+  16,
+  0
+ ],
+ [
+  625.3691,
+  629.5192,
+  "Each atom goes to the nearest site, including periodic images.",
+  16,
+  1
+ ],
+ [
+  629.9729,
+  632.213,
+  "An empty cell marks a vacancy.",
+  16,
+  1
+ ],
+ [
+  632.6667,
+  636.0228,
+  "Two atoms in one cell contribute one excess atom.",
+  16,
+  1
+ ],
+ [
+  637.3701,
+  641.0244,
+  "The crystal contains as many atoms as reference sites.",
+  16,
+  2
+ ],
+ [
+  641.9044,
+  644.9987,
+  "The excess count therefore equals the vacancy count.",
+  16,
+  2
+ ],
+ [
+  645.8787,
+  650.582,
+  "These counts give the number of Frenkel pairs without matching individual partners.",
+  16,
+  2
+ ],
+ [
+  652.2117,
+  656.4768,
+  "Circles locate vacancies and diamonds locate excess occupancy.",
+  17,
+  0
+ ],
+ [
+  656.8046,
+  664.3076,
+  "The camera shows a subset of the lattice, while the graph counts Frenkel pairs across all 43,904 sites.",
+  17,
+  0
+ ],
+ [
+  665.0058,
+  670.7319,
+  "The recorded maximum is 31 pairs at about 185 femtoseconds.",
+  17,
+  1
+ ],
+ [
+  671.278,
+  676.0874,
+  "During intense local motion, an atom may cross a cell boundary repeatedly.",
+  17,
+  1
+ ],
+ [
+  677.4663,
+  681.7289,
+  "During recovery the count falls to three in just over ten picoseconds.",
+  17,
+  2
+ ],
+ [
+  682.6089,
+  688.6894,
+  "The net loss of 28 pairs combines defect creation and annihilation throughout the cascade.",
+  17,
+  2
+ ],
+ [
+  690.3092,
+  696.7203,
+  "To resolve one recombination, we saved positions every four integration steps in a replay.",
+  18,
+  0
+ ],
+ [
+  697.1988,
+  701.8236,
+  "Initially the left cell contains two atoms and the right cell is empty.",
+  18,
+  0
+ ],
+ [
+  702.9906,
+  706.7302,
+  "Atom 33,014 crosses the dividing plane.",
+  18,
+  1
+ ],
+ [
+  707.6102,
+  710.2919,
+  "Each site then has exactly one occupant.",
+  18,
+  1
+ ],
+ [
+  711.6916,
+  719.5132,
+  "The vacancy and excess occupancy disappear between records separated by 3.343 femtoseconds.",
+  18,
+  2
+ ],
+ [
+  720.0064,
+  722.2039,
+  "This brackets the event in time.",
+  18,
+  2
+ ],
+ [
+  722.6971,
+  726.4802,
+  "The atom filling the vacancy is different from the primary recoil.",
+  18,
+  2
+ ],
+ [
+  727.6414,
+  732.1097,
+  "At 10.392 picoseconds, three Frenkel pairs remain.",
+  19,
+  0
+ ],
+ [
+  732.9897,
+  738.5024,
+  "The final count is 9.7 percent of this trajectory's recorded maximum.",
+  19,
+  0
+ ],
+ [
+  740.0037,
+  744.2662,
+  "A thermal control at the same temperature ends with zero pairs.",
+  19,
+  1
+ ],
+ [
+  744.9701,
+  751.8251,
+  "Estimating cascade variability would require more recoil directions and independent thermal configurations.",
+  19,
+  1
+ ],
+ [
+  752.9982,
+  759.8997,
+  "At longer times, defects may migrate, cluster or reach sinks such as dislocations and grain boundaries.",
+  19,
+  2
+ ],
+ [
+  760.5673,
+  765.2964,
+  "The residual population provides initial conditions for those processes.",
+  19,
+  2
+ ],
+ [
+  766.9599,
+  771.8964,
+  "The Norgett–Robinson–Torrens model relates damage energy to a displacement count.",
+  20,
+  0
+ ],
+ [
+  772.7764,
+  778.5658,
+  "For a given crystal direction, a threshold describes the energy needed to leave a stable defect.",
+  20,
+  0
+ ],
+ [
+  780.9987,
+  785.3324,
+  "The model replaces this angular dependence with an effective threshold.",
+  20,
+  1
+ ],
+ [
+  786.2124,
+  788.1805,
+  "Below it, the count is zero.",
+  20,
+  1
+ ],
+ [
+  789.0605,
+  791.9609,
+  "The count is one until the linear branch begins.",
+  20,
+  1
+ ],
+ [
+  793.7152,
+  800.0129,
+  "For comparison with the tungsten fit of Nordlund and colleagues, we use a 70 eV threshold.",
+  20,
+  2
+ ],
+ [
+  800.5395,
+  804.8867,
+  "The linear branch starts at 175 eV.",
+  20,
+  2
+ ],
+ [
+  805.4133,
+  811.445,
+  "Dividing this recoil's damage energy by that value gives 9.61 displacements.",
+  20,
+  2
+ ],
+ [
+  812.3666,
+  817.4909,
+  "During early cascade cooling, recombination reduces the defect population.",
+  21,
+  0
+ ],
+ [
+  818.0584,
+  823.8139,
+  "The athermal recombination correction accounts for how this reduction varies with damage energy.",
+  21,
+  0
+ ],
+ [
+  824.9027,
+  829.1363,
+  "On the linear branch we multiply the NRT count by an efficiency.",
+  21,
+  1
+ ],
+ [
+  829.896,
+  836.1783,
+  "In tungsten the exponent is minus 0.56 and the high-energy limit is 0.12.",
+  21,
+  1
+ ],
+ [
+  837.3839,
+  842.7888,
+  "For this recoil the corrected prediction is 3.54 pairs on average.",
+  21,
+  2
+ ],
+ [
+  843.4155,
+  846.854,
+  "One molecular dynamics trajectory ends with three.",
+  21,
+  2
+ ],
+ [
+  847.4808,
+  851.3394,
+  "A single realization cannot validate an ensemble average.",
+  21,
+  2
+ ],
+ [
+  852.3063,
+  859.1837,
+  "For each of the 16,097 elastic recoils, we first calculate its damage energy.",
+  22,
+  0
+ ],
+ [
+  859.6578,
+  865.0832,
+  "We then evaluate both displacement functions at the same 70 eV threshold.",
+  22,
+  0
+ ],
+ [
+  865.9422,
+  874.5831,
+  "The mean per selected collision is 93.50 displacements with NRT and 15.93 with the athermal correction.",
+  22,
+  1
+ ],
+ [
+  875.1391,
+  880.6959,
+  "Applying the correction to the mean damage energy gives 17.70 instead.",
+  22,
+  1
+ ],
+ [
+  882.041,
+  887.5092,
+  "Reversing these operations overestimates the corrected mean by 11.1 percent.",
+  22,
+  2
+ ],
+ [
+  888.3892,
+  893.7616,
+  "This result applies specifically to first elastic collisions at normal incidence.",
+  22,
+  2
+ ],
+ [
+  895.4638,
+  899.2844,
+  "The three cumulative curves use the same recoil energies.",
+  23,
+  0
+ ],
+ [
+  900.0024,
+  906.1243,
+  "Their weights are event count, NRT displacements and recombination-corrected displacements.",
+  23,
+  0
+ ],
+ [
+  907.4192,
+  920.1309,
+  "Recoil energies above one hundred keV account for just 6.52 percent of events, yet these events supply 48.06 percent of the NRT displacements.",
+  23,
+  1
+ ],
+ [
+  922.189,
+  927.3201,
+  "After the athermal correction their contribution falls to 40.14 percent.",
+  23,
+  2
+ ],
+ [
+  928.2001,
+  932.8227,
+  "The high-energy tail still has a substantial influence on the sample mean.",
+  23,
+  2
+ ],
+ [
+  935.3073,
+  940.573,
+  "We next restart from the previous cascade and apply another impulse in the same neighbourhood.",
+  24,
+  0
+ ],
+ [
+  941.0487,
+  946.0106,
+  "These four impulses deliberately force overlap within a single periodic cell.",
+  24,
+  0
+ ],
+ [
+  946.9801,
+  949.6203,
+  "The first cascade leaves three pairs.",
+  24,
+  1
+ ],
+ [
+  950.345,
+  953.3404,
+  "The second leaves five and the third leaves ten.",
+  24,
+  1
+ ],
+ [
+  954.065,
+  957.5062,
+  "The fourth peaks at 37 and returns to ten.",
+  24,
+  1
+ ],
+ [
+  959.292,
+  964.0174,
+  "Equal final counts can conceal both creation and annihilation of defects.",
+  24,
+  2
+ ],
+ [
+  964.8974,
+  971.3326,
+  "The picosecond intervals were chosen for this overlap study and do not describe a reactor dose rate.",
+  24,
+  2
+ ],
+ [
+  974.1435,
+  978.6992,
+  "We minimize the energy of each configuration at zero applied pressure.",
+  25,
+  0
+ ],
+ [
+  979.5792,
+  983.8053,
+  "The reference is an undamaged crystal relaxed with the same procedure.",
+  25,
+  0
+ ],
+ [
+  985.9778,
+  992.6652,
+  "After the fourth impulse, the relative volume increase is 229.5 parts per million.",
+  25,
+  1
+ ],
+ [
+  993.14,
+  997.6285,
+  "The third and fourth states have different volumes despite equal pair counts.",
+  25,
+  1
+ ],
+ [
+  999.0917,
+  1003.4289,
+  "Macroscopic swelling also depends on cavity nucleation and growth.",
+  25,
+  2
+ ],
+ [
+  1004.3089,
+  1011.4293,
+  "Predicting it would require a temperature history, gas retention and a model of defect evolution during exposure.",
+  25,
+  2
+ ],
+ [
+  1014.0231,
+  1019.9471,
+  "To compare configurations we prescribe one megawatt of incident neutron power per square metre.",
+  26,
+  0
+ ],
+ [
+  1020.8271,
+  1027.0038,
+  "This engineering reference does not describe an operating condition of Wendelstein 7-X.",
+  26,
+  0
+ ],
+ [
+  1029.8081,
+  1038.8679,
+  "Dividing incident power density by energy per neutron gives a crossing current of 4.43 times ten to the thirteenth per square centimetre per second.",
+  26,
+  1
+ ],
+ [
+  1041.5271,
+  1051.4846,
+  "Over 365 full-power days, this gives 1.396 times ten to the twenty-first incident neutrons per square centimetre.",
+  26,
+  2
+ ],
+ [
+  1052.3646,
+  1055.6832,
+  "We hold the source and material composition fixed.",
+  26,
+  2
+ ],
+ [
+  1058.18,
+  1067.3852,
+  "For each track segment, OpenMC multiplies its length by the macroscopic damage energy response and the statistical weight of the neutron.",
+  27,
+  0
+ ],
+ [
+  1070.1431,
+  1077.1323,
+  "The processed response, identified by MT 444, already accounts for electronic losses.",
+  27,
+  1
+ ],
+ [
+  1077.6123,
+  1081.8911,
+  "Applying the Lindhard partition again would subtract those losses twice.",
+  27,
+  1
+ ],
+ [
+  1082.6272,
+  1089.1792,
+  "The reference calculation follows 1.2 million neutron histories with a distribution of incidence angles.",
+  27,
+  2
+ ],
+ [
+  1089.5356,
+  1098.6243,
+  "The mean damage energy in tungsten is 5,297 eV per source neutron, including histories with no collision in the tile.",
+  27,
+  2
+ ],
+ [
+  1100.0494,
+  1106.1104,
+  "Mass density times the Avogadro constant divided by molar mass gives atomic number density.",
+  28,
+  0
+ ],
+ [
+  1106.9904,
+  1111.0629,
+  "Multiplying by thickness gives the number of atoms per unit area.",
+  28,
+  0
+ ],
+ [
+  1113.2923,
+  1121.7054,
+  "For the engineering conversion of integrated damage energy to NRT dose, the tungsten threshold is 90 eV.",
+  28,
+  1
+ ],
+ [
+  1122.5061,
+  1128.9451,
+  "The separate athermal recombination fit for individual recoils uses 70 eV.",
+  28,
+  1
+ ],
+ [
+  1130.5071,
+  1137.9425,
+  "Over the reference year the mean dose in five millimetres of tungsten is 1.040 displacements per atom.",
+  28,
+  2
+ ],
+ [
+  1138.8225,
+  1142.8283,
+  "Repeated displacements can involve the same atom more than once.",
+  28,
+  2
+ ],
+ [
+  1144.9486,
+  1153.1773,
+  "At normal incidence the mean dose falls to 0.659 displacements per atom at the same current across the entrance plane.",
+  29,
+  0
+ ],
+ [
+  1155.0322,
+  1162.3417,
+  "For isotropic intensity over the inward hemisphere, crossing probability includes the projection onto the surface normal.",
+  29,
+  1
+ ],
+ [
+  1162.8173,
+  1166.2648,
+  "The density of the polar cosine is twice that cosine.",
+  29,
+  1
+ ],
+ [
+  1167.2845,
+  1172.7515,
+  "In a laterally infinite collisionless slab, the mean path would be twice its thickness.",
+  29,
+  2
+ ],
+ [
+  1173.5541,
+  1182.1541,
+  "The dose ratio in the finite model is 1.58, with side leakage, scattering and backscatter from other materials.",
+  29,
+  2
+ ],
+ [
+  1183.6912,
+  1187.3136,
+  "Twenty depth intervals are each a quarter of a millimetre thick.",
+  30,
+  0
+ ],
+ [
+  1188.1936,
+  1194.5492,
+  "The mean dose falls from 1.28 in the front interval to 0.86 in the last.",
+  30,
+  0
+ ],
+ [
+  1195.9692,
+  1198.791,
+  "Each interval spans 24 columns.",
+  30,
+  1
+ ],
+ [
+  1199.2433,
+  1202.7338,
+  "The projection integrates ten centimetres along the tube.",
+  30,
+  1
+ ],
+ [
+  1203.1861,
+  1206.5263,
+  "Neutrons near the edges can escape through the sides.",
+  30,
+  1
+ ],
+ [
+  1207.9845,
+  1212.8961,
+  "The damage energies of the 480 cells sum to the integral tally.",
+  30,
+  2
+ ],
+ [
+  1213.7761,
+  1220.3986,
+  "Each cell contains the same number of atoms, so their arithmetic mean dose recovers the dose of the whole tile.",
+  30,
+  2
+ ],
+ [
+  1222.6275,
+  1226.4607,
+  "Five millimetres is an approximate thickness for the metal tiles.",
+  31,
+  0
+ ],
+ [
+  1227.3407,
+  1232.6941,
+  "We also ran four and six millimetre cases to measure sensitivity to that choice.",
+  31,
+  0
+ ],
+ [
+  1234.025,
+  1241.228,
+  "Damage energy rises from 4.37 to 6.17 keV per neutron.",
+  31,
+  1
+ ],
+ [
+  1241.7032,
+  1244.8321,
+  "The tile now contains fifty percent more atoms.",
+  31,
+  1
+ ],
+ [
+  1245.7296,
+  1253.2843,
+  "Mean dose therefore decreases from 1.073 to 1.009 displacements per atom.",
+  31,
+  2
+ ],
+ [
+  1253.8982,
+  1259.3529,
+  "Selecting a service thickness also requires thermal stress and erosion analyses.",
+  31,
+  2
+ ],
+ [
+  1261.18,
+  1265.5367,
+  "Four metal tiles occupy the centre of the row, flanked by graphite.",
+  32,
+  0
+ ],
+ [
+  1266.4167,
+  1271.1231,
+  "The transport domain covers a local section with just one of the tungsten tiles.",
+  32,
+  0
+ ],
+ [
+  1274.1105,
+  1282.4767,
+  "The section contains tungsten, a flexible graphite interface, a copper chromium zirconium heat sink and a steel tube filled with water.",
+  32,
+  1
+ ],
+ [
+  1283.3567,
+  1286.1961,
+  "The outer tube diameter is twelve millimetres.",
+  32,
+  1
+ ],
+ [
+  1288.2845,
+  1291.7971,
+  "The graphite baffle design provides the cooling reference.",
+  32,
+  2
+ ],
+ [
+  1292.6771,
+  1299.588,
+  "The one millimetre interface under tungsten, the section width and the tube fit are assumptions in this reconstruction.",
+  32,
+  2
+ ],
+ [
+  1301.4354,
+  1306.3665,
+  "The local heating response estimates energy deposition in each material.",
+  33,
+  0
+ ],
+ [
+  1307.0404,
+  1311.1387,
+  "It assigns the energy of secondary photons to their production site.",
+  33,
+  0
+ ],
+ [
+  1312.1487,
+  1316.8684,
+  "Deposited energy per neutron times incident current gives power per frontal area.",
+  33,
+  1
+ ],
+ [
+  1317.3324,
+  1323.106,
+  "To obtain volumetric power density, multiply by that area and divide by the actual material volume.",
+  33,
+  1
+ ],
+ [
+  1324.775,
+  1331.4503,
+  "At full reference loading the contributions sum to 91.1 kilowatts per square metre of frontal area.",
+  33,
+  2
+ ],
+ [
+  1332.3303,
+  1336.8367,
+  "Both the geometry and the local photon approximation affect this result.",
+  33,
+  2
+ ],
+ [
+  1339.7525,
+  1344.0289,
+  "The baffle also receives radiation and particles from the plasma.",
+  34,
+  0
+ ],
+ [
+  1344.9089,
+  1350.8852,
+  "This calculation isolates nuclear heating from the hypothetical deuterium–tritium neutron source.",
+  34,
+  0
+ ],
+ [
+  1352.68,
+  1364.396,
+  "Across the five millimetres of tungsten the heating is 37.53 kilowatts per square metre, equivalent to an average of 7.51 megawatts per cubic metre.",
+  34,
+  1
+ ],
+ [
+  1365.7639,
+  1374.949,
+  "For every million tungsten atoms, the calculation gives 5.72 protons and 1.93 alpha particles produced in a year.",
+  34,
+  2
+ ],
+ [
+  1375.6347,
+  1379.2774,
+  "Transport and trapping determine what fraction is retained.",
+  34,
+  2
+ ],
+ [
+  1380.618,
+  1384.9428,
+  "The eleven millimetre heat sink uses a copper chromium zirconium alloy.",
+  35,
+  0
+ ],
+ [
+  1385.8228,
+  1388.0444,
+  "Copper conducts heat to the cooling tube.",
+  35,
+  0
+ ],
+ [
+  1388.9244,
+  1392.5826,
+  "Chromium and zirconium contribute to precipitation hardening.",
+  35,
+  0
+ ],
+ [
+  1393.8983,
+  1401.1783,
+  "The calculated damage energy in the heat sink is 22.38 keV per incident neutron.",
+  35,
+  1
+ ],
+ [
+  1401.654,
+  1407.6056,
+  "Local heating contributes 43.70 kilowatts per square metre of frontal area.",
+  35,
+  1
+ ],
+ [
+  1408.5648,
+  1412.2032,
+  "The three elements have different displacement responses.",
+  35,
+  2
+ ],
+ [
+  1412.9119,
+  1420.253,
+  "Converting the alloy's damage energy into a dose requires an explicit convention for species-dependent thresholds.",
+  35,
+  2
+ ],
+ [
+  1422.18,
+  1426.3053,
+  "The stainless steel tube has a one millimetre wall and a ten millimetre bore.",
+  36,
+  0
+ ],
+ [
+  1427.1853,
+  1429.9552,
+  "The water channel runs along its axis.",
+  36,
+  0
+ ],
+ [
+  1432.7613,
+  1439.2164,
+  "In the water model, elastic scattering accounts for 91.39 percent of interactions.",
+  36,
+  1
+ ],
+ [
+  1439.9785,
+  1445.0788,
+  "The similar masses of the proton and neutron favour efficient energy transfer.",
+  36,
+  1
+ ],
+ [
+  1446.4085,
+  1453.6123,
+  "Heating contributes 3.18 kilowatts per square metre in steel and 5.04 in water.",
+  36,
+  2
+ ],
+ [
+  1454.4273,
+  1456.8047,
+  "Both use the assembly's frontal area.",
+  36,
+  2
+ ],
+ [
+  1457.6197,
+  1462.141,
+  "The outlet temperature also depends on flow rate and inlet conditions.",
+  36,
+  2
+ ],
+ [
+  1463.6713,
+  1466.7352,
+  "The conventional baffle uses fine-grain graphite.",
+  37,
+  0
+ ],
+ [
+  1467.6152,
+  1475.3628,
+  "In the comparison model, eight millimetres of graphite replace the tungsten, within the published six to ten millimetre range.",
+  37,
+  0
+ ],
+ [
+  1477.2286,
+  1480.4164,
+  "The interface, heat sink and tube remain in the model.",
+  37,
+  1
+ ],
+ [
+  1481.2964,
+  1489.8877,
+  "At equal incident fluence, the heating of the full section falls from 91.1 to 79.1 kilowatts per square metre.",
+  37,
+  1
+ ],
+ [
+  1491.5705,
+  1495.0592,
+  "The tile thickness and atomic density both change.",
+  37,
+  2
+ ],
+ [
+  1495.7178,
+  1499.4032,
+  "This comparison therefore concerns two configurations.",
+  37,
+  2
+ ],
+ [
+  1500.0618,
+  1505.3058,
+  "A separate calculation at fixed geometry would help isolate the effect of composition.",
+  37,
+  2
+ ],
+ [
+  1506.3138,
+  1514.5693,
+  "One branch of deuterium–deuterium fusion produces a helium-three nucleus and a neutron of about 2.45 MeV.",
+  38,
+  0
+ ],
+ [
+  1515.055,
+  1519.095,
+  "This gives a second monoenergetic source for the same geometry.",
+  38,
+  0
+ ],
+ [
+  1519.8701,
+  1528.4413,
+  "At fixed incident fluence, mean damage energy in tungsten falls from 5.30 to 2.76 keV per neutron.",
+  38,
+  1
+ ],
+ [
+  1528.8486,
+  1534.8147,
+  "The dose falls from 1.040 to 0.541 displacements per atom.",
+  38,
+  1
+ ],
+ [
+  1535.7438,
+  1540.1372,
+  "With equal numbers of incident neutrons, the incident power differs.",
+  38,
+  2
+ ],
+ [
+  1540.9109,
+  1548.1845,
+  "Estimating an actual experimental exposure would require discharge neutron yields and the spatial source distribution.",
+  38,
+  2
+ ],
+ [
+  1549.2644,
+  1552.2027,
+  "We divide the spectrum into eighty energy groups.",
+  39,
+  0
+ ],
+ [
+  1552.6119,
+  1561.2827,
+  "The two highest groups span 13.07 to 20 MeV and include the 14.1 MeV source.",
+  39,
+  0
+ ],
+ [
+  1562.7481,
+  1569.868,
+  "In tungsten these groups supply 77.5 percent of the scalar flux and 90 percent of the damage energy.",
+  39,
+  1
+ ],
+ [
+  1570.748,
+  1576.2027,
+  "In the heat sink the fractions are 71.5 and 89.6 percent.",
+  39,
+  1
+ ],
+ [
+  1579.0266,
+  1581.7476,
+  "The damage response depends on energy.",
+  39,
+  2
+ ],
+ [
+  1582.6276,
+  1590.1455,
+  "Calculating displacements requires weighting the local neutron spectrum by the response function of the material at that position.",
+  39,
+  2
+ ],
+ [
+  1592.307,
+  1596.0746,
+  "Each run uses sixty batches of twenty thousand histories.",
+  40,
+  0
+ ],
+ [
+  1596.5498,
+  1601.6621,
+  "In tungsten, the standard error is about seven ten-thousandths of a displacement per atom.",
+  40,
+  0
+ ],
+ [
+  1602.5709,
+  1608.3806,
+  "An independent random seed changes the mean by 1.13 combined standard errors.",
+  40,
+  1
+ ],
+ [
+  1609.0121,
+  1613.3794,
+  "That comparison tests Monte Carlo repeatability with the same nuclear data.",
+  40,
+  1
+ ],
+ [
+  1614.5799,
+  1625.7547,
+  "Reducing the assumed graphite contact from one millimetre to ten micrometres changes the dose from 1.040 to 1.043 displacements per atom.",
+  40,
+  2
+ ],
+ [
+  1626.5828,
+  1630.1272,
+  "This is a separate test of sensitivity to geometry.",
+  40,
+  2
+ ],
+ [
+  1631.7597,
+  1634.7463,
+  "Defect clusters can impede dislocation glide.",
+  41,
+  0
+ ],
+ [
+  1635.6263,
+  1643.2884,
+  "In the dispersed barrier model, the yield stress increment scales with the square root of obstacle density times mean diameter.",
+  41,
+  0
+ ],
+ [
+  1645.708,
+  1649.5141,
+  "Quadrupling the number density alone doubles the predicted increment.",
+  41,
+  1
+ ],
+ [
+  1650.3941,
+  1657.5254,
+  "The proportionality factor includes the Taylor factor, barrier strength, shear modulus and Burgers vector magnitude.",
+  41,
+  1
+ ],
+ [
+  1660.9029,
+  1667.0249,
+  "A hardening prediction needs the density and size distribution of obstacles after irradiation.",
+  41,
+  2
+ ],
+ [
+  1667.9049,
+  1671.6998,
+  "Displacement dose alone leaves both quantities undetermined.",
+  41,
+  2
+ ],
+ [
+  1673.9221,
+  1683.8444,
+  "Hu and colleagues measured hardness in a tungsten specimen irradiated in a fission reactor at 90 degrees Celsius to 0.03 displacements per atom.",
+  42,
+  0
+ ],
+ [
+  1685.6558,
+  1693.3751,
+  "Vickers hardness was 3.69 gigapascals in the reference specimen and 4.30 in the irradiated sample.",
+  42,
+  1
+ ],
+ [
+  1693.85,
+  1698.4874,
+  "At fixed indentation load, the diagonal becomes shorter as hardness increases.",
+  42,
+  1
+ ],
+ [
+  1699.3673,
+  1702.7984,
+  "The measured increase was 16.5 percent.",
+  42,
+  2
+ ],
+ [
+  1703.3856,
+  1712.3811,
+  "Applying that result to a fusion component would require evidence that the irradiation spectrum, temperature and microstructural conditions are comparable.",
+  42,
+  2
+ ],
+ [
+  1713.299,
+  1717.4941,
+  "In this tungsten cascade the occupancy count peaks at 31 Frenkel pairs.",
+  43,
+  0
+ ],
+ [
+  1717.957,
+  1721.4012,
+  "After 10.392 picoseconds three remain.",
+  43,
+  0
+ ],
+ [
+  1721.864,
+  1726.8842,
+  "The change in neighbouring site occupancies identifies a specific recombination.",
+  43,
+  0
+ ],
+ [
+  1727.6387,
+  1733.2686,
+  "At the same damage energy the athermal correction predicts 3.54 pairs on average.",
+  43,
+  1
+ ],
+ [
+  1733.6814,
+  1736.874,
+  "The transport calculation answers a different question.",
+  43,
+  1
+ ],
+ [
+  1737.2869,
+  1743.6278,
+  "It gives a reference NRT dose of 1.040 displacements per atom in the whole tile.",
+  43,
+  1
+ ],
+ [
+  1745.243,
+  1752.4835,
+  "A component lifetime estimate needs a link between dose, evolving microstructure and a critical material property.",
+  43,
+  2
+ ],
+ [
+  1753.3635,
+  1758.3116,
+  "That link must be tested under irradiation conditions representative of service.",
+  43,
+  2
+ ]
+]

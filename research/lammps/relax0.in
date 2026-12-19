@@ -1,0 +1,20 @@
+units metal
+read_restart build/thermalized.restart
+pair_style eam/fs
+pair_coeff * * data/W_MNB_JPCM17.eam.fs W
+mass 1 183.84
+velocity all set 0.0 0.0 0.0
+neighbor 1.0 bin
+neigh_modify every 1 delay 0 check yes
+thermo 100
+thermo_style custom step pe press vol fmax fnorm
+thermo_modify flush yes format float %.12g
+min_style cg
+min_modify line quadratic
+minimize 1e-13 1e-7 1000 7000
+fix freeBox all box/relax iso 0.0 vmax 0.0002
+minimize 1e-14 1e-8 1000 10000
+minimize 0.0 1e-7 600 6000
+run 0
+print "V_FINAL $(vol:%.12f) $(press:%.10f) $(pe:%.12f) $(fmax:%.10g)"
+write_dump all custom work/min0.dump id x y z modify sort id format float %.10g

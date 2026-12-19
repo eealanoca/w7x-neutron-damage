@@ -1,0 +1,14 @@
+units metal
+read_restart build/thermalized.restart
+pair_style eam/fs
+pair_coeff * * data/W_MNB_JPCM17.eam.fs W
+neighbor 1.0 bin
+neigh_modify delay 0 every 1 check yes
+timestep 0.002
+fix integrate all nve
+fix bath border langevin 300 300 0.15 765421 zero yes
+thermo 500
+thermo_style custom step time dt atoms temp pe ke etotal
+thermo_modify flush yes
+run 5200
+write_dump all custom results/control.dump id x y z modify sort id
