@@ -1,0 +1,37 @@
+{
+  "file": "W7X-evolucion-v1.6-ES-EN.mp4",
+  "seconds": 101.0,
+  "frames": 6060,
+  "fps": 60,
+  "video_sha256": "6a0f5fda8ef98ca817713a65fa2844688e65998cdca0883fe389ef29535d3f7f",
+  "dark_at_scene_changes": 8,
+  "longest_identical_sample_frames": 8,
+  "tracks": {
+    "es": {
+      "duration": 101.0,
+      "caption_count": 26,
+      "max_amplitude": 0.6439760327339172,
+      "rms": 0.09589390466632505,
+      "min_caption_rms": 0.08699355356006248
+    },
+    "en": {
+      "duration": 101.0,
+      "caption_count": 25,
+      "max_amplitude": 0.7742927670478821,
+      "rms": 0.09349234380305693,
+      "min_caption_rms": 0.07524200920440663
+    }
+  },
+  "chapters": [
+    {
+      "begin": "00:00:00,000",
+      "title": "44.4e  Loss of elongation at a test temperature of 500 °C",
+      "luma_samples_sha256": "cd493ad7275d8fdc24c2e067c7ec88b7e55c540e45283792acb01e2e70ccff8c"
+    },
+    {
+      "begin": "00:00:49,500",
+      "title": "44.4f  Tensile response over one year of matched fast fluence",
+      "luma_samples_sha256": "90b35935feb747aa26381ac68c5f886afc9785e181cdb6e216bdfbee340448b5"
+    }
+  ]
+}

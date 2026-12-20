@@ -1,0 +1,57 @@
+{
+  "file": "W7X-traccion-v1.6-ES-EN.mp4",
+  "seconds": 268.5,
+  "frames": 16110,
+  "fps": 60,
+  "video_sha256": "9588310eb3a21bd5b57a8a4af9281515cb35d20e7a8ae02f631f763b3a689572",
+  "dark_at_scene_changes": 24,
+  "longest_identical_sample_frames": 113,
+  "tracks": {
+    "es": {
+      "duration": 268.5,
+      "caption_count": 71,
+      "max_amplitude": 0.6437951326370239,
+      "rms": 0.09621158255893572,
+      "min_caption_rms": 0.08335420547122624
+    },
+    "en": {
+      "duration": 268.5,
+      "caption_count": 66,
+      "max_amplitude": 0.775765061378479,
+      "rms": 0.09306482927069253,
+      "min_caption_rms": 0.06855912116148549
+    }
+  },
+  "chapters": [
+    {
+      "begin": "00:00:00,000",
+      "title": "44.4c  Uniaxial tension of a tungsten single crystal",
+      "luma_samples_sha256": "2eccb46219cf5c31c9c798de992a13195bb6a823a5b37cb80be493bd872a24d2"
+    },
+    {
+      "begin": "00:00:43,000",
+      "title": "44.4d  Fast neutron fluence and exposure time",
+      "luma_samples_sha256": "d46dc6352ca985e8cba6a740c7def4f734d79680273dc7b88d217c58f7a36041"
+    },
+    {
+      "begin": "00:01:24,000",
+      "title": "44.4e  Loss of elongation at a test temperature of 500 °C",
+      "luma_samples_sha256": "cd493ad7275d8fdc24c2e067c7ec88b7e55c540e45283792acb01e2e70ccff8c"
+    },
+    {
+      "begin": "00:02:13,500",
+      "title": "44.4f  Tensile response over one year of matched fast fluence",
+      "luma_samples_sha256": "90b35935feb747aa26381ac68c5f886afc9785e181cdb6e216bdfbee340448b5"
+    },
+    {
+      "begin": "00:03:05,000",
+      "title": "44.4g  Effect of tensile test temperature after irradiation at 90 °C",
+      "luma_samples_sha256": "6312135bf10f7ae74df92eee97bb74f2d81da32d31263a11863d05ac868ab916"
+    },
+    {
+      "begin": "00:03:45,000",
+      "title": "44.4h  Dispersed barrier hardening in the tungsten tile",
+      "luma_samples_sha256": "8adea94b7c3bd741653ceceef30e7d064c1010ddccc2bc8f476edad37e6c3398"
+    }
+  ]
+}

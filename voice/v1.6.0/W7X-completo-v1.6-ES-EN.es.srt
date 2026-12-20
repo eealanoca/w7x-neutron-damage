@@ -1,0 +1,3483 @@
+1
+00:00:00,994 --> 00:00:03,798
+La fusión de deuterio y tritio libera un
+neutrón.
+
+2
+00:00:04,678 --> 00:00:09,633
+Al dispersarse en el tungsteno, el neutrón
+pone en movimiento a un átomo de la pieza.
+
+3
+00:00:11,938 --> 00:00:14,624
+El máximo es de 31 pares de Frenkel.
+
+4
+00:00:15,504 --> 00:00:19,695
+Al final quedan tres vacancias y tres
+átomos autointersticiales.
+
+5
+00:00:21,881 --> 00:00:25,963
+La geometría se basa en el deflector
+vertical de Wendelstein 7-X.
+
+6
+00:00:26,843 --> 00:00:30,043
+El dispositivo funciona sin tritio como
+combustible.
+
+7
+00:00:30,923 --> 00:00:34,256
+La fuente de neutrones de deuterio y tritio
+es hipotética.
+
+8
+00:00:36,330 --> 00:00:40,998
+El Wendelstein 7-X es un estelarátor del
+Instituto Max Planck de Física del Plasma,
+
+9
+00:00:40,998 --> 00:00:42,516
+en el nordeste de Alemania.
+
+10
+00:00:43,028 --> 00:00:45,577
+Su radio mayor es de unos cinco metros y
+medio.
+
+11
+00:00:46,414 --> 00:00:50,768
+Entre la envolvente exterior del criostato
+y la vasija de plasma se alojan las bobinas
+
+12
+00:00:50,768 --> 00:00:51,983
+superconductoras.
+
+13
+00:00:52,444 --> 00:00:55,837
+El vacío de aislamiento limita el aporte de
+calor por conducción gaseosa.
+
+14
+00:00:57,503 --> 00:01:01,230
+Los 254 puertos permiten el acceso a la
+vasija.
+
+15
+00:01:02,110 --> 00:01:06,203
+La reconstrucción sigue las líneas
+centrales de las bobinas y aproxima la
+
+16
+00:01:06,203 --> 00:01:07,549
+posición de los puertos.
+
+17
+00:01:10,330 --> 00:01:13,622
+La corriente en cada bobina interactúa con
+el campo de las demás.
+
+18
+00:01:14,133 --> 00:01:17,631
+Las fuerzas resultantes se transmiten al
+anillo central de soporte.
+
+19
+00:01:18,466 --> 00:01:21,146
+El sistema magnético presenta cinco
+períodos de campo.
+
+20
+00:01:21,604 --> 00:01:26,174
+Cada sector de 72 grados contiene diez
+bobinas no planas y cuatro planas.
+
+21
+00:01:26,966 --> 00:01:29,962
+Las 70 bobinas se distribuyen en siete
+familias.
+
+22
+00:01:30,441 --> 00:01:35,017
+En la configuración estudiada circula
+corriente por las cinco familias no planas.
+
+23
+00:01:35,495 --> 00:01:38,496
+Las dos familias planas permanecen sin
+corriente.
+
+24
+00:01:39,330 --> 00:01:43,103
+La ley de Biot y Savart permite calcular el
+campo de vacío a partir del trazado de los
+
+25
+00:01:43,103 --> 00:01:44,156
+conductores.
+
+26
+00:01:44,667 --> 00:01:48,532
+El producto vectorial determina la
+dirección de la contribución de cada
+
+27
+00:01:48,532 --> 00:01:49,838
+elemento de corriente.
+
+28
+00:01:50,633 --> 00:01:55,225
+Al representar cada bobina mediante 96
+segmentos rectos, se obtienen 6720
+
+29
+00:01:55,225 --> 00:01:56,735
+segmentos en total.
+
+30
+00:01:57,132 --> 00:02:01,704
+En el punto de referencia, el módulo del
+campo es de 2,492 teslas.
+
+31
+00:02:02,515 --> 00:02:07,204
+Una segunda integración con ocho
+subdivisiones por segmento modifica el
+
+32
+00:02:07,204 --> 00:02:09,185
+resultado en 0,218 militeslas.
+
+33
+00:02:09,793 --> 00:02:14,099
+Esta diferencia estima la sensibilidad a la
+cuadratura sobre la misma geometría de
+
+34
+00:02:14,099 --> 00:02:15,359
+filamentos.
+
+35
+00:02:16,330 --> 00:02:19,808
+En un corte meridiano, el contorno del
+plasma cambia de forma con el ángulo
+
+36
+00:02:19,808 --> 00:02:20,921
+toroidal.
+
+37
+00:02:21,432 --> 00:02:25,436
+El factor cinco en la fase de cada armónico
+de Fourier impone la periodicidad del
+
+38
+00:02:25,436 --> 00:02:26,622
+sistema magnético.
+
+39
+00:02:27,407 --> 00:02:32,263
+Los coeficientes de Fourier de la
+superficie de referencia delimitan un
+
+40
+00:02:32,263 --> 00:02:34,451
+volumen de 27,78 metros cúbicos.
+
+41
+00:02:34,832 --> 00:02:38,722
+El brillo se concentra en la periferia para
+representar la emisión visible del plasma
+
+42
+00:02:38,722 --> 00:02:39,820
+de borde.
+
+43
+00:02:40,201 --> 00:02:41,963
+Los colores son ilustrativos.
+
+44
+00:02:42,738 --> 00:02:47,544
+El trazado de líneas de campo integra el
+vector unitario tangente al campo de vacío.
+
+45
+00:02:48,123 --> 00:02:51,555
+Los filamentos luminosos ilustran la
+estructura del borde.
+
+46
+00:02:52,133 --> 00:02:55,391
+Su movimiento no procede de una simulación
+de turbulencia.
+
+47
+00:02:56,330 --> 00:03:00,528
+En la campaña de referencia, los blancos
+del divertor de islas son de carbono
+
+48
+00:03:00,528 --> 00:03:01,837
+reforzado con fibras.
+
+49
+00:03:02,348 --> 00:03:05,879
+Las protecciones térmicas emplean grafito y
+los paneles de pared son de acero
+
+50
+00:03:05,879 --> 00:03:06,980
+inoxidable.
+
+51
+00:03:07,775 --> 00:03:12,437
+El deflector vertical contiguo al divertor
+limita el paso de partículas neutras.
+
+52
+00:03:12,834 --> 00:03:17,300
+En la primera campaña con refrigeración
+activa se instalaron cuarenta piezas de
+
+53
+00:03:17,300 --> 00:03:21,483
+tungsteno puro o de aleación pesada en
+zonas concretas de los deflectores.
+
+54
+00:03:22,525 --> 00:03:27,170
+En el módulo dos se instaló tungsteno puro
+por las cargas térmicas previstas durante
+
+55
+00:03:27,170 --> 00:03:28,829
+la inyección de haces neutros.
+
+56
+00:03:29,709 --> 00:03:32,473
+El espesor de cinco milímetros es
+aproximado.
+
+57
+00:03:33,353 --> 00:03:34,981
+Los extremos son de grafito.
+
+58
+00:03:36,330 --> 00:03:41,780
+En el plano de simetría de la geometría de
+referencia, el origen se sitúa a 5,986
+
+59
+00:03:41,780 --> 00:03:43,394
+metros del eje vertical.
+
+60
+00:03:43,906 --> 00:03:47,415
+El contorno del plasma y el de la vasija se
+obtienen por separado.
+
+61
+00:03:48,200 --> 00:03:53,546
+La distancia radial hasta la vasija desnuda
+es de 479,2 milímetros.
+
+62
+00:03:53,927 --> 00:03:56,876
+Esta longitud fija la escala del vuelo
+ilustrado.
+
+63
+00:03:57,257 --> 00:04:00,916
+La posición exacta del deflector dentro de
+la máquina queda fuera de este cálculo
+
+64
+00:04:00,916 --> 00:04:02,000
+local.
+
+65
+00:04:02,868 --> 00:04:06,572
+En la cara de entrada comienza el modelo
+local del deflector.
+
+66
+00:04:07,293 --> 00:04:12,744
+Incluye tungsteno, grafito flexible, un
+disipador de aleación de cobre y un tubo de
+
+67
+00:04:12,744 --> 00:04:15,240
+acero inoxidable refrigerado por agua.
+
+68
+00:04:16,291 --> 00:04:19,472
+Un núcleo de deuterio y un núcleo de tritio
+se fusionan.
+
+69
+00:04:19,924 --> 00:04:22,778
+Se forman un núcleo de helio cuatro y un
+neutrón.
+
+70
+00:04:23,229 --> 00:04:26,478
+Se liberan unos 17,6 MeV.
+
+71
+00:04:27,260 --> 00:04:31,644
+En el centro de masas, los dos productos
+tienen momentos lineales de igual magnitud
+
+72
+00:04:31,644 --> 00:04:32,911
+y sentidos opuestos.
+
+73
+00:04:33,384 --> 00:04:38,200
+En la aproximación clásica, el producto más
+ligero recibe más energía cinética.
+
+74
+00:04:39,045 --> 00:04:45,712
+Si se desprecia la energía cinética inicial
+frente a la liberada, la partícula alfa
+
+75
+00:04:45,712 --> 00:04:47,640
+recibe unos 3,5 MeV.
+
+76
+00:04:48,178 --> 00:04:53,433
+Para el transporte se adopta una energía
+neutrónica de 14,1 MeV.
+
+77
+00:04:54,301 --> 00:04:56,373
+La carga eléctrica del neutrón es nula.
+
+78
+00:04:56,838 --> 00:05:00,798
+En ausencia de colisiones, su trayectoria
+en este modelo es rectilínea.
+
+79
+00:05:01,264 --> 00:05:04,612
+Las marcas de la escala radial están
+separadas por un centímetro.
+
+80
+00:05:05,358 --> 00:05:10,172
+OpenMC calcula un recorrido en vacío de
+479,2 milímetros.
+
+81
+00:05:10,569 --> 00:05:16,807
+A la velocidad relativista correspondiente
+a 14,1 MeV, el tiempo de vuelo es de 9,33
+
+82
+00:05:16,807 --> 00:05:18,589
+nanosegundos.
+
+83
+00:05:19,664 --> 00:05:23,622
+A la entrada del tungsteno comienza una
+historia independiente de Geant4 a
+
+84
+00:05:23,622 --> 00:05:24,906
+incidencia normal.
+
+85
+00:05:25,786 --> 00:05:30,392
+Tras 19,25 picosegundos, el neutrón se
+dispersa y un núcleo de tungsteno
+
+86
+00:05:30,392 --> 00:05:31,928
+retrocede.
+
+87
+00:05:33,494 --> 00:05:37,747
+En Geant4 se lanzaron doscientos mil
+neutrones sobre cinco milímetros de
+
+88
+00:05:37,747 --> 00:05:39,519
+tungsteno a incidencia normal.
+
+89
+00:05:40,284 --> 00:05:45,619
+Se registraron 30374 primeras
+interacciones, el 15,19 por ciento de los
+
+90
+00:05:45,619 --> 00:05:47,423
+casos.
+
+91
+00:05:48,485 --> 00:05:52,818
+En una placa homogénea, la probabilidad de
+atravesar el espesor sin colisión disminuye
+
+92
+00:05:52,818 --> 00:05:54,026
+exponencialmente.
+
+93
+00:05:54,423 --> 00:05:57,930
+El parámetro que determina la atenuación
+del haz directo es la sección eficaz
+
+94
+00:05:57,930 --> 00:05:59,023
+macroscópica total.
+
+95
+00:05:59,750 --> 00:06:04,176
+La fracción simulada sin colisión da una
+sección eficaz macroscópica de 0,329 por
+
+96
+00:06:04,176 --> 00:06:05,488
+centímetro.
+
+97
+00:06:05,965 --> 00:06:11,497
+En 16097 primeras colisiones elásticas se
+identificó el ion de retroceso.
+
+98
+00:06:12,424 --> 00:06:16,705
+En una colisión elástica frontal, la
+transferencia de energía es máxima.
+
+99
+00:06:17,362 --> 00:06:24,417
+Para una razón de masas de 184 entre el
+núcleo y el neutrón, la estimación clásica
+
+100
+00:06:24,417 --> 00:06:26,483
+es de unos 303 keV.
+
+101
+00:06:27,467 --> 00:06:32,319
+La mediana de la energía de retroceso es de
+4,23 keV.
+
+102
+00:06:32,771 --> 00:06:35,342
+Geant4 distingue los isótopos del
+tungsteno.
+
+103
+00:06:35,793 --> 00:06:40,801
+La distribución llega a unos 311 keV, por
+encima de la estimación para una sola razón
+
+104
+00:06:40,801 --> 00:06:42,215
+de masas.
+
+105
+00:06:43,871 --> 00:06:48,630
+Se eligió por separado un caso de retroceso
+cercano a dos keV.
+
+106
+00:06:49,510 --> 00:06:53,568
+Para repetirlo en la placa de cinco
+milímetros se recuperó el estado del
+
+107
+00:06:53,568 --> 00:06:55,372
+generador de números aleatorios.
+
+108
+00:06:58,389 --> 00:07:05,970
+En el suceso 67335, el neutrón choca con un
+núcleo de tungsteno 183.
+
+109
+00:07:06,572 --> 00:07:11,492
+La colisión ocurre a 989 micrómetros de
+profundidad, en el primer milímetro del
+
+110
+00:07:11,492 --> 00:07:12,986
+metal.
+
+111
+00:07:13,850 --> 00:07:16,535
+El neutrón se desvía 9,16 grados.
+
+112
+00:07:16,890 --> 00:07:23,871
+El átomo primario de retroceso recibe
+1997,5 eV y sale a 85,4 grados de la
+
+113
+00:07:23,871 --> 00:07:26,135
+normal.
+
+114
+00:07:26,490 --> 00:07:29,408
+Las componentes transversales de los
+momentos se compensan.
+
+115
+00:07:30,089 --> 00:07:35,498
+El átomo de tungsteno que recibe el impacto
+es el átomo primario de retroceso, o PKA.
+
+116
+00:07:35,973 --> 00:07:40,271
+Tras descontar las pérdidas electrónicas,
+LAMMPS calcula la transferencia de energía
+
+117
+00:07:40,271 --> 00:07:41,499
+a sus vecinos.
+
+118
+00:07:42,330 --> 00:07:46,077
+El ion de retroceso pierde energía por
+excitación electrónica y por colisiones con
+
+119
+00:07:46,077 --> 00:07:47,173
+otros núcleos.
+
+120
+00:07:47,685 --> 00:07:51,668
+La partición de Lindhard, en la
+aproximación de Robinson, permite estimar
+
+121
+00:07:51,668 --> 00:07:54,015
+la energía disponible para desplazamientos.
+
+122
+00:07:54,851 --> 00:07:58,566
+La energía reducida incorpora la escala de
+apantallamiento de la interacción entre los
+
+123
+00:07:58,566 --> 00:07:59,603
+núcleos.
+
+124
+00:08:00,062 --> 00:08:03,873
+En este caso, tanto el proyectil como los
+átomos del blanco son de tungsteno.
+
+125
+00:08:04,599 --> 00:08:10,196
+De la energía de retroceso, unos 315 eV se
+destinan a excitación electrónica.
+
+126
+00:08:10,571 --> 00:08:15,664
+Los 1682 eV restantes constituyen la
+energía de daño.
+
+127
+00:08:16,038 --> 00:08:20,127
+Con ella se fija la velocidad inicial en 42
+kilómetros por segundo.
+
+128
+00:08:20,502 --> 00:08:23,605
+Durante la cascada se omite el frenado
+electrónico adicional.
+
+129
+00:08:24,300 --> 00:08:28,397
+En el tungsteno, la celda cúbica
+convencional tiene un átomo en el centro y
+
+130
+00:08:28,397 --> 00:08:29,708
+ocho en los vértices.
+
+131
+00:08:30,173 --> 00:08:32,280
+Cada vértice pertenece a ocho celdas.
+
+132
+00:08:32,746 --> 00:08:35,151
+La contribución neta es de dos átomos por
+celda.
+
+133
+00:08:36,514 --> 00:08:41,779
+La caja periódica tiene 28 celdas por lado
+y 43904 átomos.
+
+134
+00:08:42,659 --> 00:08:45,810
+Cada arista mide 8,863 nanómetros.
+
+135
+00:08:47,545 --> 00:08:52,617
+Tras equilibrar el cristal a 300 K, se
+asigna al átomo central la velocidad
+
+136
+00:08:52,617 --> 00:08:54,240
+inicial del retroceso.
+
+137
+00:08:54,719 --> 00:08:59,136
+Se conserva la dirección obtenida con
+Geant4 y se emplea la masa atómica media
+
+138
+00:08:59,136 --> 00:09:00,495
+del tungsteno natural.
+
+139
+00:09:01,330 --> 00:09:06,058
+En el potencial de átomo embebido, la
+energía de inserción depende de la densidad
+
+140
+00:09:06,058 --> 00:09:08,568
+electrónica local aportada por los vecinos.
+
+141
+00:09:09,080 --> 00:09:13,224
+El segundo término de la energía representa
+la interacción entre pares de átomos.
+
+142
+00:09:14,019 --> 00:09:18,712
+La fuerza sobre cada átomo es el gradiente
+de la energía potencial con signo negativo.
+
+143
+00:09:19,108 --> 00:09:23,608
+Durante la cascada, LAMMPS ajusta el paso
+de integración para limitar el avance
+
+144
+00:09:23,608 --> 00:09:25,601
+estimado a 2,5 picómetros por paso.
+
+145
+00:09:27,182 --> 00:09:31,708
+Un termostato de Langevin actúa sobre el
+grupo inicial de átomos de la periferia.
+
+146
+00:09:32,588 --> 00:09:35,938
+El núcleo intercambia energía con esos
+átomos a través de las fuerzas
+
+147
+00:09:35,938 --> 00:09:37,103
+interatómicas.
+
+148
+00:09:39,545 --> 00:09:42,524
+El círculo sigue al átomo primario de
+retroceso.
+
+149
+00:09:43,368 --> 00:09:48,481
+Al cambiar de dirección, este átomo
+transfiere energía cinética a sus vecinos.
+
+150
+00:09:50,026 --> 00:09:54,082
+Algunos átomos de retroceso secundarios
+adquieren suficiente energía para desplazar
+
+151
+00:09:54,082 --> 00:09:55,255
+a otros.
+
+152
+00:09:56,135 --> 00:09:59,696
+La cascada se extiende mientras se frena el
+átomo primario.
+
+153
+00:10:01,252 --> 00:10:04,926
+En una secuencia de reemplazos, cada átomo
+ocupa el sitio que acaba de abandonar el
+
+154
+00:10:04,926 --> 00:10:05,989
+siguiente.
+
+155
+00:10:06,744 --> 00:10:10,932
+Los sitios intermedios conservan su
+ocupación, aunque los átomos que los ocupan
+
+156
+00:10:10,932 --> 00:10:12,204
+hayan cambiado.
+
+157
+00:10:14,014 --> 00:10:18,401
+La celda de Wigner y Seitz contiene los
+puntos más próximos a un sitio de la red.
+
+158
+00:10:19,281 --> 00:10:23,422
+La línea discontinua representa la frontera
+entre dos celdas en esta proyección.
+
+159
+00:10:26,038 --> 00:10:30,125
+Unos cuatro femtosegundos después del
+impulso, el átomo de color ámbar entra en
+
+160
+00:10:30,125 --> 00:10:31,367
+una celda ya ocupada.
+
+161
+00:10:32,247 --> 00:10:34,932
+La celda que deja vacía identifica una
+vacancia.
+
+162
+00:10:37,681 --> 00:10:40,364
+Dos átomos de tungsteno comparten ahora una
+celda.
+
+163
+00:10:41,244 --> 00:10:45,164
+Contamos un átomo autointersticial, cuya
+sigla en inglés es SIA.
+
+164
+00:10:46,044 --> 00:10:49,328
+Una vacancia y un autointersticial forman
+un par de Frenkel.
+
+165
+00:10:52,316 --> 00:10:56,331
+Los círculos señalan vacancias y los
+rombos, celdas con autointersticiales.
+
+166
+00:10:56,820 --> 00:11:00,024
+Tres átomos en una celda cuentan como dos
+autointersticiales.
+
+167
+00:11:00,513 --> 00:11:04,138
+La curva abarca los 43904 sitios.
+
+168
+00:11:05,033 --> 00:11:10,706
+El máximo registrado es de 31 pares de
+Frenkel a los 185 femtosegundos.
+
+169
+00:11:11,294 --> 00:11:16,043
+En la fase balística, un átomo puede cruzar
+varias veces la frontera entre celdas.
+
+170
+00:11:17,843 --> 00:11:20,216
+Durante el enfriamiento quedan tres pares.
+
+171
+00:11:21,096 --> 00:11:23,776
+La disminución de 28 pares es un balance
+neto.
+
+172
+00:11:24,656 --> 00:11:28,025
+Mientras unos defectos se recombinan,
+pueden formarse otros.
+
+173
+00:11:31,180 --> 00:11:35,434
+En otra zona de la misma cascada, la celda
+A contiene dos átomos de tungsteno y la
+
+174
+00:11:35,434 --> 00:11:36,679
+celda B está vacía.
+
+175
+00:11:37,559 --> 00:11:39,962
+Hay un autointersticial y una vacancia.
+
+176
+00:11:42,624 --> 00:11:45,897
+El átomo 33014 ocupa la vacancia.
+
+177
+00:11:46,355 --> 00:11:47,955
+Queda un átomo en cada celda.
+
+178
+00:11:48,413 --> 00:11:50,890
+Se ha producido una recombinación local.
+
+179
+00:11:52,553 --> 00:11:57,832
+Al guardar cada cuatro pasos, el cruce
+quedaba acotado a 3,343 femtosegundos.
+
+180
+00:11:58,712 --> 00:12:03,530
+Al registrar cada paso de integración de
+LAMMPS, el intervalo se reduce a 0,836
+
+181
+00:12:03,530 --> 00:12:04,994
+femtosegundos.
+
+182
+00:12:07,306 --> 00:12:12,345
+A los 10,392 picosegundos hay tres
+vacancias y tres autointersticiales.
+
+183
+00:12:12,819 --> 00:12:17,554
+El número residual de pares de Frenkel
+equivale al 9,7 por ciento del máximo
+
+184
+00:12:17,554 --> 00:12:19,050
+registrado.
+
+185
+00:12:19,805 --> 00:12:24,141
+En una simulación de control a la misma
+temperatura, sin retroceso inicial, el
+
+186
+00:12:24,141 --> 00:12:25,476
+recuento final es cero.
+
+187
+00:12:25,872 --> 00:12:30,330
+Para estimar la dispersión entre cascadas
+se requieren otras orientaciones y
+
+188
+00:12:30,330 --> 00:12:32,149
+condiciones térmicas iniciales.
+
+189
+00:12:32,879 --> 00:12:38,003
+A tiempos mayores, los defectos pueden
+migrar, agruparse o alcanzar sumideros como
+
+190
+00:12:38,003 --> 00:12:40,065
+dislocaciones y límites de grano.
+
+191
+00:12:40,548 --> 00:12:45,491
+La población residual calculada aquí es una
+condición inicial para esos procesos.
+
+192
+00:12:46,593 --> 00:12:52,191
+El modelo de Norgett, Robinson y Torrens, o
+NRT, predice el número de desplazamientos a
+
+193
+00:12:52,191 --> 00:12:54,057
+partir de la energía de daño.
+
+194
+00:12:54,937 --> 00:12:59,165
+La energía umbral de desplazamiento depende
+de la dirección del retroceso.
+
+195
+00:13:00,378 --> 00:13:05,137
+La función NRT aproxima la dependencia
+direccional mediante un umbral efectivo.
+
+196
+00:13:05,518 --> 00:13:08,371
+Por debajo del umbral asigna cero
+desplazamientos.
+
+197
+00:13:08,752 --> 00:13:12,973
+A continuación asigna uno, hasta alcanzar
+el inicio de la rama lineal.
+
+198
+00:13:14,098 --> 00:13:19,236
+En el ajuste de Nordlund para tungsteno se
+adopta un umbral de 70 eV.
+
+199
+00:13:20,116 --> 00:13:24,563
+La rama lineal comienza en 175 eV.
+
+200
+00:13:25,443 --> 00:13:30,820
+El cociente entre la energía de daño y ese
+valor da 9,61 desplazamientos.
+
+201
+00:13:32,415 --> 00:13:36,648
+Durante el enfriamiento inicial de la
+cascada se recombinan vacancias y
+
+202
+00:13:36,648 --> 00:13:38,079
+autointersticiales.
+
+203
+00:13:38,721 --> 00:13:43,735
+El modelo arc-dpa corrige la predicción de
+NRT por esta recombinación atérmica.
+
+204
+00:13:44,668 --> 00:13:48,419
+En la rama lineal, el número de
+desplazamientos NRT se multiplica por una
+
+205
+00:13:48,419 --> 00:13:49,652
+eficiencia.
+
+206
+00:13:50,048 --> 00:13:55,029
+Para el tungsteno, el exponente es menos
+0,56 y la eficiencia tiende a 0,12 al
+
+207
+00:13:55,029 --> 00:13:56,561
+aumentar la energía.
+
+208
+00:13:57,423 --> 00:14:03,934
+Para este retroceso, el modelo corregido
+predice una media de 3,54 pares de Frenkel.
+
+209
+00:14:04,620 --> 00:14:06,938
+La trayectoria de LAMMPS termina con tres.
+
+210
+00:14:07,625 --> 00:14:11,276
+Para contrastar esa media hace falta un
+conjunto de cascadas.
+
+211
+00:14:12,330 --> 00:14:17,615
+El promedio sobre el espectro requiere
+aplicar la partición de energía a cada uno
+
+212
+00:14:17,615 --> 00:14:19,181
+de los 16097 retrocesos.
+
+213
+00:14:19,693 --> 00:14:25,044
+Para cada energía de daño se evalúan ambas
+funciones con el mismo umbral de 70 eV.
+
+214
+00:14:26,037 --> 00:14:33,148
+Por cada retroceso seleccionado, NRT
+predice en promedio 93,50 desplazamientos y
+
+215
+00:14:33,148 --> 00:14:35,281
+arc-dpa, 15,93.
+
+216
+00:14:35,984 --> 00:14:40,542
+Evaluar este último modelo a la energía de
+daño media da 17,70.
+
+217
+00:14:41,668 --> 00:14:44,004
+La respuesta corregida es no lineal.
+
+218
+00:14:44,601 --> 00:14:49,331
+Invertir el orden de las operaciones
+sobrestima la media en un 11,1 por ciento.
+
+219
+00:14:49,928 --> 00:14:54,370
+Esta muestra solo incluye primeras
+colisiones elásticas a incidencia normal.
+
+220
+00:14:55,293 --> 00:14:57,250
+Se muestran tres curvas acumuladas.
+
+221
+00:14:57,704 --> 00:14:59,070
+Una cuenta los sucesos.
+
+222
+00:14:59,524 --> 00:15:04,784
+Las otras dos ponderan cada retroceso por
+los desplazamientos que predicen los
+
+223
+00:15:04,784 --> 00:15:06,403
+modelos NRT y arc-dpa.
+
+224
+00:15:07,137 --> 00:15:12,718
+Los retrocesos con energías superiores a
+100 keV representan el 6,52 por ciento de
+
+225
+00:15:12,718 --> 00:15:14,351
+la muestra.
+
+226
+00:15:14,747 --> 00:15:20,591
+Esos mismos sucesos aportan el 48,06 por
+ciento de los desplazamientos NRT.
+
+227
+00:15:21,407 --> 00:15:25,766
+Con la corrección por recombinación
+atérmica, su contribución se reduce al
+
+228
+00:15:25,766 --> 00:15:27,180
+40,14 por ciento.
+
+229
+00:15:27,795 --> 00:15:32,809
+El peso de estos sucesos explica la
+sensibilidad de la media al muestreo de la
+
+230
+00:15:32,809 --> 00:15:34,351
+región de alta energía.
+
+231
+00:15:35,453 --> 00:15:37,856
+Cada cascada parte de la configuración
+anterior.
+
+232
+00:15:38,557 --> 00:15:41,682
+Se aplican cuatro impulsos en la misma
+región de la caja.
+
+233
+00:15:42,382 --> 00:15:45,774
+Esta secuencia fuerza el solapamiento de
+las zonas dañadas.
+
+234
+00:15:46,794 --> 00:15:49,394
+Después del primer impulso quedan tres
+pares de Frenkel.
+
+235
+00:15:49,830 --> 00:15:53,014
+Después del segundo quedan cinco y tras el
+tercero se cuentan diez.
+
+236
+00:15:53,450 --> 00:15:57,811
+La cuarta cascada alcanza un máximo de 37
+pares y termina de nuevo con diez.
+
+237
+00:15:58,611 --> 00:16:03,244
+La igualdad de los dos últimos recuentos es
+compatible con la creación y la
+
+238
+00:16:03,244 --> 00:16:05,530
+aniquilación simultáneas de defectos.
+
+239
+00:16:06,058 --> 00:16:09,021
+El solapamiento se impuso para estudiar esa
+interacción.
+
+240
+00:16:09,549 --> 00:16:12,443
+Los intervalos entre impulsos son
+artificiales.
+
+241
+00:16:13,330 --> 00:16:17,515
+Para estimar el cambio de volumen, se
+minimiza la energía de cada configuración a
+
+242
+00:16:17,515 --> 00:16:18,754
+presión externa nula.
+
+243
+00:16:19,266 --> 00:16:23,828
+El volumen de referencia corresponde a un
+cristal sin irradiar, relajado mediante el
+
+244
+00:16:23,828 --> 00:16:25,132
+mismo procedimiento.
+
+245
+00:16:25,927 --> 00:16:30,583
+Después del cuarto impulso, el incremento
+relativo de volumen es de 229,5 partes por
+
+246
+00:16:30,583 --> 00:16:31,913
+millón.
+
+247
+00:16:32,310 --> 00:16:36,402
+Esta magnitud expresa la diferencia entre
+dos configuraciones microscópicas
+
+248
+00:16:36,402 --> 00:16:37,711
+minimizadas.
+
+249
+00:16:38,435 --> 00:16:43,034
+El hinchamiento macroscópico depende, entre
+otros factores, de la nucleación y el
+
+250
+00:16:43,034 --> 00:16:44,454
+crecimiento de cavidades.
+
+251
+00:16:44,927 --> 00:16:49,726
+Para predecirlo hacen falta la temperatura
+de operación, la retención de gases y la
+
+252
+00:16:49,726 --> 00:16:52,501
+evolución de los defectos durante la
+exposición.
+
+253
+00:16:53,299 --> 00:16:56,863
+La comparación de materiales requiere
+especificar la exposición.
+
+254
+00:16:57,326 --> 00:17:01,649
+Como referencia de ingeniería se adopta una
+carga neutrónica incidente de un megavatio
+
+255
+00:17:01,649 --> 00:17:02,855
+por metro cuadrado.
+
+256
+00:17:03,318 --> 00:17:07,093
+Es una condición impuesta al modelo y ajena
+al régimen de operación del Wendelstein
+
+257
+00:17:07,093 --> 00:17:08,185
+7-X.
+
+258
+00:17:09,011 --> 00:17:13,712
+La potencia por unidad de área dividida
+entre la energía del neutrón da una
+
+259
+00:17:13,712 --> 00:17:18,664
+densidad de corriente de 4,43 por diez
+elevado a trece neutrones por centímetro
+
+260
+00:17:18,664 --> 00:17:20,169
+cuadrado y segundo.
+
+261
+00:17:21,337 --> 00:17:27,334
+Al integrar esa densidad de corriente
+durante 365 días se obtienen 1,396 por diez
+
+262
+00:17:27,334 --> 00:17:32,146
+elevado a veintiuno neutrones incidentes
+por centímetro cuadrado.
+
+263
+00:17:33,026 --> 00:17:35,993
+Se cuentan las entradas por la superficie
+frontal.
+
+264
+00:17:38,094 --> 00:17:42,337
+Para cada tramo de trayectoria, OpenMC
+multiplica la longitud recorrida por el
+
+265
+00:17:42,337 --> 00:17:46,743
+peso del neutrón y por la sección eficaz
+macroscópica de producción de energía de
+
+266
+00:17:46,743 --> 00:17:48,048
+daño.
+
+267
+00:17:50,089 --> 00:17:54,995
+La respuesta MT 444 de la biblioteca ya
+incluye la partición entre pérdidas
+
+268
+00:17:54,995 --> 00:17:57,023
+electrónicas y energía de daño.
+
+269
+00:17:57,420 --> 00:18:00,975
+Una segunda aplicación de la partición de
+Lindhard descontaría dos veces las pérdidas
+
+270
+00:18:00,975 --> 00:18:01,979
+electrónicas.
+
+271
+00:18:02,723 --> 00:18:06,730
+En la sección del deflector se simularon un
+millón doscientas mil historias de
+
+272
+00:18:06,730 --> 00:18:08,425
+neutrones con incidencia angular.
+
+273
+00:18:08,929 --> 00:18:16,209
+La energía de daño media en el tungsteno es
+de 5297 eV por neutrón incidente, incluidas
+
+274
+00:18:16,209 --> 00:18:18,469
+las historias sin colisión.
+
+275
+00:18:19,330 --> 00:18:23,552
+La densidad atómica del tungsteno se
+obtiene multiplicando su densidad másica
+
+276
+00:18:23,552 --> 00:18:26,842
+por la constante de Avogadro y dividiendo
+por la masa molar.
+
+277
+00:18:27,353 --> 00:18:31,141
+El producto de la densidad atómica por el
+espesor da el número de átomos por unidad
+
+278
+00:18:31,141 --> 00:18:32,236
+de área.
+
+279
+00:18:33,106 --> 00:18:39,104
+Para convertir la energía de daño integrada
+en dosis de desplazamiento NRT se usa un
+
+280
+00:18:39,104 --> 00:18:40,817
+umbral de 90 eV.
+
+281
+00:18:41,330 --> 00:18:47,456
+En la comparación anterior de retrocesos
+individuales se usaron 70 eV tanto en NRT
+
+282
+00:18:47,456 --> 00:18:49,249
+como en arc-dpa.
+
+283
+00:18:50,098 --> 00:18:55,237
+En el año de referencia la dosis media es
+de 1,040 desplazamientos por átomo,
+
+284
+00:18:55,237 --> 00:18:56,839
+abreviado dpa.
+
+285
+00:18:57,318 --> 00:19:01,951
+Un mismo átomo puede desplazarse varias
+veces y las vacancias pueden recombinarse
+
+286
+00:19:01,951 --> 00:19:03,495
+con los autointersticiales.
+
+287
+00:19:04,479 --> 00:19:09,897
+A igual densidad de corriente neutrónica
+incidente, la dosis NRT media para
+
+288
+00:19:09,897 --> 00:19:13,943
+incidencia normal es de 0,659
+desplazamientos por átomo.
+
+289
+00:19:14,981 --> 00:19:19,327
+Para una intensidad isotrópica en el
+hemisferio incidente, la probabilidad de
+
+290
+00:19:19,327 --> 00:19:21,810
+cruce incluye la proyección sobre la
+normal.
+
+291
+00:19:22,206 --> 00:19:26,348
+La densidad de probabilidad del coseno del
+ángulo polar es dos veces ese coseno.
+
+292
+00:19:27,060 --> 00:19:31,421
+En una lámina infinita sin colisiones, la
+longitud media de trayectoria sería el
+
+293
+00:19:31,421 --> 00:19:32,730
+doble del espesor.
+
+294
+00:19:33,184 --> 00:19:37,067
+En la probeta finita, la razón de dosis es
+de 1,58.
+
+295
+00:19:37,522 --> 00:19:42,521
+Influyen las fugas laterales, la dispersión
+y el retorno desde otras capas.
+
+296
+00:19:43,308 --> 00:19:46,768
+Se divide el espesor en veinte intervalos
+de un cuarto de milímetro.
+
+297
+00:19:47,245 --> 00:19:53,362
+La dosis NRT media baja de 1,28 a 0,86
+desplazamientos por átomo entre el primero
+
+298
+00:19:53,362 --> 00:19:55,174
+y el último.
+
+299
+00:19:55,959 --> 00:19:58,565
+Cada franja se subdivide en 24 columnas.
+
+300
+00:19:59,002 --> 00:20:02,398
+La proyección integra los diez centímetros
+de longitud del tubo.
+
+301
+00:20:02,835 --> 00:20:06,543
+La probabilidad de fuga lateral aumenta
+cerca de los bordes de la pieza.
+
+302
+00:20:07,424 --> 00:20:12,762
+La suma de las energías de daño en las 480
+celdas coincide con el resultado integral.
+
+303
+00:20:13,415 --> 00:20:18,479
+Puesto que todas las celdas contienen el
+mismo número de átomos, la media aritmética
+
+304
+00:20:18,479 --> 00:20:21,312
+de las dosis locales reproduce la dosis
+global.
+
+305
+00:20:22,676 --> 00:20:25,440
+El espesor de cinco milímetros es
+aproximado.
+
+306
+00:20:26,320 --> 00:20:31,117
+Repetimos el cálculo con cuatro y seis
+milímetros para medir la sensibilidad del
+
+307
+00:20:31,117 --> 00:20:32,616
+resultado a esa elección.
+
+308
+00:20:33,974 --> 00:20:39,368
+Entre cuatro y seis milímetros la energía
+de daño aumenta de 4,37 a 6,17 keV por
+
+309
+00:20:39,368 --> 00:20:40,986
+neutrón.
+
+310
+00:20:41,382 --> 00:20:44,915
+En ese mismo intervalo, el número de átomos
+aumenta en un cincuenta por ciento.
+
+311
+00:20:45,653 --> 00:20:51,378
+La dosis media disminuye de 1,073 a 1,009
+desplazamientos por átomo.
+
+312
+00:20:51,873 --> 00:20:56,943
+La selección de un espesor para servicio
+exigiría estudiar también los esfuerzos
+
+313
+00:20:56,943 --> 00:20:59,479
+térmicos y el desgaste de la superficie.
+
+314
+00:21:00,330 --> 00:21:05,233
+La vista en despiece representa una fila
+del deflector vertical con cuatro piezas
+
+315
+00:21:05,233 --> 00:21:08,441
+metálicas centrales y dos de grafito en los
+extremos.
+
+316
+00:21:08,952 --> 00:21:12,822
+El cálculo de transporte se restringe a una
+sección con una sola pieza.
+
+317
+00:21:13,617 --> 00:21:17,648
+El modelo incluye cinco milímetros de
+tungsteno, una interfaz de grafito
+
+318
+00:21:17,648 --> 00:21:22,519
+flexible, un disipador de cobre con cromo y
+circonio, y un tubo de acero inoxidable con
+
+319
+00:21:22,519 --> 00:21:23,863
+agua.
+
+320
+00:21:24,259 --> 00:21:27,001
+El tubo tiene doce milímetros de diámetro
+exterior.
+
+321
+00:21:27,727 --> 00:21:31,637
+El diseño publicado de los deflectores de
+grafito sirve de referencia para el
+
+322
+00:21:31,637 --> 00:21:32,856
+disipador y el tubo.
+
+323
+00:21:33,333 --> 00:21:37,903
+La interfaz de un milímetro bajo el
+tungsteno, el ancho de la sección y el
+
+324
+00:21:37,903 --> 00:21:40,497
+encaje del tubo son hipótesis geométricas.
+
+325
+00:21:41,329 --> 00:21:46,097
+La respuesta de calentamiento local estima
+la energía depositada en cada material.
+
+326
+00:21:46,606 --> 00:21:50,247
+En esta aproximación se atribuye la energía
+de los fotones secundarios al lugar de
+
+327
+00:21:50,247 --> 00:21:51,312
+emisión.
+
+328
+00:21:52,111 --> 00:21:56,380
+El producto de la energía depositada por
+neutrón y la densidad de corriente da la
+
+329
+00:21:56,380 --> 00:21:57,751
+potencia por área frontal.
+
+330
+00:21:58,157 --> 00:22:03,167
+La potencia volumétrica se obtiene al
+dividir la potencia total entre el volumen.
+
+331
+00:22:03,930 --> 00:22:09,790
+La suma del calentamiento local equivale a
+91,1 kilovatios por metro cuadrado de área
+
+332
+00:22:09,790 --> 00:22:11,444
+frontal.
+
+333
+00:22:11,962 --> 00:22:17,011
+Este resultado depende del volumen de cada
+material y de la aproximación de depósito
+
+334
+00:22:17,011 --> 00:22:18,454
+local de los fotones.
+
+335
+00:22:19,330 --> 00:22:23,693
+La pieza de tungsteno del deflector recibe
+partículas y radiación del plasma.
+
+336
+00:22:24,204 --> 00:22:28,889
+El cálculo que se presenta a continuación
+aísla el calentamiento de origen nuclear
+
+337
+00:22:28,889 --> 00:22:31,574
+para la fuente hipotética de deuterio y
+tritio.
+
+338
+00:22:32,369 --> 00:22:38,398
+Los cinco milímetros de tungsteno absorben
+37,53 kilovatios por metro cuadrado.
+
+339
+00:22:38,794 --> 00:22:43,533
+Al dividir esta potencia superficial por el
+espesor se obtienen 7,51 megavatios por
+
+340
+00:22:43,533 --> 00:22:44,903
+metro cúbico.
+
+341
+00:22:45,900 --> 00:22:52,052
+En un año, por cada millón de átomos de
+tungsteno se producen 5,72 protones y 1,93
+
+342
+00:22:52,052 --> 00:22:53,853
+partículas alfa.
+
+343
+00:22:54,733 --> 00:22:59,056
+El transporte y el atrapamiento de los
+gases determinan la fracción retenida.
+
+344
+00:23:00,300 --> 00:23:03,955
+El disipador de once milímetros está
+fabricado con una aleación de cobre, cromo
+
+345
+00:23:03,955 --> 00:23:05,065
+y circonio.
+
+346
+00:23:05,530 --> 00:23:08,438
+El cobre facilita la conducción térmica
+hasta el tubo.
+
+347
+00:23:08,903 --> 00:23:13,101
+El cromo y el circonio contribuyen al
+endurecimiento por precipitación.
+
+348
+00:23:13,847 --> 00:23:20,283
+La energía de daño en este volumen alcanza
+22,38 keV por neutrón incidente.
+
+349
+00:23:20,680 --> 00:23:26,117
+El calentamiento local equivale a 43,70
+kilovatios por metro cuadrado de superficie
+
+350
+00:23:26,117 --> 00:23:27,689
+frontal.
+
+351
+00:23:28,417 --> 00:23:32,765
+Esta aleación contiene tres elementos con
+distintas respuestas al desplazamiento.
+
+352
+00:23:33,245 --> 00:23:37,516
+Para convertir la energía de daño en una
+dosis de la aleación se requiere un
+
+353
+00:23:37,516 --> 00:23:40,495
+criterio explícito para los umbrales de
+cada especie.
+
+354
+00:23:41,812 --> 00:23:46,272
+El tubo de acero inoxidable tiene una pared
+de un milímetro y diez milímetros de
+
+355
+00:23:46,272 --> 00:23:47,610
+diámetro interior.
+
+356
+00:23:48,490 --> 00:23:50,944
+El canal de agua sigue el eje del tubo.
+
+357
+00:23:52,525 --> 00:23:57,211
+En el agua, la dispersión elástica
+representa el 91,39 por ciento de las
+
+358
+00:23:57,211 --> 00:23:58,773
+interacciones.
+
+359
+00:23:59,170 --> 00:24:03,778
+La similitud entre las masas del protón y
+del neutrón favorece la transferencia de
+
+360
+00:24:03,778 --> 00:24:05,464
+energía durante la moderación.
+
+361
+00:24:06,174 --> 00:24:11,717
+El calentamiento equivale a 3,18 kilovatios
+por metro cuadrado en el acero y a 5,04 en
+
+362
+00:24:11,717 --> 00:24:13,264
+el agua.
+
+363
+00:24:13,716 --> 00:24:17,193
+Ambas potencias se refieren al área frontal
+del modelo.
+
+364
+00:24:17,645 --> 00:24:22,523
+La temperatura de salida requiere además el
+caudal y las condiciones de entrada.
+
+365
+00:24:23,330 --> 00:24:27,682
+La configuración convencional del deflector
+emplea baldosas de grafito de grano fino.
+
+366
+00:24:28,194 --> 00:24:32,268
+Para comparar ambas superficies se
+sustituye el tungsteno por ocho milímetros
+
+367
+00:24:32,268 --> 00:24:35,919
+de grafito, dentro del intervalo publicado
+de seis a diez milímetros.
+
+368
+00:24:36,766 --> 00:24:39,740
+La interfaz y el sistema de refrigeración
+se mantienen.
+
+369
+00:24:40,217 --> 00:24:45,951
+A igual densidad de corriente neutrónica
+incidente, el calentamiento por área
+
+370
+00:24:45,951 --> 00:24:50,642
+frontal disminuye de 91,1 a 79,1 kilovatios
+por metro cuadrado.
+
+371
+00:24:51,518 --> 00:24:56,314
+Los espesores y las densidades atómicas
+difieren entre ambas piezas.
+
+372
+00:24:56,890 --> 00:24:59,959
+El resultado caracteriza dos
+configuraciones del deflector.
+
+373
+00:25:00,536 --> 00:25:04,238
+Para aislar la dependencia con la
+composición habría que controlar también la
+
+374
+00:25:04,238 --> 00:25:05,392
+geometría.
+
+375
+00:25:06,563 --> 00:25:12,417
+En una de las ramas de la fusión de dos
+núcleos de deuterio se producen un núcleo
+
+376
+00:25:12,417 --> 00:25:15,598
+de helio tres y un neutrón de unos
+2,45 MeV.
+
+377
+00:25:16,469 --> 00:25:18,689
+Es la segunda energía de referencia.
+
+378
+00:25:19,869 --> 00:25:25,965
+Con igual número de neutrones incidentes
+por área, la energía de daño en tungsteno
+
+379
+00:25:25,965 --> 00:25:28,641
+baja de 5,30 a 2,76 keV por neutrón.
+
+380
+00:25:29,046 --> 00:25:34,817
+La dosis NRT pasa de 1,040 a 0,541
+desplazamientos por átomo.
+
+381
+00:25:35,657 --> 00:25:39,877
+A igual densidad de corriente, la menor
+energía del neutrón reduce la potencia
+
+382
+00:25:39,877 --> 00:25:41,175
+incidente.
+
+383
+00:25:41,814 --> 00:25:46,666
+Para estimar una exposición real se
+necesita la producción y la distribución
+
+384
+00:25:46,666 --> 00:25:48,326
+espacial de los neutrones.
+
+385
+00:25:49,330 --> 00:25:52,186
+El espectro se ha dividido en ochenta
+grupos de energía.
+
+386
+00:25:52,698 --> 00:25:58,327
+Los dos grupos superiores abarcan desde
+13,07 hasta 20 MeV e incluyen la energía de
+
+387
+00:25:58,327 --> 00:26:01,175
+emisión de la fuente de deuterio y tritio.
+
+388
+00:26:01,970 --> 00:26:07,696
+En tungsteno, estos dos grupos representan
+el 77,5 por ciento del flujo escalar y el
+
+389
+00:26:07,696 --> 00:26:10,150
+90 por ciento de la energía de daño.
+
+390
+00:26:10,547 --> 00:26:17,472
+En el disipador, las fracciones respectivas
+son del 71,5 y del 89,6 por ciento.
+
+391
+00:26:18,326 --> 00:26:22,761
+La diferencia entre ambas fracciones
+refleja la dependencia energética de la
+
+392
+00:26:22,761 --> 00:26:24,162
+sección eficaz de daño.
+
+393
+00:26:24,836 --> 00:26:29,157
+El cálculo de desplazamientos requiere
+ponderar el espectro neutrónico con la
+
+394
+00:26:29,157 --> 00:26:31,289
+respuesta específica de cada material.
+
+395
+00:26:32,324 --> 00:26:36,402
+Cada cálculo de OpenMC consta de sesenta
+lotes de veinte mil historias.
+
+396
+00:26:36,903 --> 00:26:40,574
+El error estándar en tungsteno es de unas
+siete diezmilésimas de desplazamiento por
+
+397
+00:26:40,574 --> 00:26:41,635
+átomo.
+
+398
+00:26:42,419 --> 00:26:47,075
+Una repetición independiente, con una
+semilla distinta, difiere del cálculo
+
+399
+00:26:47,075 --> 00:26:49,930
+principal en 1,13 errores estándar
+combinados.
+
+400
+00:26:50,327 --> 00:26:53,627
+Ese contraste mide la repetibilidad
+estadística del cálculo.
+
+401
+00:26:54,352 --> 00:27:00,754
+Al reducir la interfaz de grafito flexible
+de un milímetro a diez micrómetros, la
+
+402
+00:27:00,754 --> 00:27:05,022
+dosis pasa de 1,040 a 1,043 desplazamientos
+por átomo.
+
+403
+00:27:05,498 --> 00:27:10,498
+Esta variación ilustra la sensibilidad a
+una hipótesis del modelo de contacto.
+
+404
+00:27:11,533 --> 00:27:15,882
+El cálculo de desplazamientos requiere
+la fluencia escalar en el tungsteno.
+
+405
+00:27:16,641 --> 00:27:21,630
+Se suman todos los recorridos, incluidos
+los oblicuos y los de neutrones secundarios.
+
+406
+00:27:22,389 --> 00:27:27,383
+El resultado casi duplica el número
+de neutrones incidentes por unidad de área.
+
+407
+00:27:28,382 --> 00:27:33,204
+La estimación anterior de 1,040
+desplazamientos por átomo procede de una
+
+408
+00:27:33,204 --> 00:27:37,290
+conversión lineal de la energía de daño
+calculada con OpenMC.
+
+409
+00:27:37,960 --> 00:27:44,698
+Al reducir el umbral de desplazamiento de
+90 a 70 eV, obtenemos 1,337.
+
+410
+00:27:45,367 --> 00:27:47,378
+Solo ha cambiado el denominador.
+
+411
+00:27:48,537 --> 00:27:52,981
+Para comparar ambos modelos usamos dos
+secciones eficaces de desplazamiento de la
+
+412
+00:27:52,981 --> 00:27:55,285
+misma evaluación de tungsteno de JEFF 3,3.
+
+413
+00:27:56,228 --> 00:28:00,958
+A la energía de la fuente, la respuesta NRT
+vale 1134 barns.
+
+414
+00:28:01,900 --> 00:28:05,642
+La conversión lineal al mismo umbral da 554
+barns.
+
+415
+00:28:06,584 --> 00:28:10,123
+La diferencia ya existe antes de corregir
+por recombinación.
+
+416
+00:28:11,359 --> 00:28:15,346
+OpenMC pondera cada tramo por su longitud y
+por la sección eficaz a la energía del
+
+417
+00:28:15,346 --> 00:28:16,512
+neutrón.
+
+418
+00:28:17,142 --> 00:28:20,946
+Sumamos las contribuciones y promediamos
+sobre las historias de la fuente.
+
+419
+00:28:21,576 --> 00:28:25,395
+Multiplicamos por el número de neutrones
+incidentes por unidad de área y dividimos
+
+420
+00:28:25,395 --> 00:28:26,513
+por el espesor.
+
+421
+00:28:27,143 --> 00:28:31,414
+Las secciones eficaces ya incorporan la
+distribución de energías de retroceso.
+
+422
+00:28:32,363 --> 00:28:37,768
+Al cabo de un año, el modelo NRT predice
+2,628 desplazamientos por átomo.
+
+423
+00:28:38,404 --> 00:28:42,146
+Con la corrección por recombinación
+atérmica obtenemos 0,416.
+
+424
+00:28:42,782 --> 00:28:46,374
+Ambas estimaciones usan las mismas
+trayectorias de neutrones.
+
+425
+00:28:47,010 --> 00:28:49,839
+El cociente es aproximadamente 0,158.
+
+426
+00:28:50,475 --> 00:28:54,188
+La corrección reduce la dosis de
+desplazamiento calculada en un 84,18 por
+
+427
+00:28:54,188 --> 00:28:55,408
+ciento.
+
+428
+00:28:56,499 --> 00:28:58,337
+La dosis varía con la profundidad.
+
+429
+00:28:59,213 --> 00:29:02,096
+Dividimos el tungsteno en veinte capas de
+igual volumen.
+
+430
+00:29:02,972 --> 00:29:07,364
+En el primer cuarto de milímetro, la dosis
+corregida es de 0,516 desplazamientos por
+
+431
+00:29:07,364 --> 00:29:08,619
+átomo.
+
+432
+00:29:09,494 --> 00:29:12,474
+En la última capa baja a 0,342.
+
+433
+00:29:13,350 --> 00:29:17,186
+Al promediar las veinte capas recuperamos
+el valor de la placa completa.
+
+434
+00:29:18,359 --> 00:29:21,328
+También registramos por separado el
+espectro de neutrones.
+
+435
+00:29:21,957 --> 00:29:27,124
+Un intervalo de apenas un electronvoltio
+alrededor de la energía de la fuente aporta
+
+436
+00:29:27,124 --> 00:29:29,522
+el 82 por ciento de la dosis corregida.
+
+437
+00:29:30,152 --> 00:29:34,298
+La integración por intervalos reproduce
+ambos resultados con una diferencia
+
+438
+00:29:34,298 --> 00:29:36,067
+inferior a una parte por millón.
+
+439
+00:29:36,697 --> 00:29:39,414
+Esta prueba numérica usa las mismas
+historias.
+
+440
+00:29:40,392 --> 00:29:44,756
+Para una comprobación independiente,
+cambiamos la semilla aleatoria y duplicamos
+
+441
+00:29:44,756 --> 00:29:47,538
+el número de historias hasta llegar a 2,4
+millones.
+
+442
+00:29:48,225 --> 00:29:52,632
+En ambos modelos, la diferencia respecto de
+la referencia es inferior a una décima del
+
+443
+00:29:52,632 --> 00:29:53,913
+error estándar combinado.
+
+444
+00:29:54,600 --> 00:29:58,126
+Las barras solo representan el error
+estadístico del muestreo.
+
+445
+00:29:58,813 --> 00:30:01,361
+Persiste la incertidumbre de los datos
+nucleares.
+
+446
+00:30:02,360 --> 00:30:06,615
+Las dos estimaciones fluctúan juntas porque
+comparten las mismas trayectorias.
+
+447
+00:30:07,248 --> 00:30:10,831
+Para determinar la incertidumbre del
+cociente también acumulamos la suma de
+
+448
+00:30:10,831 --> 00:30:11,978
+ambas respuestas.
+
+449
+00:30:12,611 --> 00:30:15,277
+Su varianza permite calcular la covarianza.
+
+450
+00:30:15,909 --> 00:30:19,352
+La precisión obtenida se refiere a la
+comparación dentro de esta evaluación de
+
+451
+00:30:19,352 --> 00:30:20,412
+datos nucleares.
+
+452
+00:30:21,533 --> 00:30:26,138
+En un año, la dosis corregida alcanza
+0,416 desplazamientos por átomo.
+
+453
+00:30:26,463 --> 00:30:29,542
+¿Cuántos de esos defectos siguen
+presentes al terminar la irradiación?
+
+454
+00:30:29,868 --> 00:30:33,360
+La velocidad de migración depende
+de la temperatura del metal.
+
+455
+00:30:33,685 --> 00:30:36,570
+En la loseta del deflector, el tungsteno
+
+456
+00:30:36,570 --> 00:30:40,050
+absorbe cerca de 188
+vatios de origen nuclear.
+
+457
+00:30:40,375 --> 00:30:43,442
+El calor atraviesa la lámina
+de grafito y el disipador
+
+458
+00:30:43,442 --> 00:30:46,883
+de cobre aleado hasta llegar
+al tubo refrigerado por agua.
+
+459
+00:30:48,033 --> 00:30:51,433
+El corte muestra la solución estacionaria
+de la ecuación de conducción.
+
+460
+00:30:51,758 --> 00:30:55,319
+Para aislar el calentamiento
+nuclear, se fija la temperatura
+
+461
+00:30:55,319 --> 00:30:59,327
+del agua en 300 kelvin y se excluye
+el flujo de calor del plasma.
+
+462
+00:30:59,652 --> 00:31:04,534
+El tungsteno alcanza una temperatura
+media de 349,5 kelvin.
+
+463
+00:31:04,860 --> 00:31:07,094
+Entre las dos caras de la loseta,
+
+464
+00:31:07,094 --> 00:31:10,298
+la diferencia media es
+de apenas 0,54 kelvin.
+
+465
+00:31:10,624 --> 00:31:13,676
+Con la temperatura de la cara
+posterior como condición
+
+466
+00:31:13,676 --> 00:31:17,383
+de contorno, un cálculo unidimensional
+reproduce ese gradiente.
+
+467
+00:31:18,533 --> 00:31:20,916
+Tras los cuatro impulsos
+de retroceso, la celda
+
+468
+00:31:20,916 --> 00:31:23,844
+de dinámica molecular conservaba
+diez pares de Frenkel.
+
+469
+00:31:24,448 --> 00:31:27,557
+A partir de esas posiciones,
+el método de Monte Carlo
+
+470
+00:31:27,557 --> 00:31:31,049
+cinético resuelve la migración
+mediante saltos discretos.
+
+471
+00:31:31,653 --> 00:31:35,328
+Los círculos vacíos señalan
+las vacancias. Al recombinarse
+
+472
+00:31:35,328 --> 00:31:38,777
+con un autointersticial,
+desaparecen ambos defectos.
+
+473
+00:31:39,380 --> 00:31:44,545
+En esta trayectoria se pierden cuatro
+pares en unos 192 picosegundos.
+
+474
+00:31:45,149 --> 00:31:48,883
+De los seis intersticiales restantes,
+tres forman parte de agregados.
+
+475
+00:31:50,033 --> 00:31:55,354
+Incluso con idénticas posiciones iniciales,
+la secuencia de saltos varía entre réplicas.
+
+476
+00:31:55,819 --> 00:32:00,140
+Cada fila reúne 64 simulaciones
+de una misma configuración.
+
+477
+00:32:00,605 --> 00:32:03,862
+A los diez nanosegundos,
+de los tres pares que
+
+478
+00:32:03,862 --> 00:32:07,563
+dejó la primera cascada
+quedan, en promedio, 1,83.
+
+479
+00:32:08,028 --> 00:32:10,608
+En la celda sometida a cuatro impulsos,
+
+480
+00:32:10,608 --> 00:32:13,939
+la media es de 5,72 pares
+de los diez iniciales.
+
+481
+00:32:14,404 --> 00:32:18,743
+Ambos ensayos describen la evolución
+temprana de celdas concretas.
+
+482
+00:32:18,743 --> 00:32:22,383
+La exposición anual exige
+incorporar nuevas cascadas.
+
+483
+00:32:23,533 --> 00:32:26,586
+Cada lámina representa un cuarto
+de milímetro de tungsteno.
+
+484
+00:32:26,994 --> 00:32:28,802
+La dosis corregida de cada capa,
+
+485
+00:32:28,802 --> 00:32:31,515
+multiplicada por la densidad
+atómica y dividida
+
+486
+00:32:31,515 --> 00:32:35,956
+por el tiempo de exposición, da la tasa
+de producción de pares equivalentes.
+
+487
+00:32:36,364 --> 00:32:40,867
+En la cara expuesta, esa tasa supera
+en un 51 por ciento a la de la última capa.
+
+488
+00:32:41,274 --> 00:32:45,297
+La dosis ya incorpora la recombinación
+atérmica de la cascada primaria.
+
+489
+00:32:45,705 --> 00:32:47,739
+Aplicar además la fracción de supervivencia
+
+490
+00:32:47,739 --> 00:32:50,383
+de las dos celdas introduciría
+un sesgo en la fuente.
+
+491
+00:32:51,533 --> 00:32:54,906
+La producción acumulada crece
+a ritmo constante. La concentración
+
+492
+00:32:54,906 --> 00:32:58,525
+de vacancias, en cambio, apenas
+varía después de la segunda semana.
+
+493
+00:32:58,913 --> 00:33:03,419
+En el modelo, la recombinación elimina
+cerca de la mitad de los pares producidos.
+
+494
+00:33:03,806 --> 00:33:06,430
+Una cascada posterior
+puede atravesar una región
+
+495
+00:33:06,430 --> 00:33:08,651
+ya dañada y reorganizar su estructura.
+
+496
+00:33:09,039 --> 00:33:12,148
+Ese solapamiento se aproxima
+mediante una tasa de renovación
+
+497
+00:33:12,148 --> 00:33:14,933
+del volumen, común a todos
+los tamaños de agregado.
+
+498
+00:33:15,321 --> 00:33:17,994
+Con esta hipótesis,
+al cabo de un año permanece
+
+499
+00:33:17,994 --> 00:33:21,383
+alrededor del 0,29 por ciento
+de la producción acumulada.
+
+500
+00:33:22,533 --> 00:33:26,318
+Una concentración estable también puede
+ser consecuencia de un límite numérico.
+
+501
+00:33:26,644 --> 00:33:29,780
+En el cálculo inicial, casi
+todos los intersticiales se
+
+502
+00:33:29,780 --> 00:33:33,005
+acumulaban en los agregados
+de mayor tamaño permitido.
+
+503
+00:33:33,331 --> 00:33:36,433
+La formulación revisada
+incluye agregados en la fuente
+
+504
+00:33:36,433 --> 00:33:39,222
+y tiene en cuenta
+el solapamiento de cascadas.
+
+505
+00:33:39,549 --> 00:33:44,139
+Al ampliar el límite de 256 a 768
+intersticiales, la fracción que
+
+506
+00:33:44,139 --> 00:33:48,820
+alcanza el borde de la red cae
+más de siete órdenes de magnitud.
+
+507
+00:33:49,146 --> 00:33:52,572
+El incremento de tensión
+de flujo apenas cambia. Queda por
+
+508
+00:33:52,572 --> 00:33:56,383
+determinar qué agregados
+obstaculizan la deformación plástica.
+
+509
+00:33:57,533 --> 00:34:01,400
+La línea clara representa una dislocación
+en su plano de deslizamiento.
+
+510
+00:34:01,728 --> 00:34:04,542
+Bajo una tensión cortante,
+los segmentos libres avanzan
+
+511
+00:34:04,542 --> 00:34:07,344
+mientras los obstáculos
+retienen puntos de la línea.
+
+512
+00:34:07,672 --> 00:34:10,465
+Cuanto menor es la separación
+entre obstáculos, mayor es
+
+513
+00:34:10,465 --> 00:34:13,399
+la tensión necesaria para que
+la dislocación los supere.
+
+514
+00:34:13,726 --> 00:34:17,588
+Para una sola familia de obstáculos,
+el modelo de barreras dispersas
+
+515
+00:34:17,588 --> 00:34:21,822
+relaciona ese incremento de tensión
+con la densidad y el diámetro medio.
+
+516
+00:34:22,150 --> 00:34:24,972
+A diámetro y resistencia
+constantes, cuadruplicar
+
+517
+00:34:24,972 --> 00:34:27,883
+la densidad duplica
+el endurecimiento calculado.
+
+518
+00:34:29,033 --> 00:34:31,449
+En el ensayo Vickers se
+presiona una pirámide
+
+519
+00:34:31,449 --> 00:34:33,900
+de diamante contra la superficie del metal.
+
+520
+00:34:34,229 --> 00:34:38,379
+Al retirar la carga se miden las dos
+diagonales de la huella residual.
+
+521
+00:34:38,708 --> 00:34:41,143
+A igual fuerza, la dureza es inversamente
+
+522
+00:34:41,143 --> 00:34:44,026
+proporcional al cuadrado
+de la diagonal media.
+
+523
+00:34:44,354 --> 00:34:48,790
+En una muestra de tungsteno
+irradiada en un reactor de fisión
+
+524
+00:34:48,790 --> 00:34:53,607
+a 90 grados Celsius, la dureza
+pasó de 3,69 a 4,30 gigapascales.
+
+525
+00:34:53,935 --> 00:34:57,883
+Eso equivale a una reducción de algo
+más del siete por ciento en la diagonal.
+
+526
+00:34:59,033 --> 00:35:02,646
+En esa misma muestra,
+la microscopía electrónica reveló
+
+527
+00:35:02,646 --> 00:35:06,612
+lazos de dislocación de 3,08
+nanómetros de diámetro medio.
+
+528
+00:35:06,940 --> 00:35:09,570
+Con el diámetro y la densidad
+medidos se calcula
+
+529
+00:35:09,570 --> 00:35:12,510
+la contribución de los lazos
+a la tensión de flujo.
+
+530
+00:35:12,837 --> 00:35:16,816
+Al multiplicarla por
+el factor empírico de 3,2 se
+
+531
+00:35:16,816 --> 00:35:21,046
+obtiene un aumento de dureza
+de 0,64 gigapascales.
+
+532
+00:35:21,374 --> 00:35:25,751
+El incremento total medido
+fue de 0,61 gigapascales.
+
+533
+00:35:26,078 --> 00:35:29,470
+La proximidad de ambas cifras
+es orientativa. El ensayo
+
+534
+00:35:29,470 --> 00:35:33,383
+incluye otros defectos y corresponde
+a un espectro de fisión.
+
+535
+00:35:34,533 --> 00:35:37,368
+Para la loseta, los diámetros
+proceden de la distribución
+
+536
+00:35:37,368 --> 00:35:39,596
+de agregados calculada al término del año.
+
+537
+00:35:39,920 --> 00:35:43,532
+Los intersticiales agrupados
+se representan como lazos
+
+538
+00:35:43,532 --> 00:35:47,167
+y las vacancias agrupadas,
+como cavidades esféricas.
+
+539
+00:35:47,491 --> 00:35:50,701
+Si actúan como barreras
+a partir de un nanómetro,
+
+540
+00:35:50,701 --> 00:35:53,805
+el aumento de dureza es
+de 4,35 gigapascales.
+
+541
+00:35:54,129 --> 00:36:00,425
+Al elevar el umbral a dos nanómetros,
+la estimación baja a 1,71 gigapascales.
+
+542
+00:36:00,749 --> 00:36:03,521
+La diferencia se debe
+al peso de los agregados más
+
+543
+00:36:03,521 --> 00:36:06,883
+pequeños en el cálculo
+de la resistencia al deslizamiento.
+
+544
+00:36:08,033 --> 00:36:12,254
+¿Cambia también la rigidez del cristal?
+Para medirla, volvemos a la misma
+
+545
+00:36:12,254 --> 00:36:16,796
+celda de tungsteno, antes del primer
+retroceso y después de cuatro cascadas.
+
+546
+00:36:17,136 --> 00:36:21,886
+Alargamos la celda en una sola dirección,
+mantenemos fijas las dimensiones
+
+547
+00:36:21,886 --> 00:36:25,827
+laterales y relajamos las posiciones
+atómicas en cada paso.
+
+548
+00:36:26,168 --> 00:36:29,425
+Las curvas casi coinciden.
+La gráfica inferior amplía
+
+549
+00:36:29,425 --> 00:36:32,464
+la diferencia entre
+los incrementos de tensión.
+
+550
+00:36:32,805 --> 00:36:37,655
+Con esta restricción, la pendiente inicial
+mide la constante elástica longitudinal.
+
+551
+00:36:37,655 --> 00:36:42,069
+Su valor baja de quinientos veintidós
+a quinientos veintiún gigapascales.
+
+552
+00:36:42,410 --> 00:36:45,731
+Esta pequeña diferencia
+corresponde a una configuración
+
+553
+00:36:45,731 --> 00:36:49,383
+atómica concreta. El ensayo
+se limita al régimen elástico.
+
+554
+00:36:50,533 --> 00:36:54,520
+La rigidez describe una deformación
+reversible. El endurecimiento
+
+555
+00:36:54,520 --> 00:36:58,412
+depende de la resistencia
+al movimiento de las dislocaciones.
+
+556
+00:36:58,741 --> 00:37:01,807
+Para seguir esa resistencia
+durante el año, calculamos cada día
+
+557
+00:37:01,807 --> 00:37:05,646
+la contribución de los agregados presentes
+en las veinte capas de tungsteno.
+
+558
+00:37:05,974 --> 00:37:10,123
+Con un umbral de un nanómetro,
+el incremento de la tensión de fluencia
+
+559
+00:37:10,123 --> 00:37:14,598
+alcanza mil trescientos treinta y ocho
+megapascales en la primera semana.
+
+560
+00:37:14,927 --> 00:37:19,130
+Al final del año, el incremento es
+de mil trescientos sesenta megapascales.
+
+561
+00:37:19,130 --> 00:37:23,256
+La dureza estimada aumenta en cuatro
+coma treinta y cinco gigapascales.
+
+562
+00:37:23,584 --> 00:37:27,112
+Son incrementos respecto
+al material inicial. Para establecer
+
+563
+00:37:27,112 --> 00:37:30,383
+la tensión de rotura harían
+falta ensayos de tracción.
+
+564
+00:37:31,533 --> 00:37:35,520
+Para estudiar la rotura hace falta
+un ensayo de tracción. Aquí seguimos
+
+565
+00:37:35,520 --> 00:37:39,934
+una probeta de tungsteno sin irradiar,
+ensayada a quinientos grados Celsius.
+
+566
+00:37:40,261 --> 00:37:45,185
+En el eje horizontal se representa
+el alargamiento dividido por la longitud
+
+567
+00:37:45,185 --> 00:37:49,543
+inicial. En el vertical, la fuerza
+dividida por el área inicial.
+
+568
+00:37:49,870 --> 00:37:53,894
+En el informe de Oak Ridge se retiró
+el tramo elástico por la deformación
+
+569
+00:37:53,894 --> 00:37:58,062
+de la máquina. Lo reconstruimos
+con las constantes elásticas del cristal.
+
+570
+00:37:58,389 --> 00:38:01,292
+A medida que la probeta se
+alarga, la tensión nominal
+
+571
+00:38:01,292 --> 00:38:04,558
+alcanza un máximo de ciento
+sesenta y siete megapascales.
+
+572
+00:38:04,885 --> 00:38:08,656
+La carga disminuye después
+del máximo. Al terminar el ensayo,
+
+573
+00:38:08,656 --> 00:38:13,383
+el alargamiento registrado es del cincuenta
+y tres coma cuatro por ciento.
+
+574
+00:38:14,533 --> 00:38:17,926
+Cada curva corresponde a una probeta
+distinta. Para ordenarlas
+
+575
+00:38:17,926 --> 00:38:21,300
+en el tiempo necesitamos
+una medida común de la exposición.
+
+576
+00:38:21,629 --> 00:38:26,162
+El laboratorio publicó la fluencia
+de neutrones con energía superior a cien
+
+577
+00:38:26,162 --> 00:38:31,087
+kiloelectronvoltios. Calculamos esa misma
+magnitud en el tungsteno con Open MC.
+
+578
+00:38:31,415 --> 00:38:34,347
+Dividimos la fluencia de cada
+ensayo por el flujo medio
+
+579
+00:38:34,347 --> 00:38:37,476
+de neutrones rápidos del escenario
+de deuterio y tritio.
+
+580
+00:38:37,805 --> 00:38:42,516
+El resultado indica cuántos días tardaría
+la loseta en acumular esa fluencia. En ambos
+
+581
+00:38:42,516 --> 00:38:45,145
+espectros, un mismo
+recuento de neutrones puede
+
+582
+00:38:45,145 --> 00:38:47,809
+producir cantidades muy
+distintas de defectos.
+
+583
+00:38:48,138 --> 00:38:51,077
+Los puntos de la escala
+corresponden a ensayos. Entre
+
+584
+00:38:51,077 --> 00:38:54,383
+ellos, la curva discontinua
+es una interpolación gráfica.
+
+585
+00:38:55,533 --> 00:38:59,622
+La curva gris permanece fija.
+Es la referencia sin irradiar. Seguimos
+
+586
+00:38:59,622 --> 00:39:01,637
+la evolución de la curva de color
+
+587
+00:39:01,637 --> 00:39:04,453
+con la misma escala
+de tensión y deformación.
+
+588
+00:39:04,772 --> 00:39:06,698
+En la primera probeta irradiada,
+
+589
+00:39:06,698 --> 00:39:09,588
+la resistencia máxima
+sube a doscientos treinta
+
+590
+00:39:09,588 --> 00:39:14,133
+y ocho megapascales. El alargamiento
+baja al veinte coma seis por ciento.
+
+591
+00:39:14,452 --> 00:39:18,355
+En el siguiente ensayo se alcanzan
+quinientos treinta megapascales. Ahora
+
+592
+00:39:18,355 --> 00:39:22,295
+la probeta se rompe con un alargamiento
+del once coma nueve por ciento.
+
+593
+00:39:22,614 --> 00:39:25,383
+La última probeta recibió
+una fluencia que la fuente
+
+594
+00:39:25,383 --> 00:39:28,668
+simulada acumularía en unos
+doscientos ochenta y ocho días.
+
+595
+00:39:28,987 --> 00:39:31,650
+La ampliación muestra
+el extremo de la curva.
+
+596
+00:39:31,650 --> 00:39:33,898
+La resistencia alcanza mil doscientos
+
+597
+00:39:33,898 --> 00:39:39,018
+catorce megapascales y el alargamiento queda
+reducido al cero coma cinco por ciento.
+
+598
+00:39:39,337 --> 00:39:43,883
+El aumento de resistencia viene acompañado
+de una pérdida muy acusada de ductilidad.
+
+599
+00:39:45,033 --> 00:39:48,635
+En esta segunda serie, todas
+las probetas se ensayaron a trescientos
+
+600
+00:39:48,635 --> 00:39:52,751
+grados Celsius. La temperatura durante
+la irradiación varió entre probetas.
+
+601
+00:39:53,222 --> 00:39:57,257
+En las primeras exposiciones,
+el alargamiento baja del cincuenta coma
+
+602
+00:39:57,257 --> 00:40:01,381
+nueve al dieciocho coma siete por
+ciento. Después vuelve a aumentar.
+
+603
+00:40:01,852 --> 00:40:04,903
+En el punto correspondiente
+a unos sesenta y ocho días,
+
+604
+00:40:04,903 --> 00:40:08,654
+la probeta admite un alargamiento
+del treinta y cinco por ciento.
+
+605
+00:40:09,126 --> 00:40:13,451
+Desde aquí hasta el último ensayo hay
+un intervalo de casi trescientos días sin
+
+606
+00:40:13,451 --> 00:40:18,030
+datos intermedios. La línea discontinua
+muestra una de las trayectorias posibles.
+
+607
+00:40:18,501 --> 00:40:21,872
+Al día trescientos sesenta y cinco
+todavía estamos interpolando.
+
+608
+00:40:21,872 --> 00:40:25,596
+La fluencia del último ensayo se
+alcanza casi cuatro días más tarde.
+
+609
+00:40:26,067 --> 00:40:30,487
+En ese ensayo la fractura fue frágil,
+a seiscientos ochenta y tres megapascales.
+
+610
+00:40:30,487 --> 00:40:35,383
+La probeta se rompió antes de que pudiera
+medirse una deformación plástica apreciable.
+
+611
+00:40:36,533 --> 00:40:40,366
+Las probetas irradiadas a noventa
+grados Celsius son las más próximas
+
+612
+00:40:40,366 --> 00:40:42,921
+a la temperatura media
+de la loseta simulada,
+
+613
+00:40:42,921 --> 00:40:45,011
+unos setenta y seis grados Celsius.
+
+614
+00:40:45,337 --> 00:40:48,752
+A la izquierda se ensaya
+el tungsteno a noventa grados.
+
+615
+00:40:48,752 --> 00:40:53,126
+A la derecha, a trescientos.
+Las escalas horizontales son distintas.
+
+616
+00:40:53,452 --> 00:40:56,064
+En los dos paneles se
+comparan probetas de igual
+
+617
+00:40:56,064 --> 00:40:59,310
+orientación y con la misma
+fluencia de neutrones rápidos.
+
+618
+00:40:59,636 --> 00:41:04,514
+En el último par de ensayos, el alargamiento
+registrado es del cero coma tres por
+
+619
+00:41:04,514 --> 00:41:07,284
+ciento a noventa grados
+y del cuarenta y tres
+
+620
+00:41:07,284 --> 00:41:09,903
+coma dos por ciento a trescientos grados.
+
+621
+00:41:10,230 --> 00:41:12,937
+La diferencia muestra por
+qué la temperatura de ensayo
+
+622
+00:41:12,937 --> 00:41:15,383
+debe acompañar siempre
+a la curva de tracción.
+
+623
+00:41:16,533 --> 00:41:21,294
+Volvamos a la loseta. El modelo cinético
+permite calcular el incremento de la tensión
+
+624
+00:41:21,294 --> 00:41:25,584
+de fluencia a partir de los obstáculos
+al movimiento de las dislocaciones.
+
+625
+00:41:26,016 --> 00:41:29,113
+En el caso de referencia,
+la mayor parte del endurecimiento
+
+626
+00:41:29,113 --> 00:41:31,880
+calculado se desarrolla
+durante la primera semana.
+
+627
+00:41:32,312 --> 00:41:35,107
+Con un diámetro mínimo
+de un nanómetro, el incremento
+
+628
+00:41:35,107 --> 00:41:38,466
+al cabo de un año es de mil
+trescientos sesenta megapascales.
+
+629
+00:41:38,897 --> 00:41:40,924
+La tensión de rotura depende también
+
+630
+00:41:40,924 --> 00:41:44,133
+de la microestructura,
+de las grietas y de los productos
+
+631
+00:41:44,133 --> 00:41:47,003
+de transmutación. Las curvas
+del reactor de fisión
+
+632
+00:41:47,003 --> 00:41:49,739
+ilustran la respuesta
+de sus propias probetas.
+
+633
+00:41:50,171 --> 00:41:54,168
+Para predecir la rotura de la loseta
+habría que caracterizar tungsteno
+
+634
+00:41:54,168 --> 00:41:58,883
+de la misma fabricación, bajo condiciones
+de irradiación y de carga comparables.
+
+635
+00:42:00,033 --> 00:42:03,334
+El cambio de volumen se calcula
+con la población completa
+
+636
+00:42:03,334 --> 00:42:07,130
+de defectos, incluidos los que
+apenas frenan las dislocaciones.
+
+637
+00:42:07,605 --> 00:42:10,603
+En el tungsteno,
+la contracción de la red alrededor
+
+638
+00:42:10,603 --> 00:42:14,338
+de una vacancia equivale a 0,36
+veces el volumen de un átomo.
+
+639
+00:42:14,813 --> 00:42:19,810
+Un autointersticial produce
+una expansión de 1,38 volúmenes atómicos.
+
+640
+00:42:20,285 --> 00:42:24,534
+Al ponderar los volúmenes de relajación
+por la concentración de cada especie,
+
+641
+00:42:24,534 --> 00:42:27,129
+la contribución positiva
+de los intersticiales
+
+642
+00:42:27,129 --> 00:42:29,757
+supera la contracción
+debida a las vacancias.
+
+643
+00:42:30,232 --> 00:42:34,383
+El resultado neto es un hinchamiento
+libre del 0,104 por ciento.
+
+644
+00:42:35,533 --> 00:42:38,707
+En una loseta libre de cien
+milímetros de longitud,
+
+645
+00:42:38,707 --> 00:42:43,216
+el hinchamiento calculado produce
+un alargamiento de 34,6 micrómetros.
+
+646
+00:42:43,589 --> 00:42:45,320
+La malla muestra el desplazamiento
+
+647
+00:42:45,320 --> 00:42:47,753
+de los nodos amplificado
+cuatrocientas veces.
+
+648
+00:42:48,125 --> 00:42:51,858
+Al impedir la expansión
+en las dos direcciones del plano,
+
+649
+00:42:51,858 --> 00:42:55,681
+la tensión media de compresión
+alcanza 196 megapascales.
+
+650
+00:42:56,054 --> 00:42:58,217
+Esta tensión corresponde exclusivamente
+
+651
+00:42:58,217 --> 00:43:01,193
+al hinchamiento por
+irradiación a temperatura fija.
+
+652
+00:43:01,565 --> 00:43:04,303
+Para determinar la carga
+sobre los apoyos reales hacen
+
+653
+00:43:04,303 --> 00:43:07,383
+falta la rigidez de las uniones
+y la precarga del montaje.
+
+654
+00:43:08,533 --> 00:43:10,550
+La misma evolución de los defectos permite
+
+655
+00:43:10,550 --> 00:43:12,848
+seguir el cambio
+de dimensiones de la loseta.
+
+656
+00:43:13,290 --> 00:43:17,414
+Al tercer día, una longitud inicial
+de cien milímetros se ha extendido
+
+657
+00:43:17,414 --> 00:43:21,510
+casi veintisiete micrómetros,
+si los apoyos permiten el movimiento.
+
+658
+00:43:21,952 --> 00:43:24,491
+Si se bloquean ambas direcciones del plano,
+
+659
+00:43:24,491 --> 00:43:27,207
+el hinchamiento induce
+compresión. La tensión
+
+660
+00:43:27,207 --> 00:43:29,687
+media alcanza casi ciento ochenta y nueve
+
+661
+00:43:29,687 --> 00:43:32,553
+megapascales en valor
+absoluto al séptimo día.
+
+662
+00:43:32,994 --> 00:43:36,959
+La dosis sigue creciendo. En el modelo
+cinético, la producción y la pérdida
+
+663
+00:43:36,959 --> 00:43:40,644
+de defectos llegan casi a compensarse
+durante las primeras semanas.
+
+664
+00:43:41,086 --> 00:43:43,968
+La rapidez con que se alcanza
+ese equilibrio depende
+
+665
+00:43:43,968 --> 00:43:47,383
+de los sumideros y de las tasas
+de recombinación adoptadas.
+
+666
+00:43:48,533 --> 00:43:53,130
+Para aislar el efecto del hinchamiento,
+imponemos la misma deformación en las dos
+
+667
+00:43:53,130 --> 00:43:55,910
+direcciones del plano.
+Las caras perpendiculares
+
+668
+00:43:55,910 --> 00:43:57,986
+al espesor quedan libres de carga.
+
+669
+00:43:58,324 --> 00:44:02,654
+El eje horizontal mide la deformación
+total respecto a las dimensiones
+
+670
+00:44:02,654 --> 00:44:06,578
+iniciales. Cada recta corresponde
+a un tiempo de irradiación.
+
+671
+00:44:06,916 --> 00:44:09,765
+Las pendientes son iguales
+porque el módulo elástico
+
+672
+00:44:09,765 --> 00:44:12,758
+y el coeficiente de Poisson
+se mantienen constantes.
+
+673
+00:44:13,096 --> 00:44:16,468
+Al cabo de un año, la tensión se
+anula con una expansión de unas
+
+674
+00:44:16,468 --> 00:44:19,720
+trescientas cuarenta y seis
+millonésimas en cada dirección.
+
+675
+00:44:20,058 --> 00:44:22,065
+En el otro extremo, a deformación nula,
+
+676
+00:44:22,065 --> 00:44:24,883
+recuperamos la compresión
+de la loseta inmovilizada.
+
+677
+00:44:26,033 --> 00:44:30,275
+La temperatura del tungsteno depende
+también del calor que recibe del plasma.
+
+678
+00:44:30,598 --> 00:44:33,991
+Como prueba de sensibilidad,
+se añaden cien kilovatios por metro
+
+679
+00:44:33,991 --> 00:44:37,845
+cuadrado a la cara expuesta,
+manteniendo la misma fuente de neutrones.
+
+680
+00:44:38,169 --> 00:44:43,477
+La temperatura media pasa
+de 349,5 a 420,8 kelvin.
+
+681
+00:44:43,800 --> 00:44:48,090
+Al integrar de nuevo las ecuaciones
+cinéticas durante un año,
+
+682
+00:44:48,090 --> 00:44:52,188
+el hinchamiento disminuye
+del 0,104 al 0,095 por ciento.
+
+683
+00:44:52,511 --> 00:44:54,494
+La magnitud de este cambio depende
+
+684
+00:44:54,494 --> 00:44:57,383
+de las movilidades
+adoptadas para los defectos.
+
+685
+00:44:58,533 --> 00:45:01,911
+El campo de temperatura que acabamos
+de ver corresponde al régimen
+
+686
+00:45:01,911 --> 00:45:05,532
+estacionario. ¿Cuánto tarda el agua
+en recibir ese aporte adicional?
+
+687
+00:45:05,855 --> 00:45:09,892
+En el instante inicial, la potencia
+sobre la cara de tungsteno aumenta
+
+688
+00:45:09,892 --> 00:45:14,364
+en quinientos vatios. El calentamiento
+por neutrones se mantiene constante.
+
+689
+00:45:14,687 --> 00:45:18,780
+El tungsteno se calienta primero.
+Las otras tres curvas siguen la temperatura
+
+690
+00:45:18,780 --> 00:45:22,378
+media del grafito, del disipador
+de cobre y de la pared de acero.
+
+691
+00:45:22,701 --> 00:45:25,697
+La gráfica inferior separa
+la potencia que se acumula como
+
+692
+00:45:25,697 --> 00:45:28,887
+energía interna de la que
+atraviesa la pared hacia el agua.
+
+693
+00:45:29,210 --> 00:45:33,308
+Al cabo de unos veinte segundos,
+ambas contribuciones son comparables.
+
+694
+00:45:33,308 --> 00:45:38,139
+Al minuto, el agua recibe cerca del noventa
+por ciento de la potencia adicional.
+
+695
+00:45:38,462 --> 00:45:41,291
+Estos tiempos dependen
+de los calores específicos
+
+696
+00:45:41,291 --> 00:45:44,383
+adoptados y de la resistencia
+térmica del contacto.
+
+697
+00:45:45,533 --> 00:45:50,566
+Una vez estabilizadas las temperaturas,
+examinamos cómo se reparte el flujo de calor
+
+698
+00:45:50,566 --> 00:45:55,449
+en el tubo. El ángulo se mide desde
+el punto del tubo más próximo al tungsteno.
+
+699
+00:45:55,776 --> 00:46:00,205
+En cada punto de la pared interior,
+el flujo de calor se obtiene multiplicando
+
+700
+00:46:00,205 --> 00:46:02,873
+el coeficiente de convección
+por la diferencia
+
+701
+00:46:02,873 --> 00:46:05,291
+de temperatura entre el acero y el agua.
+
+702
+00:46:05,618 --> 00:46:08,681
+En el caso de referencia,
+cerca del ochenta y seis por
+
+703
+00:46:08,681 --> 00:46:11,890
+ciento del calor atraviesa
+la mitad superior del tubo.
+
+704
+00:46:12,216 --> 00:46:14,549
+Al integrar sobre toda
+la superficie interior
+
+705
+00:46:14,549 --> 00:46:17,283
+del tramo, obtenemos
+cuatrocientos treinta vatios.
+
+706
+00:46:17,610 --> 00:46:20,740
+Con el aporte adicional del plasma,
+la potencia transferida
+
+707
+00:46:20,740 --> 00:46:24,383
+al agua a través de la pared aumenta
+a novecientos treinta vatios.
+
+708
+00:46:25,533 --> 00:46:29,826
+Los neutrones depositan otros veinticinco
+vatios directamente en el agua.
+
+709
+00:46:29,826 --> 00:46:34,150
+Esta contribución se suma una sola
+vez al calor que atraviesa el acero.
+
+710
+00:46:34,635 --> 00:46:37,391
+Para estimar el calentamiento
+del agua, adoptamos
+
+711
+00:46:37,391 --> 00:46:40,485
+los valores de diseño
+publicados para los deflectores.
+
+712
+00:46:40,485 --> 00:46:42,904
+La velocidad es de seis metros por segundo
+
+713
+00:46:42,904 --> 00:46:45,581
+y la presión, de dos
+coma cinco megapascales.
+
+714
+00:46:46,066 --> 00:46:49,394
+En un tubo de diez milímetros
+de diámetro interior, el caudal
+
+715
+00:46:49,394 --> 00:46:52,976
+másico es de cero coma cuarenta
+y siete kilogramos por segundo.
+
+716
+00:46:53,461 --> 00:46:55,589
+A lo largo de estos diez centímetros,
+
+717
+00:46:55,589 --> 00:46:58,695
+la temperatura media del agua
+aumenta unas veintitrés
+
+718
+00:46:58,695 --> 00:47:01,341
+centésimas de kelvin.
+Con la carga adicional,
+
+719
+00:47:01,341 --> 00:47:03,846
+aumenta unas cuarenta y nueve centésimas.
+
+720
+00:47:04,331 --> 00:47:07,084
+El balance se limita
+a este tramo del circuito.
+
+721
+00:47:07,084 --> 00:47:09,251
+El modelo termina en el refrigerante
+
+722
+00:47:09,251 --> 00:47:13,383
+y carece de manto reproductor para
+calcular la producción de tritio.
+
+723
+00:47:14,533 --> 00:47:17,073
+A la temperatura de referencia,
+la distribución
+
+724
+00:47:17,073 --> 00:47:19,648
+inicial de tamaños tiene
+un efecto aún mayor.
+
+725
+00:47:20,098 --> 00:47:23,694
+Las tres curvas corresponden
+a la misma dosis. Difieren en la forma
+
+726
+00:47:23,694 --> 00:47:27,969
+de repartir los defectos de cada cascada
+entre defectos aislados y agregados.
+
+727
+00:47:28,419 --> 00:47:33,075
+El hinchamiento anual varía
+del 0,057 al 0,104 por ciento.
+
+728
+00:47:33,525 --> 00:47:36,155
+Para distinguir entre esas
+hipótesis se necesitan
+
+729
+00:47:36,155 --> 00:47:38,410
+medidas de dureza y de cambio de volumen,
+
+730
+00:47:38,410 --> 00:47:42,741
+junto con recuentos de lazos y cavidades
+en tungsteno de la misma fabricación.
+
+731
+00:47:43,191 --> 00:47:46,742
+La exposición de deuterio y tritio
+es hipotética. Con los datos
+
+732
+00:47:46,742 --> 00:47:50,383
+disponibles, la vida útil
+de la loseta sigue sin determinarse.
+

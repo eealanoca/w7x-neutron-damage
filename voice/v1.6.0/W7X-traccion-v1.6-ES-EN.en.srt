@@ -1,0 +1,326 @@
+1
+00:00:00,533 --> 00:00:04,772
+To examine fracture, we turn
+to a tensile test. This unirradiated
+
+2
+00:00:04,772 --> 00:00:08,905
+tungsten specimen was tested at
+five hundred degrees Celsius.
+
+3
+00:00:09,327 --> 00:00:13,788
+The horizontal axis gives the extension
+divided by the original length.
+
+4
+00:00:13,788 --> 00:00:17,900
+The vertical axis gives the force
+divided by the original area.
+
+5
+00:00:18,322 --> 00:00:22,745
+The Oak Ridge team removed the elastic
+portion because the testing machine
+
+6
+00:00:22,745 --> 00:00:27,319
+also deforms. We reconstruct it from
+the elastic constants of the crystal.
+
+7
+00:00:27,741 --> 00:00:31,188
+As the specimen extends,
+the engineering stress reaches
+
+8
+00:00:31,188 --> 00:00:34,662
+a maximum of one hundred
+and sixty seven megapascals.
+
+9
+00:00:35,084 --> 00:00:38,529
+The load falls after the peak.
+By the end of the test,
+
+10
+00:00:38,529 --> 00:00:42,383
+the reported elongation is fifty
+three point four percent.
+
+11
+00:00:43,533 --> 00:00:46,933
+Each curve comes from
+a separate specimen. To arrange
+
+12
+00:00:46,933 --> 00:00:50,358
+them in time, we need
+a common measure of exposure.
+
+13
+00:00:50,684 --> 00:00:54,682
+The laboratory reported the neutron
+fluence above one hundred
+
+14
+00:00:54,682 --> 00:00:59,818
+kiloelectronvolts. We calculate the same
+quantity in tungsten with Open M C.
+
+15
+00:01:00,144 --> 00:01:03,068
+We divide each experimental
+fluence by the mean fast
+
+16
+00:01:03,068 --> 00:01:06,082
+neutron flux in the deuterium
+and tritium scenario.
+
+17
+00:01:06,408 --> 00:01:10,996
+The result tells us how many days the tile
+would take to accumulate that fluence.
+
+18
+00:01:10,996 --> 00:01:15,617
+The two spectra can produce very different
+defect populations at equal fluence.
+
+19
+00:01:15,943 --> 00:01:19,972
+The markers on the scale
+identify tests. Between markers,
+
+20
+00:01:19,972 --> 00:01:23,383
+the dashed curve
+is a graphical interpolation.
+
+21
+00:01:24,533 --> 00:01:27,985
+The grey curve stays fixed as
+the unirradiated reference.
+
+22
+00:01:27,985 --> 00:01:32,131
+We follow the coloured curve on
+the same stress and strain scales.
+
+23
+00:01:32,595 --> 00:01:37,345
+For the first irradiated specimen,
+the ultimate tensile strength rises to two
+
+24
+00:01:37,345 --> 00:01:39,689
+hundred and thirty eight megapascals.
+
+25
+00:01:39,689 --> 00:01:42,616
+Elongation falls to twenty
+point six percent.
+
+26
+00:01:43,080 --> 00:01:47,507
+The next test reaches five hundred
+and thirty megapascals. The specimen
+
+27
+00:01:47,507 --> 00:01:51,712
+now breaks at a reported elongation
+of eleven point nine percent.
+
+28
+00:01:52,175 --> 00:01:55,326
+The last specimen received
+a fluence that the simulated source
+
+29
+00:01:55,326 --> 00:01:58,364
+would deliver in about two
+hundred and eighty eight days.
+
+30
+00:01:58,827 --> 00:02:03,727
+The enlarged view shows where the curve
+ends. The ultimate strength reaches twelve
+
+31
+00:02:03,727 --> 00:02:06,714
+hundred and fourteen
+megapascals and the reported
+
+32
+00:02:06,714 --> 00:02:08,955
+elongation falls to half a percent.
+
+33
+00:02:09,418 --> 00:02:12,883
+The gain in strength comes with
+a pronounced loss of ductility.
+
+34
+00:02:14,033 --> 00:02:18,503
+In this second series, all tensile
+tests were performed at three hundred
+
+35
+00:02:18,503 --> 00:02:23,436
+degrees Celsius. The temperature during
+irradiation varied between specimens.
+
+36
+00:02:23,757 --> 00:02:27,951
+At the first exposure, elongation
+falls from fifty point nine
+
+37
+00:02:27,951 --> 00:02:32,029
+to eighteen point seven percent.
+It then increases again.
+
+38
+00:02:32,349 --> 00:02:35,493
+At the point corresponding
+to about sixty eight days,
+
+39
+00:02:35,493 --> 00:02:38,726
+the specimen reaches thirty
+five percent elongation.
+
+40
+00:02:39,046 --> 00:02:43,451
+There is a gap of nearly three hundred
+days between this test and the last
+
+41
+00:02:43,451 --> 00:02:47,291
+one. The dashed line shows one
+possible path through this gap.
+
+42
+00:02:47,611 --> 00:02:51,503
+At day three hundred and sixty
+five we are still interpolating.
+
+43
+00:02:51,503 --> 00:02:55,609
+The fluence of the final test
+is reached almost four days later.
+
+44
+00:02:55,929 --> 00:03:00,026
+That specimen failed by brittle
+fracture at six hundred and eighty three
+
+45
+00:03:00,026 --> 00:03:04,383
+megapascals, before any appreciable
+plastic deformation could be measured.
+
+46
+00:03:05,533 --> 00:03:10,015
+The specimens irradiated at ninety
+degrees Celsius are closest to the mean
+
+47
+00:03:10,015 --> 00:03:14,344
+temperature of the simulated tile,
+about seventy six degrees Celsius.
+
+48
+00:03:14,674 --> 00:03:19,085
+On the left, tungsten is tested
+at ninety degrees. On the right,
+
+49
+00:03:19,085 --> 00:03:23,173
+at three hundred. Notice
+the different horizontal scales.
+
+50
+00:03:23,503 --> 00:03:26,241
+The two panels compare
+specimens with the same
+
+51
+00:03:26,241 --> 00:03:29,605
+crystal orientation and the same
+fast neutron fluence.
+
+52
+00:03:29,935 --> 00:03:34,459
+In the last pair of tests, the reported
+elongation is zero point three percent
+
+53
+00:03:34,459 --> 00:03:39,074
+at ninety degrees and forty three point
+two percent at three hundred degrees.
+
+54
+00:03:39,404 --> 00:03:41,796
+The difference shows
+why a tensile curve must
+
+55
+00:03:41,796 --> 00:03:44,383
+always be accompanied
+by the test temperature.
+
+56
+00:03:45,533 --> 00:03:49,195
+Back in the tile, the kinetic
+model estimates the increase
+
+57
+00:03:49,195 --> 00:03:52,631
+in flow stress from obstacles
+to dislocation motion.
+
+58
+00:03:53,379 --> 00:03:56,183
+In the reference case,
+most of the calculated
+
+59
+00:03:56,183 --> 00:03:58,891
+hardening develops within the first week.
+
+60
+00:03:59,639 --> 00:04:03,119
+With a minimum diameter
+of one nanometre, the increase
+
+61
+00:04:03,119 --> 00:04:06,946
+after one year is thirteen
+hundred and sixty megapascals.
+
+62
+00:04:07,694 --> 00:04:10,890
+Fracture stress also
+depends on microstructure,
+
+63
+00:04:10,890 --> 00:04:13,270
+cracks and transmutation products.
+
+64
+00:04:13,270 --> 00:04:18,596
+The fission reactor curves describe
+the specimens that were actually tested.
+
+65
+00:04:19,344 --> 00:04:23,509
+Predicting tile fracture would require
+tests on tungsten with the same
+
+66
+00:04:23,509 --> 00:04:27,883
+processing history under comparable
+irradiation and loading conditions.
+

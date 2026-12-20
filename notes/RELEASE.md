@@ -1,25 +1,35 @@
-## Tungsten displacement cascades, hardening and swelling
+## Tungsten under neutron irradiation · v1.6.0
 
-**1080p · 60 fps · Spanish and English narration and subtitles**
+**[Explore the curves in English](https://eealanoca.github.io/w7x-neutron-damage/?lang=en)** · **[Abrir el visor en español](https://eealanoca.github.io/w7x-neutron-damage/?lang=es)**
 
-| Download | Duration | Contents |
-|---|---:|---|
-| [Full film](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-completo-ES-EN.mp4) | 38:25.5 | Fusion, neutron transport, primary damage, defect kinetics and mechanical response |
-| [Cascades](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-cascadas-ES-EN.mp4) | 05:00 | LAMMPS trajectories, OVITO site counts, recombination and overlapping cascades |
-| [Kinetics and mechanics](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-tungsteno-ES-EN.mp4) | 08:04.5 | Thermal and mechanical meshes, defect migration, hardening and swelling |
+| MP4 · 1080p60 · ES + EN | Duration / Duración |
+|---|---:|
+| [Full film / Película completa](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.6.0/W7X-completo-v1.6-ES-EN.mp4) | 47:51 |
+| [Tensile chapter / Capítulo de tracción](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.6.0/W7X-traccion-v1.6-ES-EN.mp4) | 04:28.5 |
+| [Stress–strain comparison / Comparación de curvas](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.6.0/W7X-evolucion-v1.6-ES-EN.mp4) | 01:41 |
 
-Each MP4 starts in Spanish. Select **Audio → English** for the English narration. Both voices are synthetic. The six SRT files are also embedded in the corresponding videos.
+### English
 
-The revised close-ups follow a 1.682 keV tungsten recoil. The full-cell count reaches 31 Frenkel pairs and falls to 3 at 10.392 ps. A separate 365-day calculation explores the sensitivity of hardening and swelling to defect populations and temperature.
+All three videos include Spanish and English audio and subtitle tracks. Spanish plays by default. Select English in the audio menu of a player that supports multiple tracks.
 
-The W7-X baffle supplies the geometric reference. The D–T source is hypothetical. These results are model estimates of the local tungsten response.
+The new chapter starts at **37:31**. Compare the response of unirradiated tungsten with specimens tested at 500 °C and 300 °C. The viewer offers four series, a magnified view of low strains and CSV export. Download **Curvas.html** to use it offline.
 
-[English guide and GIFs](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/README.md) · [Numerical checks](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/notes/v1.4.0/README.md) · [Blender project](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W-Cascade.blend) · [Data and methods](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.4.0/W7X-methods.zip)
+The [HFIR tests](https://fmp.ornl.gov/semiannual-progress-reports/fusion-materials-semiannual-progress-report-61.pdf#page=122) used separate single crystals. Blue marks the reconstructed elastic segment. Days indicate a fast fluence match to a hypothetical D–T calculation. The day 365 curve is a graphical interpolation. These experiments cannot establish a fracture time for the W7-X tile.
 
-## Daño por irradiación en tungsteno
+[Guide and GIFs](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.6.0/README.md) · [English transcript](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.6.0/voice/v1.6.0/transcript-en.md) · [Methods](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.6.0/notes/v1.6.0/Methods.md)
 
-Los tres MP4 contienen narración y subtítulos en español e inglés. En la película completa, la dinámica molecular comienza en **08:24**, la comparación NRT y arc-dpa en **27:11** y el capítulo de cinética y mecánica en **30:21**. La malla de CalculiX aparece en **36:43**. El desplazamiento indicado por el color conserva sus unidades físicas aunque se amplíe la geometría.
+### Español
 
-La fuente D–T es hipotética. La geometría toma como referencia una loseta del deflector de W7-X. El archivo de datos incluye la guía interactiva y las simulaciones de referencia.
+Los tres vídeos contienen audio y subtítulos en español e inglés. El audio predeterminado es el español. Las pistas se seleccionan por separado.
 
-[Guía en español y GIF](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/README.es.md) · [Guion en español](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/voice/v1.4.0/transcript-es.md) · [English transcript](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.4.0/voice/v1.4.0/transcript-en.md)
+El nuevo capítulo comienza en **37:31**. Compara el tungsteno sin irradiar con las probetas ensayadas a 500 °C y 300 °C. El visor permite recorrer cuatro series, ampliar las deformaciones pequeñas y descargar la curva en CSV. Guarda **Curvas.html** para utilizarlo sin conexión.
+
+Los [ensayos del HFIR](https://fmp.ornl.gov/semiannual-progress-reports/fusion-materials-semiannual-progress-report-61.pdf#page=122) corresponden a distintos monocristales. El azul indica el tramo elástico reconstruido. Los días igualan la fluencia rápida con la del cálculo D–T hipotético. La curva del día 365 es una interpolación gráfica. Estos ensayos no establecen cuándo se rompería la loseta del W7-X.
+
+[Guía y GIF](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.6.0/README.es.md) · [Guion en español](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.6.0/voice/v1.6.0/transcript-es.md) · [Métodos](https://github.com/eealanoca/w7x-neutron-damage/blob/v1.6.0/notes/v1.6.0/Metodos.md)
+
+### Downloads / Descargas
+
+- [Tensile data, OpenMC inputs and code / Datos de tracción, entradas de OpenMC y código](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.6.0/W7X-tensile-data.zip)
+- [Thermomechanical calculations retained from v1.5 / Cálculos termomecánicos de la versión 1.5](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.6.0/W7X-thermomechanics-v1.5.zip)
+- [SHA-256](https://github.com/eealanoca/w7x-neutron-damage/releases/download/v1.6.0/SHA256SUMS)

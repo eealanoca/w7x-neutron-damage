@@ -1,0 +1,377 @@
+{
+  "file": "W7X-completo-v1.6-ES-EN.mp4",
+  "seconds": 2871.0,
+  "frames": 172260,
+  "fps": 60,
+  "video_sha256": "b1a17049c0f35b0c8df9788e3e321679fc35ae28f5431490430721089142ee7a",
+  "dark_at_scene_changes": 298,
+  "longest_identical_sample_frames": 113,
+  "tracks": {
+    "es": {
+      "duration": 2871.0,
+      "caption_count": 732,
+      "max_amplitude": 0.7095998525619507,
+      "rms": 0.09399284118395347,
+      "min_caption_rms": 0.05464554254450512
+    },
+    "en": {
+      "duration": 2871.0,
+      "caption_count": 641,
+      "max_amplitude": 0.7963172197341919,
+      "rms": 0.09051885225868221,
+      "min_caption_rms": 0.055779861710325895
+    }
+  },
+  "chapters": [
+    {
+      "begin": "00:00:00,000",
+      "title": "Neutron displacement damage in tungsten",
+      "luma_samples_sha256": "0ab8e0aa6e8098a64ba455ae3e1c7579eb1847f7830171455571da142cf1bee9"
+    },
+    {
+      "begin": "00:00:36,000",
+      "title": "Cryostat, plasma vessel and diagnostic ports",
+      "luma_samples_sha256": "f72e06abcb63d30f126e3f0487115f50c7e0aecec7eacd6b68ebdc5ff6249908"
+    },
+    {
+      "begin": "00:01:10,000",
+      "title": "Fivefold periodicity of the superconducting coil system",
+      "luma_samples_sha256": "5ed5b641830903a44eee0135937085961b2dbad46e50efd1a208a9b987de9d85"
+    },
+    {
+      "begin": "00:01:39,000",
+      "title": "Vacuum field from discrete current filaments",
+      "luma_samples_sha256": "b2036eb344b7ac4930789e85c706935a1ad7eeede5feb5a07b98515b1e9bdfe2"
+    },
+    {
+      "begin": "00:02:16,000",
+      "title": "Fourier representation of the plasma boundary",
+      "luma_samples_sha256": "db66aecc9533746ea87debb3981ca8bf78b899acd346bdae21a6797a2a31ec39"
+    },
+    {
+      "begin": "00:02:56,000",
+      "title": "Divertor targets and vertical baffle materials",
+      "luma_samples_sha256": "f4a2b12477dcd3822a773f8a06c88bb0489dbf3497fa82333ac73b04bc6d1a20"
+    },
+    {
+      "begin": "00:03:36,000",
+      "title": "Radial flight scale and local transport geometry",
+      "luma_samples_sha256": "1d82d07825d1fb9060b3b722a0385725f2a95512ef18879ec2458ea91ed86930"
+    },
+    {
+      "begin": "00:04:16,000",
+      "title": "Energy partition in deuterium–tritium fusion",
+      "luma_samples_sha256": "46bb209852d846733390f75fad40b270e76d53a06776c56f07f1cdc9cbb617eb"
+    },
+    {
+      "begin": "00:04:54,000",
+      "title": "Time of flight of a 14.1 MeV neutron",
+      "luma_samples_sha256": "c0a2f3dff33217a88dd674ae6042d9e5d5ff333f7df89231abe8ceb632716200"
+    },
+    {
+      "begin": "00:05:33,000",
+      "title": "First-collision probability in 5 mm of tungsten",
+      "luma_samples_sha256": "5560e2fb640976eab0029c3d57d2cb9c60b5d636f102e4c86d9617a45d1aada0"
+    },
+    {
+      "begin": "00:06:12,000",
+      "title": "Elastic recoil spectrum in natural tungsten",
+      "luma_samples_sha256": "486e5797d74713f0cd517eb453a38bebdf0507856542a6d1e4d56ac276e1c203"
+    },
+    {
+      "begin": "00:06:58,000",
+      "title": "Energy and direction of the ¹⁸³W recoil",
+      "luma_samples_sha256": "8d8e16fca54171f5723bb74c55cfb5f6c74a3e3fbf4ac38a3bcb7d1919e3535a"
+    },
+    {
+      "begin": "00:07:42,000",
+      "title": "Lindhard–Robinson partition for tungsten self-recoils",
+      "luma_samples_sha256": "a533b721517234a1b7fcad81e7588de2cfd6193dcbc28ebf94aa2014c83ff8cd"
+    },
+    {
+      "begin": "00:08:24,000",
+      "title": "Body-centred cubic tungsten at 300 K",
+      "luma_samples_sha256": "46f550207b23b0bafafad33ab2011f4b5f5c544fee99ff087d642d54cfde015b"
+    },
+    {
+      "begin": "00:09:01,000",
+      "title": "Embedded-atom potential and time integration",
+      "luma_samples_sha256": "c3f42ce57c1f5c843a5236d19f8688afb97e51733e4246d7eca9e66b50734e16"
+    },
+    {
+      "begin": "00:09:39,000",
+      "title": "Ballistic energy transfer in the cascade",
+      "luma_samples_sha256": "ad5a8fa32d121b0d23041eb6ae7f444da56ef69bfafe2b84c943d0cbad229364"
+    },
+    {
+      "begin": "00:10:13,000",
+      "title": "Wigner–Seitz analysis of lattice occupancy",
+      "luma_samples_sha256": "8f4e21e4b891d0fba71bff35262f3cd7261fb6012ecd0039a8a9acc6c8713092"
+    },
+    {
+      "begin": "00:10:52,000",
+      "title": "Frenkel pair population during cascade recovery",
+      "luma_samples_sha256": "4d6e9559ea4360eca8996305109c4dd66e5e0fe0ccff27c6a07030f285607b41"
+    },
+    {
+      "begin": "00:11:30,000",
+      "title": "Vacancy and self-interstitial recombination",
+      "luma_samples_sha256": "054156cda79ab12ab4a39b620804f090e8e7bec3a025825e492626295a201fe5"
+    },
+    {
+      "begin": "00:12:07,000",
+      "title": "Residual point defects after 10.392 ps",
+      "luma_samples_sha256": "cc0afc27ee095098bb8faa3cd8eb14a85325515aee69ae10a6faf315af45433e"
+    },
+    {
+      "begin": "00:12:46,000",
+      "title": "Norgett–Robinson–Torrens displacement function",
+      "luma_samples_sha256": "95ea82fb507cbc43dc01a9754c5a7f6be69d2b5c3b3232e23c178b2407a15468"
+    },
+    {
+      "begin": "00:13:32,000",
+      "title": "Athermal recombination correction in tungsten",
+      "luma_samples_sha256": "f634785799cc5a28cf76663974893c2567ff373fc7fd75d64309af04b3b48696"
+    },
+    {
+      "begin": "00:14:12,000",
+      "title": "Event-wise averaging of the arc-dpa response",
+      "luma_samples_sha256": "5cfa3feae270f3272ee0b953e10104d5e1e7b63a644218d24ad42eca04b2517a"
+    },
+    {
+      "begin": "00:14:55,000",
+      "title": "Contribution of recoils above 100 keV",
+      "luma_samples_sha256": "90fda2a7b68556f7c3419c14c13738d6fe4ca354e5f750031ebd9450f8100b67"
+    },
+    {
+      "begin": "00:15:35,000",
+      "title": "Spatial overlap of four displacement cascades",
+      "luma_samples_sha256": "e98c0ff65b2d55fd7a597e6ed97213da5852007dcd78915c6c3c7619215c3baf"
+    },
+    {
+      "begin": "00:16:13,000",
+      "title": "Volume relaxation at zero external pressure",
+      "luma_samples_sha256": "c7343019edbda5089c7270d1c905f7666dfb4cd9f3b29729b45329860e103203"
+    },
+    {
+      "begin": "00:16:53,000",
+      "title": "Incident neutron current density at 1 MW/m²",
+      "luma_samples_sha256": "b790e4b6fb9aef375228bb523038569f33f34b99161f216ca2f9d450378a9002"
+    },
+    {
+      "begin": "00:17:37,000",
+      "title": "Damage energy from the MT 444 response",
+      "luma_samples_sha256": "7843148c263459e37b6264528d99ada2c84af0a89e8fa0294b1f17dc045525bc"
+    },
+    {
+      "begin": "00:18:19,000",
+      "title": "NRT displacement dose in the tungsten tile",
+      "luma_samples_sha256": "38d90ccd8c007da5f38f6e91f9a0b4429d3f014f350ea58d372fc7934fc4772c"
+    },
+    {
+      "begin": "00:19:04,000",
+      "title": "Angular dependence of the displacement dose",
+      "luma_samples_sha256": "a0000a153ac84408d5cc72075cad6c1c8f25f5a297a306c96f4970a57a2c8705"
+    },
+    {
+      "begin": "00:19:43,000",
+      "title": "Depth profile and transverse variation of NRT dose",
+      "luma_samples_sha256": "ffd5a0c4388716d6f07a3687200a4d41201891d44a6202c597f818c4a30a6e7e"
+    },
+    {
+      "begin": "00:20:22,000",
+      "title": "Sensitivity to tungsten thickness",
+      "luma_samples_sha256": "6458b6620ab69ce2f6eba61ddb0084123fb5c19fb1bc50657d0f2dc05e233d43"
+    },
+    {
+      "begin": "00:21:00,000",
+      "title": "Cross-section of the BM1v baffle model",
+      "luma_samples_sha256": "7e802b82ecd0b64a7b983cceada2e1737abb35d724b71fe8dfe0390c0bf1c02c"
+    },
+    {
+      "begin": "00:21:41,000",
+      "title": "Nuclear heating in the baffle cross-section",
+      "luma_samples_sha256": "2da85864f40b06749d010e3886ddfa7f2d2668f27adfe933c92b2a7c76b2fa68"
+    },
+    {
+      "begin": "00:22:19,000",
+      "title": "Proton and alpha production in the tungsten tile",
+      "luma_samples_sha256": "ddd02f32891fe5216ed764a94da574f4a9ed7f5e546eea6bdb9614d41d94e0f1"
+    },
+    {
+      "begin": "00:23:00,000",
+      "title": "Damage energy in the CuCrZr heat sink",
+      "luma_samples_sha256": "7ed9b6f2143322cafc8b4692b8c23a815af8febf85e4a1dca7e129f18bac0389"
+    },
+    {
+      "begin": "00:23:41,000",
+      "title": "Elastic scattering in the cooling channel",
+      "luma_samples_sha256": "8d7088d5697507eb2ef98ab29729c4fcff68763470079e40eb96bba0833cab9d"
+    },
+    {
+      "begin": "00:24:23,000",
+      "title": "Graphite and tungsten baffle configurations",
+      "luma_samples_sha256": "a365ebd5147a5524130c44202464a0f70873032cce8407146f2f0a12af027fd5"
+    },
+    {
+      "begin": "00:25:06,000",
+      "title": "Dependence on neutron source energy",
+      "luma_samples_sha256": "8956ad258e07894e962ddc600b2188ce2489d4487bc7e25739eb6cade76c43b0"
+    },
+    {
+      "begin": "00:25:49,000",
+      "title": "Scalar flux and damage energy above 13.07 MeV",
+      "luma_samples_sha256": "16f6852542cfdea31e253072e335483413eb58949d50d796d447b132f797110f"
+    },
+    {
+      "begin": "00:26:32,000",
+      "title": "Sampling error and interface sensitivity",
+      "luma_samples_sha256": "463b05c9f7db75935e38e57d738fb4b8bff47e8ef9a57b40ea8af1afb07bae00"
+    },
+    {
+      "begin": "00:27:11,000",
+      "title": "NRT and arc-dpa under the same neutron exposure",
+      "luma_samples_sha256": "1861143f0e461d4ee37f9c6404d8c93ec6996a23a2863a72b947bab7af981bff"
+    },
+    {
+      "begin": "00:30:21,000",
+      "title": "43.1  Nuclear heating and the coolant boundary",
+      "luma_samples_sha256": "6b77f9efcc783f59c977a89e167cb430361a7876fcf4cce1199648847f1992a5"
+    },
+    {
+      "begin": "00:30:47,500",
+      "title": "43.2  Temperature gradient across the tungsten tile",
+      "luma_samples_sha256": "540f0ab7c6862619ae0ad1819a95db56a1cc19cac9ad74c8775b3930f910e66a"
+    },
+    {
+      "begin": "00:31:18,000",
+      "title": "43.3  Interstitial migration after four overlapping cascades",
+      "luma_samples_sha256": "7133160a06a370c4eca553eb6d6d8f8bf16123d7acdef6a9c94adf1cad8775e5"
+    },
+    {
+      "begin": "00:31:49,500",
+      "title": "43.4  Frenkel pair survival at ten nanoseconds",
+      "luma_samples_sha256": "9925b92fc3358aca394ff9f427e7f1ed5afc8dec67a92e79cebd4fe8cec8f7ca"
+    },
+    {
+      "begin": "00:32:23,000",
+      "title": "43.5  Depth dependence of the Frenkel pair source",
+      "luma_samples_sha256": "47b2a489a1524d112ff0ce29a0d062c4a5d761e0b1ff36135099ee389febf0b6"
+    },
+    {
+      "begin": "00:32:51,000",
+      "title": "43.6  Vacancy production and removal during continuous irradiation",
+      "luma_samples_sha256": "ec5a58707656e8acfb2a3bc1fbc6f6c133d63410f3c38b231e366e965cff9fb9"
+    },
+    {
+      "begin": "00:33:22,000",
+      "title": "43.7  Cluster size truncation in the kinetic equations",
+      "luma_samples_sha256": "f4e49c3dc85f5f859b3c07be07b822772652f550bde0366249268114185e73a7"
+    },
+    {
+      "begin": "00:33:57,000",
+      "title": "44.1  Dislocation bowing between irradiation defects",
+      "luma_samples_sha256": "1e99a7dbb64847f6c8dea5d2793df307a6f3f331aec50476f3aaa1b50e0a2526"
+    },
+    {
+      "begin": "00:34:28,500",
+      "title": "44.2  Vickers indentation of neutron-irradiated tungsten",
+      "luma_samples_sha256": "b5877b9354ca87b733d908ba0b0c61762faad7d661160abd6acb968fa770d95e"
+    },
+    {
+      "begin": "00:34:58,500",
+      "title": "44.3  Dislocation loop contribution to the measured hardness",
+      "luma_samples_sha256": "374825f4b455f2cf805f3550e19d0e2e566a3849bbba5a367f61be15b1a0e134"
+    },
+    {
+      "begin": "00:35:34,000",
+      "title": "44.4  Sensitivity of hardening to the minimum obstacle diameter",
+      "luma_samples_sha256": "1af461bab146caed81fa48c175f5b108a2ed4356956bd30f41194459470f2e64"
+    },
+    {
+      "begin": "00:36:07,500",
+      "title": "44.4a  Axial stress at fixed lateral dimensions",
+      "luma_samples_sha256": "d63ebdeb381c0dd940df2a48955969d080ab1b266615ad1070066e73209ba589"
+    },
+    {
+      "begin": "00:36:50,000",
+      "title": "44.4b  Hardening during continuous neutron exposure",
+      "luma_samples_sha256": "46a5ec0aeeb7221f592b0ac12057c1487a6d24eed00152fddc4d2cbc06c81f03"
+    },
+    {
+      "begin": "00:37:31,000",
+      "title": "44.4c  Uniaxial tension of a tungsten single crystal",
+      "luma_samples_sha256": "2eccb46219cf5c31c9c798de992a13195bb6a823a5b37cb80be493bd872a24d2"
+    },
+    {
+      "begin": "00:38:14,000",
+      "title": "44.4d  Fast neutron fluence and exposure time",
+      "luma_samples_sha256": "d46dc6352ca985e8cba6a740c7def4f734d79680273dc7b88d217c58f7a36041"
+    },
+    {
+      "begin": "00:38:55,000",
+      "title": "44.4e  Loss of elongation at a test temperature of 500 °C",
+      "luma_samples_sha256": "cd493ad7275d8fdc24c2e067c7ec88b7e55c540e45283792acb01e2e70ccff8c"
+    },
+    {
+      "begin": "00:39:44,500",
+      "title": "44.4f  Tensile response over one year of matched fast fluence",
+      "luma_samples_sha256": "90b35935feb747aa26381ac68c5f886afc9785e181cdb6e216bdfbee340448b5"
+    },
+    {
+      "begin": "00:40:36,000",
+      "title": "44.4g  Effect of tensile test temperature after irradiation at 90 °C",
+      "luma_samples_sha256": "6312135bf10f7ae74df92eee97bb74f2d81da32d31263a11863d05ac868ab916"
+    },
+    {
+      "begin": "00:41:16,000",
+      "title": "44.4h  Dispersed barrier hardening in the tungsten tile",
+      "luma_samples_sha256": "8adea94b7c3bd741653ceceef30e7d064c1010ddccc2bc8f476edad37e6c3398"
+    },
+    {
+      "begin": "00:41:59,500",
+      "title": "44.5  Relaxation volumes and net volumetric strain",
+      "luma_samples_sha256": "eadf92c02d10e95ab62a68e898dbc632ba2536f855f9c027494da646cf879e2c"
+    },
+    {
+      "begin": "00:42:35,000",
+      "title": "44.6  Expansion of the tile under two support conditions",
+      "luma_samples_sha256": "e380324afa43544adb72f028455cfebdae9f4f1ba2e5d9ee34264e8b852b7ece"
+    },
+    {
+      "begin": "00:43:08,000",
+      "title": "44.6a  Free expansion and stress under restraint",
+      "luma_samples_sha256": "6e8793d6d5cee629851305c40a80f37d7c8932a26bd65c79ab4fe16b326cfbf2"
+    },
+    {
+      "begin": "00:43:48,000",
+      "title": "44.6b  Equibiaxial loading of the tungsten tile",
+      "luma_samples_sha256": "758e80c5a98dff846f5f578e5ec373e6a1257107652a912aa996b7e6724e83c6"
+    },
+    {
+      "begin": "00:44:25,500",
+      "title": "44.7  Effect of an additional surface heat flux",
+      "luma_samples_sha256": "48fa4c834d2a43583e88f5aee63cf4733f7084616ba30102c489fec9d34210b5"
+    },
+    {
+      "begin": "00:44:58,000",
+      "title": "44.7a  Heat storage after a step in surface power",
+      "luma_samples_sha256": "a5be86b499127fd800fc364d4c39b03f407b515200a692e0671f6bd3f500bcb1"
+    },
+    {
+      "begin": "00:45:45,000",
+      "title": "44.7b  Heat flux at the steel–water interface",
+      "luma_samples_sha256": "f9f188f3ad182463a6c147480ba36e1062fcb030d937c43d2e2620fb2ba2044c"
+    },
+    {
+      "begin": "00:46:25,000",
+      "title": "44.7c  Coolant enthalpy rise over a 100 mm channel",
+      "luma_samples_sha256": "7ebae666285908360f98747a31073fadc5b08ded604f97ed5696081811922961"
+    },
+    {
+      "begin": "00:47:14,000",
+      "title": "44.8  Primary cluster size and uncertainty in the annual response",
+      "luma_samples_sha256": "4933378099cbfca3f0ca76bde3a98fe8917178dd552d7029c9459b35de9ad5d5"
+    }
+  ]
+}

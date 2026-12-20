@@ -1,0 +1,349 @@
+1
+00:00:00,533 --> 00:00:04,520
+Para estudiar la rotura hace falta
+un ensayo de tracción. Aquí seguimos
+
+2
+00:00:04,520 --> 00:00:08,934
+una probeta de tungsteno sin irradiar,
+ensayada a quinientos grados Celsius.
+
+3
+00:00:09,261 --> 00:00:14,185
+En el eje horizontal se representa
+el alargamiento dividido por la longitud
+
+4
+00:00:14,185 --> 00:00:18,543
+inicial. En el vertical, la fuerza
+dividida por el área inicial.
+
+5
+00:00:18,870 --> 00:00:22,894
+En el informe de Oak Ridge se retiró
+el tramo elástico por la deformación
+
+6
+00:00:22,894 --> 00:00:27,062
+de la máquina. Lo reconstruimos
+con las constantes elásticas del cristal.
+
+7
+00:00:27,389 --> 00:00:30,292
+A medida que la probeta se
+alarga, la tensión nominal
+
+8
+00:00:30,292 --> 00:00:33,558
+alcanza un máximo de ciento
+sesenta y siete megapascales.
+
+9
+00:00:33,885 --> 00:00:37,656
+La carga disminuye después
+del máximo. Al terminar el ensayo,
+
+10
+00:00:37,656 --> 00:00:42,383
+el alargamiento registrado es del cincuenta
+y tres coma cuatro por ciento.
+
+11
+00:00:43,533 --> 00:00:46,926
+Cada curva corresponde a una probeta
+distinta. Para ordenarlas
+
+12
+00:00:46,926 --> 00:00:50,300
+en el tiempo necesitamos
+una medida común de la exposición.
+
+13
+00:00:50,629 --> 00:00:55,162
+El laboratorio publicó la fluencia
+de neutrones con energía superior a cien
+
+14
+00:00:55,162 --> 00:01:00,087
+kiloelectronvoltios. Calculamos esa misma
+magnitud en el tungsteno con Open MC.
+
+15
+00:01:00,415 --> 00:01:03,347
+Dividimos la fluencia de cada
+ensayo por el flujo medio
+
+16
+00:01:03,347 --> 00:01:06,476
+de neutrones rápidos del escenario
+de deuterio y tritio.
+
+17
+00:01:06,805 --> 00:01:11,516
+El resultado indica cuántos días tardaría
+la loseta en acumular esa fluencia. En ambos
+
+18
+00:01:11,516 --> 00:01:14,145
+espectros, un mismo
+recuento de neutrones puede
+
+19
+00:01:14,145 --> 00:01:16,809
+producir cantidades muy
+distintas de defectos.
+
+20
+00:01:17,138 --> 00:01:20,077
+Los puntos de la escala
+corresponden a ensayos. Entre
+
+21
+00:01:20,077 --> 00:01:23,383
+ellos, la curva discontinua
+es una interpolación gráfica.
+
+22
+00:01:24,533 --> 00:01:28,622
+La curva gris permanece fija.
+Es la referencia sin irradiar. Seguimos
+
+23
+00:01:28,622 --> 00:01:30,637
+la evolución de la curva de color
+
+24
+00:01:30,637 --> 00:01:33,453
+con la misma escala
+de tensión y deformación.
+
+25
+00:01:33,772 --> 00:01:35,698
+En la primera probeta irradiada,
+
+26
+00:01:35,698 --> 00:01:38,588
+la resistencia máxima
+sube a doscientos treinta
+
+27
+00:01:38,588 --> 00:01:43,133
+y ocho megapascales. El alargamiento
+baja al veinte coma seis por ciento.
+
+28
+00:01:43,452 --> 00:01:47,355
+En el siguiente ensayo se alcanzan
+quinientos treinta megapascales. Ahora
+
+29
+00:01:47,355 --> 00:01:51,295
+la probeta se rompe con un alargamiento
+del once coma nueve por ciento.
+
+30
+00:01:51,614 --> 00:01:54,383
+La última probeta recibió
+una fluencia que la fuente
+
+31
+00:01:54,383 --> 00:01:57,668
+simulada acumularía en unos
+doscientos ochenta y ocho días.
+
+32
+00:01:57,987 --> 00:02:00,650
+La ampliación muestra
+el extremo de la curva.
+
+33
+00:02:00,650 --> 00:02:02,898
+La resistencia alcanza mil doscientos
+
+34
+00:02:02,898 --> 00:02:08,018
+catorce megapascales y el alargamiento queda
+reducido al cero coma cinco por ciento.
+
+35
+00:02:08,337 --> 00:02:12,883
+El aumento de resistencia viene acompañado
+de una pérdida muy acusada de ductilidad.
+
+36
+00:02:14,033 --> 00:02:17,635
+En esta segunda serie, todas
+las probetas se ensayaron a trescientos
+
+37
+00:02:17,635 --> 00:02:21,751
+grados Celsius. La temperatura durante
+la irradiación varió entre probetas.
+
+38
+00:02:22,222 --> 00:02:26,257
+En las primeras exposiciones,
+el alargamiento baja del cincuenta coma
+
+39
+00:02:26,257 --> 00:02:30,381
+nueve al dieciocho coma siete por
+ciento. Después vuelve a aumentar.
+
+40
+00:02:30,852 --> 00:02:33,903
+En el punto correspondiente
+a unos sesenta y ocho días,
+
+41
+00:02:33,903 --> 00:02:37,654
+la probeta admite un alargamiento
+del treinta y cinco por ciento.
+
+42
+00:02:38,126 --> 00:02:42,451
+Desde aquí hasta el último ensayo hay
+un intervalo de casi trescientos días sin
+
+43
+00:02:42,451 --> 00:02:47,030
+datos intermedios. La línea discontinua
+muestra una de las trayectorias posibles.
+
+44
+00:02:47,501 --> 00:02:50,872
+Al día trescientos sesenta y cinco
+todavía estamos interpolando.
+
+45
+00:02:50,872 --> 00:02:54,596
+La fluencia del último ensayo se
+alcanza casi cuatro días más tarde.
+
+46
+00:02:55,067 --> 00:02:59,487
+En ese ensayo la fractura fue frágil,
+a seiscientos ochenta y tres megapascales.
+
+47
+00:02:59,487 --> 00:03:04,383
+La probeta se rompió antes de que pudiera
+medirse una deformación plástica apreciable.
+
+48
+00:03:05,533 --> 00:03:09,366
+Las probetas irradiadas a noventa
+grados Celsius son las más próximas
+
+49
+00:03:09,366 --> 00:03:11,921
+a la temperatura media
+de la loseta simulada,
+
+50
+00:03:11,921 --> 00:03:14,011
+unos setenta y seis grados Celsius.
+
+51
+00:03:14,337 --> 00:03:17,752
+A la izquierda se ensaya
+el tungsteno a noventa grados.
+
+52
+00:03:17,752 --> 00:03:22,126
+A la derecha, a trescientos.
+Las escalas horizontales son distintas.
+
+53
+00:03:22,452 --> 00:03:25,064
+En los dos paneles se
+comparan probetas de igual
+
+54
+00:03:25,064 --> 00:03:28,310
+orientación y con la misma
+fluencia de neutrones rápidos.
+
+55
+00:03:28,636 --> 00:03:33,514
+En el último par de ensayos, el alargamiento
+registrado es del cero coma tres por
+
+56
+00:03:33,514 --> 00:03:36,284
+ciento a noventa grados
+y del cuarenta y tres
+
+57
+00:03:36,284 --> 00:03:38,903
+coma dos por ciento a trescientos grados.
+
+58
+00:03:39,230 --> 00:03:41,937
+La diferencia muestra por
+qué la temperatura de ensayo
+
+59
+00:03:41,937 --> 00:03:44,383
+debe acompañar siempre
+a la curva de tracción.
+
+60
+00:03:45,533 --> 00:03:50,294
+Volvamos a la loseta. El modelo cinético
+permite calcular el incremento de la tensión
+
+61
+00:03:50,294 --> 00:03:54,584
+de fluencia a partir de los obstáculos
+al movimiento de las dislocaciones.
+
+62
+00:03:55,016 --> 00:03:58,113
+En el caso de referencia,
+la mayor parte del endurecimiento
+
+63
+00:03:58,113 --> 00:04:00,880
+calculado se desarrolla
+durante la primera semana.
+
+64
+00:04:01,312 --> 00:04:04,107
+Con un diámetro mínimo
+de un nanómetro, el incremento
+
+65
+00:04:04,107 --> 00:04:07,466
+al cabo de un año es de mil
+trescientos sesenta megapascales.
+
+66
+00:04:07,897 --> 00:04:09,924
+La tensión de rotura depende también
+
+67
+00:04:09,924 --> 00:04:13,133
+de la microestructura,
+de las grietas y de los productos
+
+68
+00:04:13,133 --> 00:04:16,003
+de transmutación. Las curvas
+del reactor de fisión
+
+69
+00:04:16,003 --> 00:04:18,739
+ilustran la respuesta
+de sus propias probetas.
+
+70
+00:04:19,171 --> 00:04:23,168
+Para predecir la rotura de la loseta
+habría que caracterizar tungsteno
+
+71
+00:04:23,168 --> 00:04:27,883
+de la misma fabricación, bajo condiciones
+de irradiación y de carga comparables.
+

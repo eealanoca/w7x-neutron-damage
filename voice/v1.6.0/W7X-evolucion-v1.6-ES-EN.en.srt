@@ -1,0 +1,123 @@
+1
+00:00:00,533 --> 00:00:03,985
+The grey curve stays fixed as
+the unirradiated reference.
+
+2
+00:00:03,985 --> 00:00:08,131
+We follow the coloured curve on
+the same stress and strain scales.
+
+3
+00:00:08,595 --> 00:00:13,345
+For the first irradiated specimen,
+the ultimate tensile strength rises to two
+
+4
+00:00:13,345 --> 00:00:15,689
+hundred and thirty eight megapascals.
+
+5
+00:00:15,689 --> 00:00:18,616
+Elongation falls to twenty
+point six percent.
+
+6
+00:00:19,080 --> 00:00:23,507
+The next test reaches five hundred
+and thirty megapascals. The specimen
+
+7
+00:00:23,507 --> 00:00:27,712
+now breaks at a reported elongation
+of eleven point nine percent.
+
+8
+00:00:28,175 --> 00:00:31,326
+The last specimen received
+a fluence that the simulated source
+
+9
+00:00:31,326 --> 00:00:34,364
+would deliver in about two
+hundred and eighty eight days.
+
+10
+00:00:34,827 --> 00:00:39,727
+The enlarged view shows where the curve
+ends. The ultimate strength reaches twelve
+
+11
+00:00:39,727 --> 00:00:42,714
+hundred and fourteen
+megapascals and the reported
+
+12
+00:00:42,714 --> 00:00:44,955
+elongation falls to half a percent.
+
+13
+00:00:45,418 --> 00:00:48,883
+The gain in strength comes with
+a pronounced loss of ductility.
+
+14
+00:00:50,033 --> 00:00:54,503
+In this second series, all tensile
+tests were performed at three hundred
+
+15
+00:00:54,503 --> 00:00:59,436
+degrees Celsius. The temperature during
+irradiation varied between specimens.
+
+16
+00:00:59,757 --> 00:01:03,951
+At the first exposure, elongation
+falls from fifty point nine
+
+17
+00:01:03,951 --> 00:01:08,029
+to eighteen point seven percent.
+It then increases again.
+
+18
+00:01:08,349 --> 00:01:11,493
+At the point corresponding
+to about sixty eight days,
+
+19
+00:01:11,493 --> 00:01:14,726
+the specimen reaches thirty
+five percent elongation.
+
+20
+00:01:15,046 --> 00:01:19,451
+There is a gap of nearly three hundred
+days between this test and the last
+
+21
+00:01:19,451 --> 00:01:23,291
+one. The dashed line shows one
+possible path through this gap.
+
+22
+00:01:23,611 --> 00:01:27,503
+At day three hundred and sixty
+five we are still interpolating.
+
+23
+00:01:27,503 --> 00:01:31,609
+The fluence of the final test
+is reached almost four days later.
+
+24
+00:01:31,929 --> 00:01:36,026
+That specimen failed by brittle
+fracture at six hundred and eighty three
+
+25
+00:01:36,026 --> 00:01:40,383
+megapascals, before any appreciable
+plastic deformation could be measured.
+
