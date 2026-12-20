@@ -1,0 +1,10 @@
+{
+  "distinct_specimens": 14,
+  "traces": 15,
+  "max_peak_diff_MPa": 0.9804722222222608,
+  "max_TE_diff_percentage_points": 0.10487778006589821,
+  "track_length_runs": 3,
+  "fast_neutrons_m2_day": 7.647573982117377e+22,
+  "model_days": 365,
+  "comparison_only": true
+}
